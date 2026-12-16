@@ -1,0 +1,193 @@
+{
+ "file": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\claude_baseline\\thunderpeak\\thunderpeak.blend",
+ "collections": {
+  "Collection": [],
+  "thunderpeak": [
+   "thunderpeak_rock",
+   "thunderpeak_clouds",
+   "thunderpeak_sign",
+   "thunderpeak_lanterns",
+   "thunderpeak_grass"
+  ]
+ },
+ "non_mesh": [],
+ "meshes": [
+  {
+   "name": "thunderpeak_clouds",
+   "parent": null,
+   "collections": [
+    "thunderpeak"
+   ],
+   "dimensions": [
+    9.0541,
+    2.9378,
+    3.6532
+   ],
+   "modifiers": [],
+   "verts": 400,
+   "faces": 740,
+   "tris_equiv": 788,
+   "tri": 695,
+   "quad": 42,
+   "ngon": 3,
+   "islands": 3,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass",
+   "parent": null,
+   "collections": [
+    "thunderpeak"
+   ],
+   "dimensions": [
+    11.1119,
+    9.8815,
+    7.357
+   ],
+   "modifiers": [],
+   "verts": 371,
+   "faces": 159,
+   "tris_equiv": 265,
+   "tri": 53,
+   "quad": 106,
+   "ngon": 0,
+   "islands": 53,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 371,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lanterns",
+   "parent": null,
+   "collections": [
+    "thunderpeak"
+   ],
+   "dimensions": [
+    2.5571,
+    0.7278,
+    1.139
+   ],
+   "modifiers": [],
+   "verts": 180,
+   "faces": 180,
+   "tris_equiv": 336,
+   "tri": 24,
+   "quad": 156,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_metal",
+    "thunderpeak_lantern_glow"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock",
+   "parent": null,
+   "collections": [
+    "thunderpeak"
+   ],
+   "dimensions": [
+    13.9921,
+    10.4534,
+    9.7217
+   ],
+   "modifiers": [],
+   "verts": 1463,
+   "faces": 1029,
+   "tris_equiv": 2954,
+   "tri": 455,
+   "quad": 243,
+   "ngon": 331,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    "thunderpeak_tunnel_dark",
+    "thunderpeak_bolt_glow"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign",
+   "parent": null,
+   "collections": [
+    "thunderpeak"
+   ],
+   "dimensions": [
+    3.36,
+    0.425,
+    1.89
+   ],
+   "modifiers": [],
+   "verts": 352,
+   "faces": 331,
+   "tris_equiv": 616,
+   "tri": 92,
+   "quad": 225,
+   "ngon": 14,
+   "islands": 22,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_wood",
+    "thunderpeak_wood_dark",
+    "thunderpeak_metal",
+    "thunderpeak_icon_cream",
+    "thunderpeak_icon_gold"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  }
+ ]
+}

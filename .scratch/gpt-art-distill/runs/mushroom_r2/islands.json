@@ -1,0 +1,3669 @@
+[
+ {
+  "object": "mushroom_cap_01",
+  "size": [
+   10.057,
+   8.933,
+   3.835
+  ],
+  "center": [
+   0.091,
+   0.148,
+   6.176
+  ],
+  "tris": 194,
+  "verts": 99,
+  "faces": 159,
+  "quad_share": 0.22,
+  "mean_dihedral": 16.0,
+  "sharp_share_30": 0.109
+ },
+ {
+  "object": "mushroom_trunk_01",
+  "size": [
+   7.007,
+   5.981,
+   5.9
+  ],
+  "center": [
+   0.157,
+   -0.001,
+   2.95
+  ],
+  "tris": 956,
+  "verts": 480,
+  "faces": 584,
+  "quad_share": 0.637,
+  "mean_dihedral": 23.3,
+  "sharp_share_30": 0.178
+ },
+ {
+  "object": "mushroom_gills_01",
+  "size": [
+   8.765,
+   7.744,
+   1.223
+  ],
+  "center": [
+   0.05,
+   0.1,
+   4.851
+  ],
+  "tris": 352,
+  "verts": 178,
+  "faces": 220,
+  "quad_share": 0.6,
+  "mean_dihedral": 34.8,
+  "sharp_share_30": 0.343
+ },
+ {
+  "object": "mushroom_cap_03",
+  "size": [
+   3.416,
+   3.163,
+   1.98
+  ],
+  "center": [
+   2.877,
+   -0.24,
+   3.906
+  ],
+  "tris": 120,
+  "verts": 62,
+  "faces": 97,
+  "quad_share": 0.237,
+  "mean_dihedral": 19.9,
+  "sharp_share_30": 0.127
+ },
+ {
+  "object": "mushroom_tunnelframe_01",
+  "size": [
+   2.8,
+   2.457,
+   2.27
+  ],
+  "center": [
+   -0.16,
+   -1.804,
+   1.085
+  ],
+  "tris": 336,
+  "verts": 170,
+  "faces": 176,
+  "quad_share": 0.909,
+  "mean_dihedral": 40.0,
+  "sharp_share_30": 0.483
+ },
+ {
+  "object": "mushroom_cap_02",
+  "size": [
+   2.197,
+   2.069,
+   1.377
+  ],
+  "center": [
+   -3.025,
+   -0.307,
+   3.17
+  ],
+  "tris": 126,
+  "verts": 65,
+  "faces": 106,
+  "quad_share": 0.189,
+  "mean_dihedral": 18.5,
+  "sharp_share_30": 0.112
+ },
+ {
+  "object": "mushroom_spot_01",
+  "size": [
+   2.635,
+   1.956,
+   1.164
+  ],
+  "center": [
+   0.815,
+   -2.255,
+   7.035
+  ],
+  "tris": 112,
+  "verts": 58,
+  "faces": 70,
+  "quad_share": 0.6,
+  "mean_dihedral": 24.8,
+  "sharp_share_30": 0.254
+ },
+ {
+  "object": "mushroom_gills_03",
+  "size": [
+   2.992,
+   2.812,
+   0.703
+  ],
+  "center": [
+   2.9,
+   -0.2,
+   2.82
+  ],
+  "tris": 224,
+  "verts": 114,
+  "faces": 140,
+  "quad_share": 0.6,
+  "mean_dihedral": 43.1,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "mushroom_stem_03",
+  "size": [
+   1.903,
+   1.386,
+   2.15
+  ],
+  "center": [
+   2.291,
+   -0.056,
+   2.376
+  ],
+  "tris": 120,
+  "verts": 62,
+  "faces": 72,
+  "quad_share": 0.667,
+  "mean_dihedral": 32.2,
+  "sharp_share_30": 0.386
+ },
+ {
+  "object": "mushroom_stem_02",
+  "size": [
+   1.415,
+   1.024,
+   1.76
+  ],
+  "center": [
+   -2.457,
+   -0.167,
+   2.15
+  ],
+  "tris": 120,
+  "verts": 62,
+  "faces": 72,
+  "quad_share": 0.667,
+  "mean_dihedral": 32.2,
+  "sharp_share_30": 0.379
+ },
+ {
+  "object": "mushroom_spot_03",
+  "size": [
+   1.618,
+   1.669,
+   0.845
+  ],
+  "center": [
+   -1.192,
+   1.611,
+   7.303
+  ],
+  "tris": 96,
+  "verts": 50,
+  "faces": 60,
+  "quad_share": 0.6,
+  "mean_dihedral": 24.8,
+  "sharp_share_30": 0.278
+ },
+ {
+  "object": "mushroom_gills_02",
+  "size": [
+   1.971,
+   1.834,
+   0.577
+  ],
+  "center": [
+   -3.0,
+   -0.3,
+   2.603
+  ],
+  "tris": 176,
+  "verts": 90,
+  "faces": 110,
+  "quad_share": 0.6,
+  "mean_dihedral": 39.2,
+  "sharp_share_30": 0.556
+ },
+ {
+  "object": "mushroom_signboard_02",
+  "size": [
+   2.23,
+   0.917,
+   0.77
+  ],
+  "center": [
+   -0.155,
+   -1.433,
+   2.565
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signboard_01",
+  "size": [
+   1.88,
+   0.917,
+   0.74
+  ],
+  "center": [
+   -0.16,
+   -1.433,
+   3.35
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 23,
+  "quad_share": 0.391,
+  "mean_dihedral": 50.8,
+  "sharp_share_30": 0.564
+ },
+ {
+  "object": "mushroom_spot_02",
+  "size": [
+   1.298,
+   1.169,
+   0.795
+  ],
+  "center": [
+   -2.313,
+   -2.785,
+   6.074
+  ],
+  "tris": 96,
+  "verts": 50,
+  "faces": 60,
+  "quad_share": 0.6,
+  "mean_dihedral": 25.7,
+  "sharp_share_30": 0.287
+ },
+ {
+  "object": "mushroom_spot_04",
+  "size": [
+   1.154,
+   1.054,
+   0.577
+  ],
+  "center": [
+   2.3,
+   2.324,
+   7.098
+  ],
+  "tris": 96,
+  "verts": 50,
+  "faces": 60,
+  "quad_share": 0.6,
+  "mean_dihedral": 24.8,
+  "sharp_share_30": 0.278
+ },
+ {
+  "object": "mushroom_tunnelfloor_01",
+  "size": [
+   2.24,
+   3.007,
+   0.09
+  ],
+  "center": [
+   -0.16,
+   -1.716,
+   -0.005
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "mushroom_signframe_01",
+  "size": [
+   1.88,
+   0.967,
+   0.29
+  ],
+  "center": [
+   -0.16,
+   -1.458,
+   3.645
+  ],
+  "tris": 52,
+  "verts": 28,
+  "faces": 38,
+  "quad_share": 0.368,
+  "mean_dihedral": 46.0,
+  "sharp_share_30": 0.5
+ },
+ {
+  "object": "mushroom_spot_05",
+  "size": [
+   0.755,
+   0.893,
+   0.592
+  ],
+  "center": [
+   3.568,
+   -0.744,
+   4.462
+  ],
+  "tris": 80,
+  "verts": 42,
+  "faces": 50,
+  "quad_share": 0.6,
+  "mean_dihedral": 27.6,
+  "sharp_share_30": 0.322
+ },
+ {
+  "object": "mushroom_signframe_02",
+  "size": [
+   2.35,
+   1.117,
+   0.13
+  ],
+  "center": [
+   -0.155,
+   -1.533,
+   2.185
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.861,
+   0.67,
+   0.578
+  ],
+  "center": [
+   -2.744,
+   -1.013,
+   1.843
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.829,
+   0.582,
+   0.654
+  ],
+  "center": [
+   2.695,
+   -1.102,
+   1.943
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_signframe_02",
+  "size": [
+   2.35,
+   0.967,
+   0.12
+  ],
+  "center": [
+   -0.155,
+   -1.458,
+   2.94
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.618,
+   0.792,
+   0.548
+  ],
+  "center": [
+   -3.057,
+   -0.702,
+   1.828
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.725,
+   0.611,
+   0.596
+  ],
+  "center": [
+   -2.66,
+   -0.524,
+   1.428
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 20,
+  "quad_share": 0.2,
+  "mean_dihedral": 44.4,
+  "sharp_share_30": 0.781
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.744,
+   0.834,
+   0.405
+  ],
+  "center": [
+   3.075,
+   -0.813,
+   1.78
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.869,
+   0.863,
+   0.333
+  ],
+  "center": [
+   -2.735,
+   -1.16,
+   1.613
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.858,
+   0.861,
+   0.335
+  ],
+  "center": [
+   -2.736,
+   -1.162,
+   1.579
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.673,
+   0.643,
+   0.553
+  ],
+  "center": [
+   2.605,
+   -0.764,
+   1.453
+  ],
+  "tris": 22,
+  "verts": 13,
+  "faces": 19,
+  "quad_share": 0.158,
+  "mean_dihedral": 46.6,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.827,
+   0.818,
+   0.336
+  ],
+  "center": [
+   3.144,
+   -0.558,
+   1.569
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.609,
+   0.763,
+   0.479
+  ],
+  "center": [
+   2.989,
+   -0.774,
+   1.84
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.801,
+   0.803,
+   0.332
+  ],
+  "center": [
+   -2.839,
+   -1.124,
+   1.578
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.727,
+   0.794,
+   0.356
+  ],
+  "center": [
+   -3.142,
+   -0.696,
+   1.698
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.466,
+   0.731,
+   0.603
+  ],
+  "center": [
+   2.883,
+   -0.634,
+   1.926
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.723,
+   0.776,
+   0.366
+  ],
+  "center": [
+   3.056,
+   -0.464,
+   1.747
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.771,
+   0.791,
+   0.325
+  ],
+  "center": [
+   3.093,
+   -0.954,
+   1.707
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.77,
+   0.783,
+   0.319
+  ],
+  "center": [
+   -3.172,
+   -0.78,
+   1.634
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.765,
+   0.772,
+   0.317
+  ],
+  "center": [
+   -3.172,
+   -0.775,
+   1.614
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_rock_01",
+  "size": [
+   0.566,
+   0.453,
+   0.686
+  ],
+  "center": [
+   -3.24,
+   -0.119,
+   0.271
+  ],
+  "tris": 26,
+  "verts": 15,
+  "faces": 19,
+  "quad_share": 0.368,
+  "mean_dihedral": 47.9,
+  "sharp_share_30": 0.781
+ },
+ {
+  "object": "mushroom_spot_06",
+  "size": [
+   0.633,
+   0.71,
+   0.372
+  ],
+  "center": [
+   -3.277,
+   -0.498,
+   3.649
+  ],
+  "tris": 80,
+  "verts": 42,
+  "faces": 50,
+  "quad_share": 0.6,
+  "mean_dihedral": 28.6,
+  "sharp_share_30": 0.311
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.715,
+   0.756,
+   0.304
+  ],
+  "center": [
+   3.073,
+   -0.805,
+   1.711
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.623,
+   0.431,
+   0.606
+  ],
+  "center": [
+   -2.758,
+   -0.35,
+   1.883
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_minicap_01",
+  "size": [
+   0.699,
+   0.667,
+   0.337
+  ],
+  "center": [
+   -2.135,
+   -2.408,
+   0.742
+  ],
+  "tris": 62,
+  "verts": 33,
+  "faces": 50,
+  "quad_share": 0.24,
+  "mean_dihedral": 27.2,
+  "sharp_share_30": 0.259
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.673,
+   0.43,
+   0.532
+  ],
+  "center": [
+   -1.794,
+   -2.378,
+   0.884
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.664,
+   0.716,
+   0.314
+  ],
+  "center": [
+   3.035,
+   -0.877,
+   1.724
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.668,
+   0.572,
+   0.36
+  ],
+  "center": [
+   -1.78,
+   -2.482,
+   0.77
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.672,
+   0.684,
+   0.291
+  ],
+  "center": [
+   -3.117,
+   -0.324,
+   1.622
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.505,
+   0.635,
+   0.413
+  ],
+  "center": [
+   -3.007,
+   -0.473,
+   1.757
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.661,
+   0.573,
+   0.345
+  ],
+  "center": [
+   1.689,
+   -2.933,
+   0.714
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.467,
+   0.61,
+   0.416
+  ],
+  "center": [
+   2.672,
+   -1.797,
+   0.647
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_rock_06",
+  "size": [
+   0.633,
+   0.386,
+   0.48
+  ],
+  "center": [
+   -1.192,
+   2.534,
+   0.19
+  ],
+  "tris": 26,
+  "verts": 15,
+  "faces": 22,
+  "quad_share": 0.182,
+  "mean_dihedral": 43.5,
+  "sharp_share_30": 0.714
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.632,
+   0.672,
+   0.276
+  ],
+  "center": [
+   3.028,
+   -0.612,
+   1.699
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.514,
+   0.624,
+   0.365
+  ],
+  "center": [
+   2.062,
+   -2.546,
+   0.731
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.6,
+   0.414,
+   0.469
+  ],
+  "center": [
+   -1.839,
+   -2.374,
+   0.847
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.34,
+   0.626,
+   0.538
+  ],
+  "center": [
+   -2.982,
+   0.923,
+   0.808
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.604,
+   0.386,
+   0.49
+  ],
+  "center": [
+   1.765,
+   -2.804,
+   0.815
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_minicap_04",
+  "size": [
+   0.637,
+   0.603,
+   0.297
+  ],
+  "center": [
+   -1.862,
+   2.726,
+   0.652
+  ],
+  "tris": 62,
+  "verts": 33,
+  "faces": 53,
+  "quad_share": 0.17,
+  "mean_dihedral": 26.3,
+  "sharp_share_30": 0.226
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.645,
+   0.641,
+   0.267
+  ],
+  "center": [
+   -2.205,
+   -2.251,
+   0.611
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.638,
+   0.581,
+   0.297
+  ],
+  "center": [
+   2.692,
+   -1.144,
+   1.721
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.638,
+   0.639,
+   0.267
+  ],
+  "center": [
+   3.036,
+   -0.522,
+   1.624
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.627,
+   0.661,
+   0.262
+  ],
+  "center": [
+   -2.191,
+   -2.155,
+   0.698
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.623,
+   0.66,
+   0.261
+  ],
+  "center": [
+   -2.19,
+   -2.115,
+   0.699
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.505,
+   0.588,
+   0.36
+  ],
+  "center": [
+   2.05,
+   -2.709,
+   0.722
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.602,
+   0.599,
+   0.293
+  ],
+  "center": [
+   2.969,
+   -1.042,
+   1.687
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.521,
+   0.6,
+   0.337
+  ],
+  "center": [
+   2.065,
+   -2.669,
+   0.71
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.59,
+   0.494,
+   0.359
+  ],
+  "center": [
+   -1.874,
+   -2.433,
+   0.773
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.412,
+   0.56,
+   0.453
+  ],
+  "center": [
+   -2.033,
+   -2.222,
+   0.835
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.611,
+   0.583,
+   0.293
+  ],
+  "center": [
+   -2.907,
+   -0.982,
+   1.652
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.616,
+   0.61,
+   0.275
+  ],
+  "center": [
+   3.023,
+   -0.955,
+   1.567
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.491,
+   0.552,
+   0.38
+  ],
+  "center": [
+   -2.967,
+   -0.785,
+   1.729
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.356,
+   0.586,
+   0.484
+  ],
+  "center": [
+   -2.002,
+   -2.056,
+   0.862
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.578,
+   0.615,
+   0.284
+  ],
+  "center": [
+   -3.059,
+   -0.782,
+   1.654
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.632,
+   0.635,
+   0.25
+  ],
+  "center": [
+   1.799,
+   -2.987,
+   0.566
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.44,
+   0.567,
+   0.396
+  ],
+  "center": [
+   2.011,
+   -2.645,
+   0.754
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.634,
+   0.63,
+   0.247
+  ],
+  "center": [
+   1.81,
+   -2.981,
+   0.6
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.493,
+   0.563,
+   0.353
+  ],
+  "center": [
+   -2.995,
+   -0.783,
+   1.71
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_signframe_02",
+  "size": [
+   0.12,
+   0.967,
+   0.84
+  ],
+  "center": [
+   -1.27,
+   -1.458,
+   2.56
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signframe_02",
+  "size": [
+   0.12,
+   0.967,
+   0.84
+  ],
+  "center": [
+   0.96,
+   -1.458,
+   2.56
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.436,
+   0.558,
+   0.392
+  ],
+  "center": [
+   -3.056,
+   1.011,
+   0.714
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.508,
+   0.414,
+   0.452
+  ],
+  "center": [
+   -1.808,
+   -2.191,
+   0.51
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 20,
+  "quad_share": 0.2,
+  "mean_dihedral": 42.8,
+  "sharp_share_30": 0.594
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.477,
+   0.573,
+   0.345
+  ],
+  "center": [
+   2.04,
+   -2.632,
+   0.72
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.528,
+   0.429,
+   0.403
+  ],
+  "center": [
+   2.36,
+   -1.809,
+   0.352
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 23,
+  "quad_share": 0.043,
+  "mean_dihedral": 40.9,
+  "sharp_share_30": 0.686
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.555,
+   0.397,
+   0.414
+  ],
+  "center": [
+   1.726,
+   -2.496,
+   0.464
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 20,
+  "quad_share": 0.2,
+  "mean_dihedral": 48.3,
+  "sharp_share_30": 0.625
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.341,
+   0.546,
+   0.476
+  ],
+  "center": [
+   0.993,
+   2.682,
+   0.761
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.607,
+   0.589,
+   0.241
+  ],
+  "center": [
+   2.72,
+   -1.16,
+   1.667
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.51,
+   0.449,
+   0.356
+  ],
+  "center": [
+   0.757,
+   2.614,
+   0.442
+  ],
+  "tris": 22,
+  "verts": 13,
+  "faces": 19,
+  "quad_share": 0.158,
+  "mean_dihedral": 47.4,
+  "sharp_share_30": 0.633
+ },
+ {
+  "object": "mushroom_signframe_01",
+  "size": [
+   0.12,
+   0.967,
+   0.7
+  ],
+  "center": [
+   -1.11,
+   -1.458,
+   3.27
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signframe_01",
+  "size": [
+   0.12,
+   0.967,
+   0.7
+  ],
+  "center": [
+   0.79,
+   -1.458,
+   3.27
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.529,
+   0.419,
+   0.363
+  ],
+  "center": [
+   0.872,
+   2.889,
+   0.688
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_02",
+  "size": [
+   0.532,
+   0.53,
+   0.283
+  ],
+  "center": [
+   -2.986,
+   -0.855,
+   1.651
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.569,
+   0.594,
+   0.234
+  ],
+  "center": [
+   -3.153,
+   0.984,
+   0.601
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_minicap_03",
+  "size": [
+   0.555,
+   0.527,
+   0.267
+  ],
+  "center": [
+   2.208,
+   -2.252,
+   0.586
+  ],
+  "tris": 62,
+  "verts": 33,
+  "faces": 51,
+  "quad_share": 0.216,
+  "mean_dihedral": 27.0,
+  "sharp_share_30": 0.207
+ },
+ {
+  "object": "mushroom_bush_03",
+  "size": [
+   0.546,
+   0.545,
+   0.262
+  ],
+  "center": [
+   2.846,
+   -1.122,
+   1.623
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.588,
+   0.582,
+   0.222
+  ],
+  "center": [
+   2.41,
+   -2.267,
+   0.484
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.543,
+   0.303,
+   0.459
+  ],
+  "center": [
+   0.775,
+   2.806,
+   0.757
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.483,
+   0.384,
+   0.405
+  ],
+  "center": [
+   1.846,
+   -2.776,
+   0.763
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.518,
+   0.544,
+   0.262
+  ],
+  "center": [
+   -2.726,
+   0.908,
+   0.399
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 24,
+  "quad_share": 0.0,
+  "mean_dihedral": 40.9,
+  "sharp_share_30": 0.528
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.546,
+   0.581,
+   0.232
+  ],
+  "center": [
+   2.74,
+   -1.896,
+   0.524
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.525,
+   0.462,
+   0.291
+  ],
+  "center": [
+   1.848,
+   -2.87,
+   0.684
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.579,
+   0.56,
+   0.217
+  ],
+  "center": [
+   0.782,
+   2.993,
+   0.579
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_ministem_01",
+  "size": [
+   0.32,
+   0.307,
+   0.716
+  ],
+  "center": [
+   -2.179,
+   -2.417,
+   0.303
+  ],
+  "tris": 48,
+  "verts": 26,
+  "faces": 32,
+  "quad_share": 0.5,
+  "mean_dihedral": 39.2,
+  "sharp_share_30": 0.571
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.519,
+   0.304,
+   0.438
+  ],
+  "center": [
+   1.745,
+   -2.756,
+   0.794
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.39,
+   0.435,
+   0.386
+  ],
+  "center": [
+   -2.957,
+   0.747,
+   0.713
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.534,
+   0.534,
+   0.226
+  ],
+  "center": [
+   -3.135,
+   0.745,
+   0.545
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_rock_03",
+  "size": [
+   0.442,
+   0.405,
+   0.355
+  ],
+  "center": [
+   1.689,
+   -2.715,
+   0.134
+  ],
+  "tris": 26,
+  "verts": 15,
+  "faces": 23,
+  "quad_share": 0.13,
+  "mean_dihedral": 40.8,
+  "sharp_share_30": 0.583
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.541,
+   0.509,
+   0.222
+  ],
+  "center": [
+   -1.843,
+   -2.461,
+   0.681
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.444,
+   0.487,
+   0.278
+  ],
+  "center": [
+   2.659,
+   -2.058,
+   0.556
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.469,
+   0.287,
+   0.442
+  ],
+  "center": [
+   -2.83,
+   0.743,
+   0.759
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.359,
+   0.441,
+   0.369
+  ],
+  "center": [
+   2.574,
+   -1.733,
+   0.625
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.448,
+   0.335,
+   0.389
+  ],
+  "center": [
+   0.66,
+   2.805,
+   0.712
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.539,
+   0.527,
+   0.205
+  ],
+  "center": [
+   0.679,
+   2.975,
+   0.564
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.384,
+   0.483,
+   0.302
+  ],
+  "center": [
+   2.637,
+   -1.856,
+   0.586
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.489,
+   0.49,
+   0.232
+  ],
+  "center": [
+   2.7,
+   -2.086,
+   0.465
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.506,
+   0.525,
+   0.206
+  ],
+  "center": [
+   2.72,
+   -1.96,
+   0.503
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.498,
+   0.516,
+   0.211
+  ],
+  "center": [
+   2.068,
+   -2.68,
+   0.621
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.503,
+   0.523,
+   0.2
+  ],
+  "center": [
+   -3.124,
+   0.879,
+   0.582
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.485,
+   0.516,
+   0.208
+  ],
+  "center": [
+   2.708,
+   -1.898,
+   0.512
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.481,
+   0.431,
+   0.245
+  ],
+  "center": [
+   0.882,
+   2.909,
+   0.612
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.405,
+   0.461,
+   0.27
+  ],
+  "center": [
+   2.646,
+   -2.015,
+   0.557
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.507,
+   0.515,
+   0.193
+  ],
+  "center": [
+   2.085,
+   -2.589,
+   0.591
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_ministem_04",
+  "size": [
+   0.283,
+   0.273,
+   0.643
+  ],
+  "center": [
+   -1.837,
+   2.726,
+   0.266
+  ],
+  "tris": 48,
+  "verts": 26,
+  "faces": 32,
+  "quad_share": 0.5,
+  "mean_dihedral": 39.1,
+  "sharp_share_30": 0.571
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.502,
+   0.471,
+   0.207
+  ],
+  "center": [
+   0.842,
+   2.941,
+   0.583
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.505,
+   0.487,
+   0.193
+  ],
+  "center": [
+   0.713,
+   2.955,
+   0.567
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.449,
+   0.447,
+   0.233
+  ],
+  "center": [
+   -2.07,
+   -2.372,
+   0.578
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.458,
+   0.457,
+   0.223
+  ],
+  "center": [
+   -2.053,
+   -2.36,
+   0.665
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_rock_02",
+  "size": [
+   0.399,
+   0.365,
+   0.319
+  ],
+  "center": [
+   -1.805,
+   -2.393,
+   0.109
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 21,
+  "quad_share": 0.143,
+  "mean_dihedral": 45.5,
+  "sharp_share_30": 0.636
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.378,
+   0.447,
+   0.271
+  ],
+  "center": [
+   -3.036,
+   1.007,
+   0.644
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.483,
+   0.446,
+   0.202
+  ],
+  "center": [
+   0.811,
+   2.928,
+   0.585
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.414,
+   0.318,
+   0.328
+  ],
+  "center": [
+   -2.875,
+   0.687,
+   0.685
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.4,
+   0.304,
+   0.341
+  ],
+  "center": [
+   -2.869,
+   1.097,
+   0.696
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.427,
+   0.464,
+   0.202
+  ],
+  "center": [
+   -3.076,
+   0.978,
+   0.595
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_minicap_02",
+  "size": [
+   0.449,
+   0.427,
+   0.208
+  ],
+  "center": [
+   -2.647,
+   -2.4,
+   0.456
+  ],
+  "tris": 62,
+  "verts": 33,
+  "faces": 50,
+  "quad_share": 0.24,
+  "mean_dihedral": 27.1,
+  "sharp_share_30": 0.272
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.429,
+   0.413,
+   0.222
+  ],
+  "center": [
+   -1.973,
+   -2.381,
+   0.682
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.422,
+   0.326,
+   0.279
+  ],
+  "center": [
+   -0.981,
+   -3.091,
+   0.373
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.428,
+   0.425,
+   0.208
+  ],
+  "center": [
+   1.936,
+   -2.854,
+   0.584
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.354,
+   0.327,
+   0.318
+  ],
+  "center": [
+   0.622,
+   2.768,
+   0.669
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.431,
+   0.424,
+   0.2
+  ],
+  "center": [
+   -1.972,
+   -2.406,
+   0.643
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_04",
+  "size": [
+   0.441,
+   0.425,
+   0.19
+  ],
+  "center": [
+   1.865,
+   -2.861,
+   0.61
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_07",
+  "size": [
+   0.404,
+   0.438,
+   0.194
+  ],
+  "center": [
+   -3.061,
+   0.806,
+   0.59
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.426,
+   0.45,
+   0.179
+  ],
+  "center": [
+   2.68,
+   -1.824,
+   0.495
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.397,
+   0.29,
+   0.298
+  ],
+  "center": [
+   -1.017,
+   -2.83,
+   0.166
+  ],
+  "tris": 24,
+  "verts": 14,
+  "faces": 22,
+  "quad_share": 0.091,
+  "mean_dihedral": 41.3,
+  "sharp_share_30": 0.735
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.409,
+   0.261,
+   0.321
+  ],
+  "center": [
+   -1.001,
+   -3.046,
+   0.403
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_ministem_03",
+  "size": [
+   0.239,
+   0.239,
+   0.585
+  ],
+  "center": [
+   2.183,
+   -2.248,
+   0.239
+  ],
+  "tris": 48,
+  "verts": 26,
+  "faces": 32,
+  "quad_share": 0.5,
+  "mean_dihedral": 39.1,
+  "sharp_share_30": 0.571
+ },
+ {
+  "object": "mushroom_bush_08",
+  "size": [
+   0.416,
+   0.38,
+   0.203
+  ],
+  "center": [
+   2.489,
+   -1.584,
+   0.516
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_lanternglass_01",
+  "size": [
+   0.26,
+   0.3,
+   0.41
+  ],
+  "center": [
+   -0.97,
+   -2.032,
+   1.705
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 20,
+  "quad_share": 0.6,
+  "mean_dihedral": 50.0,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "mushroom_lanternglass_02",
+  "size": [
+   0.26,
+   0.3,
+   0.41
+  ],
+  "center": [
+   0.67,
+   -2.032,
+   1.705
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 20,
+  "quad_share": 0.6,
+  "mean_dihedral": 50.0,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.372,
+   0.368,
+   0.232
+  ],
+  "center": [
+   -1.959,
+   -2.326,
+   0.697
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_06",
+  "size": [
+   0.339,
+   0.305,
+   0.286
+  ],
+  "center": [
+   0.906,
+   2.777,
+   0.652
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_01",
+  "size": [
+   0.385,
+   0.384,
+   0.193
+  ],
+  "center": [
+   -2.05,
+   -2.32,
+   0.614
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.38,
+   0.279,
+   0.265
+  ],
+  "center": [
+   -1.019,
+   -3.064,
+   0.369
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_rock_07",
+  "size": [
+   0.353,
+   0.266,
+   0.269
+  ],
+  "center": [
+   2.433,
+   2.077,
+   0.074
+  ],
+  "tris": 28,
+  "verts": 16,
+  "faces": 23,
+  "quad_share": 0.217,
+  "mean_dihedral": 43.2,
+  "sharp_share_30": 0.703
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.32,
+   0.319,
+   0.24
+  ],
+  "center": [
+   -1.161,
+   -3.033,
+   0.345
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.267,
+   0.343,
+   0.255
+  ],
+  "center": [
+   -0.825,
+   -2.959,
+   0.36
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.363,
+   0.348,
+   0.163
+  ],
+  "center": [
+   -0.878,
+   -3.111,
+   0.289
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.355,
+   0.355,
+   0.159
+  ],
+  "center": [
+   -1.148,
+   -3.119,
+   0.248
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_ministem_02",
+  "size": [
+   0.209,
+   0.199,
+   0.481
+  ],
+  "center": [
+   -2.623,
+   -2.402,
+   0.186
+  ],
+  "tris": 48,
+  "verts": 26,
+  "faces": 32,
+  "quad_share": 0.5,
+  "mean_dihedral": 39.2,
+  "sharp_share_30": 0.571
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.346,
+   0.4,
+   0.14
+  ],
+  "center": [
+   -0.97,
+   -2.032,
+   1.96
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 20,
+  "quad_share": 0.6,
+  "mean_dihedral": 46.5,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.346,
+   0.4,
+   0.14
+  ],
+  "center": [
+   0.67,
+   -2.032,
+   1.96
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 20,
+  "quad_share": 0.6,
+  "mean_dihedral": 46.5,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.329,
+   0.38,
+   0.14
+  ],
+  "center": [
+   -0.97,
+   -2.032,
+   1.45
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 20,
+  "quad_share": 0.6,
+  "mean_dihedral": 47.0,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.329,
+   0.38,
+   0.14
+  ],
+  "center": [
+   0.67,
+   -2.032,
+   1.45
+  ],
+  "tris": 32,
+  "verts": 18,
+  "faces": 20,
+  "quad_share": 0.6,
+  "mean_dihedral": 47.0,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_bush_05",
+  "size": [
+   0.297,
+   0.289,
+   0.132
+  ],
+  "center": [
+   -1.136,
+   -3.081,
+   0.27
+  ],
+  "tris": 8,
+  "verts": 6,
+  "faces": 8,
+  "quad_share": 0.0,
+  "mean_dihedral": 67.4,
+  "sharp_share_30": 0.833
+ },
+ {
+  "object": "mushroom_signicon_01",
+  "size": [
+   0.4,
+   0.05,
+   0.41
+  ],
+  "center": [
+   -0.13,
+   -1.907,
+   3.265
+  ],
+  "tris": 48,
+  "verts": 26,
+  "faces": 35,
+  "quad_share": 0.371,
+  "mean_dihedral": 52.0,
+  "sharp_share_30": 0.542
+ },
+ {
+  "object": "mushroom_signicon_02",
+  "size": [
+   0.28,
+   0.05,
+   0.38
+  ],
+  "center": [
+   -0.77,
+   -1.907,
+   2.57
+  ],
+  "tris": 52,
+  "verts": 28,
+  "faces": 38,
+  "quad_share": 0.368,
+  "mean_dihedral": 56.2,
+  "sharp_share_30": 0.656
+ },
+ {
+  "object": "mushroom_spot_07",
+  "size": [
+   0.182,
+   0.181,
+   0.101
+  ],
+  "center": [
+   -2.213,
+   -2.458,
+   0.878
+  ],
+  "tris": 64,
+  "verts": 34,
+  "faces": 40,
+  "quad_share": 0.6,
+  "mean_dihedral": 31.6,
+  "sharp_share_30": 0.417
+ },
+ {
+  "object": "mushroom_spot_08",
+  "size": [
+   0.138,
+   0.119,
+   0.109
+  ],
+  "center": [
+   -2.022,
+   -2.57,
+   0.828
+  ],
+  "tris": 64,
+  "verts": 34,
+  "faces": 40,
+  "quad_share": 0.6,
+  "mean_dihedral": 31.1,
+  "sharp_share_30": 0.417
+ },
+ {
+  "object": "mushroom_spot_10",
+  "size": [
+   0.157,
+   0.125,
+   0.09
+  ],
+  "center": [
+   2.224,
+   -2.316,
+   0.696
+  ],
+  "tris": 64,
+  "verts": 34,
+  "faces": 40,
+  "quad_share": 0.6,
+  "mean_dihedral": 31.4,
+  "sharp_share_30": 0.417
+ },
+ {
+  "object": "mushroom_rock_04",
+  "size": [
+   0.115,
+   0.131,
+   0.1
+  ],
+  "center": [
+   2.028,
+   -2.797,
+   -0.027
+  ],
+  "tris": 28,
+  "verts": 16,
+  "faces": 23,
+  "quad_share": 0.217,
+  "mean_dihedral": 43.7,
+  "sharp_share_30": 0.676
+ },
+ {
+  "object": "mushroom_spot_09",
+  "size": [
+   0.115,
+   0.102,
+   0.086
+  ],
+  "center": [
+   -2.6,
+   -2.452,
+   0.546
+  ],
+  "tris": 64,
+  "verts": 34,
+  "faces": 40,
+  "quad_share": 0.6,
+  "mean_dihedral": 33.0,
+  "sharp_share_30": 0.472
+ },
+ {
+  "object": "mushroom_rock_05",
+  "size": [
+   0.076,
+   0.092,
+   0.081
+  ],
+  "center": [
+   1.904,
+   -3.006,
+   -0.035
+  ],
+  "tris": 26,
+  "verts": 15,
+  "faces": 21,
+  "quad_share": 0.238,
+  "mean_dihedral": 42.9,
+  "sharp_share_30": 0.676
+ },
+ {
+  "object": "mushroom_signdash_01",
+  "size": [
+   0.18,
+   0.05,
+   0.06
+  ],
+  "center": [
+   -0.48,
+   -1.907,
+   2.56
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signdash_02",
+  "size": [
+   0.18,
+   0.05,
+   0.06
+  ],
+  "center": [
+   -0.22,
+   -1.907,
+   2.56
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signdash_03",
+  "size": [
+   0.18,
+   0.05,
+   0.06
+  ],
+  "center": [
+   0.04,
+   -1.907,
+   2.56
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signdash_04",
+  "size": [
+   0.18,
+   0.05,
+   0.06
+  ],
+  "center": [
+   0.3,
+   -1.907,
+   2.56
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   -0.836,
+   -1.954,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   -0.97,
+   -1.877,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   -1.104,
+   -1.954,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   -1.104,
+   -2.109,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   -0.97,
+   -2.187,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   -0.836,
+   -2.109,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   0.804,
+   -1.954,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   0.67,
+   -1.877,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   0.536,
+   -1.954,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   0.536,
+   -2.109,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   0.67,
+   -2.187,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.036,
+   0.036,
+   0.41
+  ],
+  "center": [
+   0.804,
+   -2.109,
+   1.705
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_01",
+  "size": [
+   0.05,
+   0.05,
+   0.17
+  ],
+  "center": [
+   -0.97,
+   -2.032,
+   2.065
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_lantern_02",
+  "size": [
+   0.05,
+   0.05,
+   0.17
+  ],
+  "center": [
+   0.67,
+   -2.032,
+   2.065
+  ],
+  "tris": 12,
+  "verts": 8,
+  "faces": 6,
+  "quad_share": 1.0,
+  "mean_dihedral": 90.0,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "mushroom_signbolt_01",
+  "size": [
+   0.09,
+   0.05,
+   0.078
+  ],
+  "center": [
+   -1.27,
+   -2.107,
+   2.185
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.75
+ },
+ {
+  "object": "mushroom_signbolt_02",
+  "size": [
+   0.09,
+   0.05,
+   0.078
+  ],
+  "center": [
+   0.96,
+   -2.107,
+   2.185
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.75
+ },
+ {
+  "object": "mushroom_signbolt_03",
+  "size": [
+   0.09,
+   0.05,
+   0.078
+  ],
+  "center": [
+   -1.27,
+   -1.957,
+   2.94
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.75
+ },
+ {
+  "object": "mushroom_signbolt_04",
+  "size": [
+   0.09,
+   0.05,
+   0.078
+  ],
+  "center": [
+   0.96,
+   -1.957,
+   2.94
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.75
+ },
+ {
+  "object": "mushroom_signbolt_05",
+  "size": [
+   0.09,
+   0.05,
+   0.078
+  ],
+  "center": [
+   -1.11,
+   -1.957,
+   3.0
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.75
+ },
+ {
+  "object": "mushroom_signbolt_06",
+  "size": [
+   0.09,
+   0.05,
+   0.078
+  ],
+  "center": [
+   0.79,
+   -1.957,
+   3.0
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 14,
+  "quad_share": 0.429,
+  "mean_dihedral": 60.0,
+  "sharp_share_30": 0.75
+ }
+]

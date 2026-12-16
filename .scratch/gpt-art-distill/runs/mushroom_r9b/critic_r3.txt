@@ -1,0 +1,53 @@
+**1. Trunk is a straight-sided tent, not the concept's flared, rooted stem**
+- **What:** In the concept the trunk is concave. It has a narrow neck under the gills and flares wide at the ground into broad root lobes with deep vertical grooves. The model's trunk is a near-linear cone. Its back shows evenly spaced, shallow, sheet-like folds, so it reads like a draped cloth. The bottom edge is scalloped like a hem instead of sitting heavy on the ground.
+- **Where:** Back view (whole trunk), side view (right half of the trunk profile), 3/4 view (lower right).
+- **Fix:**
+  - Re-profile the trunk as a concave curve. The neck should be about 40% of the base width, and most of the flare should sit in the lower third.
+  - Build 5–7 root buttresses of unequal width. Each one swells out and plants flat on the ground, with no hem.
+  - Cut the grooves between the lobes, deep and following the lobes.
+  - Put the horizontal loops in the flare zone where the curvature changes. Leave the straight upper neck sparse.
+
+**2. Cap underside is a flat plate with sparse spikes, and it does not blend into the trunk**
+- **What:** In the concept the rim rolls under as a thick lip. About 25–30 tapered gill blades radiate from that lip and flow down into the trunk's flutes. In the model:
+  - The wireframe shows a separate flat cylinder disc under the dome.
+  - The gills are a few large triangular spikes with gaps between them.
+  - The trunk top ends in a jagged, crumpled collar (back view, under the cap) instead of merging into the gills.
+- **Where:** Front view (cap underside), back view (trunk–cap junction), 3/4 wireframe (the flat disc).
+- **Fix:**
+  - Delete the disc. Model the underside as a shallow inverted cone running from the rolled rim lip (2–3 loops for the curl) up to the trunk neck.
+  - Build about 28 gill blades of varied width. Each should be wide at the rim and taper to a point where it fuses into a trunk flute.
+  - Remove the collar ring so the trunk grooves continue straight into the gills.
+
+**3. Side mushrooms are primitive domes on cylinders, with wrong size and placement**
+- **What:**
+  - The right side cap is a plain hemisphere with a tiny bump on top, and its stem is a straight cylinder. The wireframe shows ring/cylinder caps with no underside detail.
+  - In the side view the stem plugs into a dark hole in the trunk instead of growing out of it.
+  - In the concept the right mushroom is clearly bigger and higher (its cap almost touches the main gills), and the left one is smaller and lower. Both have rolled rims and gills, and their stems curve outward and flare into the trunk. In the model both caps sit at about the same height and size.
+- **Where:** 3/4 view (right mushroom), side view (stem joint), front view (relative heights).
+- **Fix:**
+  - Scale the right cap to about 1.4× the left. Raise it to just under the main rim, and drop the left one by about 15% of total height.
+  - Reshape both caps as flattened domes with a rolled lip and 10–14 gills.
+  - Bend each stem outward in an S-curve, flare its base, and blend it into the trunk surface with a fillet. Remove the hole.
+
+**4. Entrance is a bolted-on wooden gate instead of a tunnel carved into the trunk**
+- **What:** The concept entrance is a deep tunnel cut into the trunk, framed by concentric inset rings of trunk material. The lanterns hang on chains from the sign. The model instead has:
+  - A protruding double arch with posts.
+  - Lanterns on separate poles.
+  - A flat stepped floor slab that sticks out of the base (3/4 view, bottom left).
+  - A shallow interior that ends in a visible dome.
+- **Where:** Front view (doorway), 3/4 view (frame and slab), 3/4 wireframe (dense knot of geometry around the door).
+- **Fix:**
+  - Remove the arch frame, posts and slab.
+  - Boolean or retopo the opening into the trunk, with 3 stepped inset rings that follow the trunk's curvature.
+  - Push the tunnel depth to at least 1× the opening width, fading to dark.
+  - Hang the two lanterns from the bottom corners of the lower sign board.
+  - Move the tris saved from the frame into the ring bevels.
+
+**5. Cap spots are sunken craters and undersized, and the crown is too peaked**
+- **What:** The concept's spots are raised, soft-edged plateaus. The top one is huge, about 30% of the cap width, sitting right of the crown. The left one is medium. The model's front spots read as recessed dishes with a beveled rim, and the top spot is about half the concept's size. The cap also rises to a cone-like peak instead of the concept's broad, rounded crown.
+- **Where:** Front view (both spots, crown), 3/4 view (top spot).
+- **Fix:**
+  - Invert the spots to sit about 2–3% proud of the cap surface, with a rounded bevel of 2 segments.
+  - Scale the top spot to about 30% of the cap width and the left spot to about 15%.
+  - Flatten and widen the crown into a broad dome while keeping the leftward tilt.
+  - Add a support loop around each spot so the cap's curvature stays continuous between them.

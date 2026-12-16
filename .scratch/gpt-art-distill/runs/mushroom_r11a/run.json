@@ -1,0 +1,6 @@
+{
+  "blend": ".scratch/gpt-art-distill/runs/mushroom_r11a/mushroom.blend",
+  "prefix": "mushroom",
+  "concept": ".scratch/gpt-art-distill/concepts/mushroom.png",
+  "min_parts": 10
+}

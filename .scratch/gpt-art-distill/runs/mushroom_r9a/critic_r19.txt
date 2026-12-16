@@ -1,0 +1,61 @@
+**1. Main cap is a puck, not the concept's domed, drooping cap**
+- **What's wrong:** The cap has a flat top, a near-vertical straight side wall and a hard bottom edge. The concept has a high crown, a rim that droops low on the front-left and lifts on the right, and a wavy edge. Its thick red lip rolls under, so the rim reads as a band from below. The cap surface also shows thin horizontal shading stripes, not the concept's large irregular facet planes.
+- **Where:**
+  - Side view: the cap reads as a slab, and its wall is about ⅓ of the cap's height.
+  - Front view: the top is flat and the rim is thin, nearly level.
+  - Back view: banded shading.
+- **Fix:**
+  - Raise the crown about 25% and soften the wall into one convex curve that rolls under into a lip. Make the lip about 6–8% of the cap diameter thick, and recess the gills behind it.
+  - Pull the front-left rim down 10–15% and lift the right. Add 2–3 broad undulations to the rim.
+  - Re-cut the top into large planar facets, or harden normals on the facet borders, so it shades like the concept.
+
+**2. Gills and the trunk-to-cap junction are flat planks on a disc**
+- **What's wrong:** The underside reads as a flat disc. The gills are thin rectangular cards hanging straight down, and the trunk butts into the disc with no transition. In the concept, about 20 thick wedge gills radiate from the trunk and the trunk flares up into them. The wireframe shows a dense concentric-loop disc buried under the cap, which costs tris but adds no visible form.
+- **Where:**
+  - 3/4 view: slats under the front rim.
+  - Front view: gills barely read.
+  - Wireframe: dense band at the underside.
+- **Fix:**
+  - Rebuild the gills as curved wedges that follow the underside dome. Make them about 1.5× thicker at the stem, tapering to the rim, and vary their width slightly.
+  - Flare the top 20–25% of the trunk outward so it flows into the gill roots.
+  - Delete the hidden disc and its loops.
+
+**3. Side mushrooms are primitives stuck onto the trunk**
+- **What's wrong:**
+  - **Stems:** They are thin, straight tubes with hard intersections. A bare cylinder stub pokes out under the right sub-cap. In the concept the stems are thick, curve outward, bulge from the lower trunk and merge with the root flare.
+  - **Caps:** They are tall helmets with a low segment count. The side-view silhouette shows about 12–16 hard facets, much coarser than the main cap. The concept's caps are wide, flatter domes with a rolled rim and visible gills.
+- **Where:**
+  - 3/4 view: right stem and stub.
+  - Front view: both stems.
+  - Side view: right sub-cap silhouette.
+- **Fix:**
+  - Thicken each stem base to about 40–50% of its sub-cap width and give it an S-curve. Root it in the trunk's lower third with bridged loops and a filleted blend. Delete the stub.
+  - Flatten each sub-cap to roughly a 2.2:1 width-to-height ratio, add a rolled lip and wedge gills, and raise the radial segments to about 24 to match the main cap.
+
+**4. Entrance and sign lose the primary focal hierarchy**
+- **What's wrong:**
+  - **Sign:** About ⅓ of the trunk width, thin and flush to the trunk, against about 60% in the concept with two chunky tiers.
+  - **Lanterns:** They do not read.
+  - **Doorway:** It is boxed by a separate wood-and-stone frame with posts that the concept does not have. The concept carves the tunnel into the trunk with concentric rolled rims, and the trunk folds sweep around it.
+  - **Floor:** The slab sticks out flat past the trunk.
+- **Where:** Front and 3/4 views, centre of the trunk.
+- **Fix:**
+  - Scale the sign about 1.7× and stand it 3–5 cm off the trunk. Give it an arched top board, thick rails and corner brackets.
+  - Hang two lantern volumes from the lower board that are big enough to read in silhouette.
+  - Replace the posts with 2–3 bevelled concentric arch rings sculpted into the trunk, and deepen the tunnel.
+  - Trim the floor slab back to the trunk line.
+
+**5. Trunk base is mechanical and the base dressing is wrong**
+- **What's wrong:**
+  - **Back:** 4–5 equal, evenly spaced rounded lobes read like a skirt. This breaks the asymmetry rule.
+  - **Side:** The root lobes separate into what read as two legs.
+  - **Flutes:** The concept's vertical flutes and grooves are missing.
+  - **Base:** A ring of uniform tiny pebbles, which eats tris in the wireframe. The concept has leafy clumps, a few larger rocks and baby mushrooms at the front corners.
+- **Where:**
+  - Back view: lobes.
+  - Side view: lower trunk.
+  - Front and wireframe: the base ring.
+- **Fix:**
+  - Vary the root buttresses: 3 large and 2 small, at uneven angles and lengths, all merging into one flared mass.
+  - Cut 6–8 shallow vertical flutes that run up into the gills.
+  - Replace the pebble ring with 2–3 larger rocks and 2 leaf clumps per front corner, plus the two baby mushrooms. Spend the saved tris on the cap rim and the stem blends.

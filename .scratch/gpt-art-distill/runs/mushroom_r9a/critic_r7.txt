@@ -1,0 +1,56 @@
+1. **The cap underside and gills are missing as a mass.** This is the largest mismatch with the concept.
+   - **Where:** Front and 3/4 views, under the main cap.
+   - **What is wrong:** The concept's second-biggest read is the deep fan of gill fins running from the trunk neck out to the rim. The model shows only a thin dark slit with small scallops. The cap reads as a lid set on a post.
+   - **Fix:**
+     - Hollow the underside into a concave bowl about 15–20% of the cap radius deep.
+     - Model 18–22 radial gill blades. Make them thick at the trunk neck and taper them to the rim. Vary their widths a little.
+     - Roll the rim under into a thick lip, about 8–10% of the radius, so the gills sit inside it.
+     - Apply the same gills and rolled rim to both side mushrooms.
+
+2. **The cap is a level, symmetric lens with weak spots.**
+   - **Where:** Front, side and 3/4 views.
+   - **What is wrong:**
+     - In the concept, the cap droops strongly to the viewer's left, with its rim dropping near the small mushroom. The crown sits right of center and the rim undulates.
+     - The concept's spots are thick raised discs, and the crown spot is about a third of the cap width. On the model they are shallow embossed outlines. The crown spot almost vanishes from the front.
+     - Horizontal shading bands are visible on the cap in the side view.
+   - **Fix:**
+     - Tilt the cap 8–10° down on the left and push the crown about 10% to the right.
+     - Add 2–3 soft undulations to the rim.
+     - Make the spots convex discs about 4–6% of the cap radius high, with a rounded edge bevel. Scale the crown spot up to concept size.
+     - Fix the banding: move the evenly spaced horizontal loops from the flat top toward the rim, where the curvature changes, and set smooth shading.
+
+3. **The trunk reads as a primitive cone.**
+   - **Where:** Side and back views most clearly; also the front.
+   - **What is wrong:**
+     - The concept trunk is massive. It has an S-curved, concave flare and strong vertical root flutes.
+     - The model is a smooth, straight-sided taper. Its base ends in a flat, faceted skirt with hard angular corners where it meets the ground.
+   - **Fix:**
+     - Widen the base to about 75% of the cap width and the neck to about 45%.
+     - Curve the profile concave, so it flares fast near the ground.
+     - Add 6–8 vertical buttress flutes that run from the gills into the ground and fan out at the base.
+     - Raise radial segments at the base to 32 or more so the footprint silhouette stops faceting.
+     - Bevel the ground contact instead of ending on a hard edge.
+
+4. **The entrance is architectural, not carved into the trunk.**
+   - **Where:** Front and 3/4 views, at the door.
+   - **What is wrong:**
+     - The concept has a deep, round arch tunnel with stepped concentric ring lips that flow out of the trunk.
+     - The model has a square-shouldered portal frame with flat pillars. A wedge ramp sticks out of the trunk like a separate box, which is clearly visible in the 3/4 view.
+   - **Fix:**
+     - Replace the frame with 3 stepped concentric arch bevels cut into the trunk. Round each lip.
+     - Make the tunnel at least half as deep as the trunk radius at that height, so it reads as dark.
+     - Make the floor flush with the ground and delete the protruding ramp.
+     - Scale the sign boards up about 20% and give the plank edges a chamfer so they read in gray.
+
+5. **The side mushrooms look assembled, not grown.**
+   - **Where:** Side view (stem in front of the trunk) and 3/4 view (right mushroom).
+   - **What is wrong:**
+     - In the concept, both stems branch out of the trunk and curve outward, with a soft fillet where they join.
+     - On the model, the stems are straight vertical cylinders planted in the ground, with domes set on top.
+     - The right cap presses into the trunk and the main gills, and the wireframe shows interpenetrating shells there.
+   - **Fix:**
+     - Bend each stem outward 20–30° along a curve.
+     - Root each stem into the trunk at about 1/3 trunk height (left) and 1/2 (right), with a blended fillet weld rather than an intersection.
+     - Leave a clear air gap between each side cap and the trunk and main cap.
+     - Thicken the stems at the base (about 1.4× the top width).
+     - Delete the hidden geometry where they intersect, and spend those tris on the stem bend and the cap rims.

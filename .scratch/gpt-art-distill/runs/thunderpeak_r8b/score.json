@@ -1,0 +1,29 @@
+{
+ "gates": {
+  "ngon0": true,
+  "nonmanifold0": true,
+  "zeroarea0": true,
+  "tris_budget": true,
+  "parts_split": true
+ },
+ "G": 1.0,
+ "S": 0.9192,
+ "J": 0.45357142857142857,
+ "J_judge": "omp -p --model anthropic/claude-opus-5-5",
+ "J_spread": 0.07142857142857145,
+ "J_rules": {
+  "proportion": 0.5,
+  "silhouette_volume": 0.5,
+  "asymmetry": 0.75,
+  "transitions": 0.25,
+  "not_primitive": 0.75,
+  "detail_hierarchy": 0.55,
+  "purposeful_edges": 0.25,
+  "clean_topology": 0.1,
+  "gray_appeal": 0.3,
+  "all_views": 0.5,
+  "tris_optimized": 0.4,
+  "concept_fidelity": 0.5
+ },
+ "total": 70.25
+}

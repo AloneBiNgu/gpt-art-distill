@@ -1,0 +1,53 @@
+**1. Cap underside is a flat plate with small sawtooth gills (rules 1, 2, 5, 6)**
+- **What is wrong:** The concept has a deep, concave underside. About 20 thick, rounded radial gills fan out from the trunk top to the rim, and they are the main secondary read of the asset. The model has a flat disc under the cap with a short row of jagged teeth near the edge. The rim reads as a thin slab, not a rolled lip.
+- **Where:** In the front and 3/4 views, the cap underside and rim. In the wireframe, it is a flat disc ring plus a cylindrical collar.
+- **Fix:**
+  - Push the underside up into a cone, concave about 25–30% of the cap height.
+  - Model 18–24 separate gill fins. Each fin should be thick at the rim, taper toward the stem, and have rounded bevels, about 2 segments across.
+  - Run the fins down into a flared collar at the trunk top so they merge into the stem instead of stopping on a flat plane.
+  - Thicken the rim into a rolled lip that curls under, about 1.5× its current thickness.
+
+**2. Trunk reads as a smooth cone or draped cloth, not a fluted root mass (rules 1, 2, 4, 10)**
+- **What is wrong:** The concept trunk is built from thick, rounded vertical flutes. They flare into fat root lobes at the base, and two of them frame the door. The model trunk is a smooth tent. At the base it has thin, sharp, paper-like flaps with a wavy hem.
+- **Where:** The back and side views show it most clearly: the whole trunk and its base hem. In the front view, there are no flutes beside the door.
+- **Fix:**
+  - Sculpt 6–8 rounded vertical buttresses that run from the gill collar to the ground. Separate them with soft, shallow grooves.
+  - Make each root lobe end at the base in a thick, rounded toe rather than a thin flap.
+  - Give the base edge at least 3–4 loops of rounded thickness.
+  - Make the two lobes beside the door the largest, to frame the arch.
+
+**3. Doorway is far too small and shallow (rules 1, 6)**
+- **What is wrong:** In the concept, the tunnel arch is about 38% of the base width and about one third of the trunk height. It has 2–3 stepped, recessed rings and a deep, dark interior, which makes it the focal point. In the model, the arch is about 18% of the base width, with a thin frame and little depth. The sign board and lanterns are shrunk to match.
+- **Where:** Front and 3/4 views, centre of the trunk.
+- **Fix:**
+  - Widen the arch to about 35–40% of the base width and raise it to about one third of the trunk height.
+  - Cut 2–3 concentric inset rings, each stepped back.
+  - Extend the tunnel depth to at least the arch width.
+  - Scale the sign board and lanterns up proportionally so the sign spans just wider than the arch.
+
+**4. Side mushrooms are visibly assembled primitives (rules 4, 5, 6)**
+- **What is wrong:**
+  - The stems are plain bent tubes stuck into the trunk with no blend.
+  - An ellipsoid blob sits on the trunk surface under the right mushroom.
+  - Under each small cap, a smooth hemisphere bowl replaces the gills.
+  - In the side view, the front small mushroom reads as an acorn: a dome stacked on a ball.
+  - In the concept, the stems grow out of the trunk with flared roots and the caps have visible gills.
+- **Where:** Side view, the front small mushroom. 3/4 view, the right mushroom stem joint and the oval blob. Front view, both stem joints.
+- **Fix:**
+  - Delete the ellipsoid blob.
+  - Merge each stem into the trunk with a flared root fillet of 2–3 loops, so the stem leaves the trunk at a sharp upward curve, as in the concept.
+  - Thicken the stems by about 30%.
+  - Replace each hemisphere under-bowl with a concave underside and 10–12 gill fins.
+
+**5. Base dressing reads as noise, and tris are spent in the wrong places (rules 6, 9, 11, 8)**
+- **What is wrong:**
+  - The leaves, rocks and mini-mushrooms are tiny and scattered in a thin ring around the base. Thin, jagged leaf cards disappear in gray, and almost nothing reads from the back.
+  - The concept groups them into two compact clusters flanking the door, with fat leaves and readable rocks and mini-mushrooms.
+  - The wireframe shows dense rings on these small props, interpenetrating shells, and a uniform lat-long sphere grid on the cap with a pole at the top. Meanwhile, the cap rim silhouette and the cap spots get no extra support; the spots have hard, cylinder-like walls.
+- **Where:** All views, the base perimeter. Wireframe, the base props and the cap.
+- **Fix:**
+  - Regroup the props into two clusters at the left and right door jambs. Add one leaf clump on each side behind the trunk.
+  - Scale the leaves 2–3×, give them thickness and a central fold, and use 3–5 broad leaves per clump.
+  - Cut prop tris by about 50%: about 8 sides for the mini-mushroom stems and low-segment rocks.
+  - Rebuild the cap from a quad-sphere or radial disc with no pole. Put the saved loops into the rim curl and the gills.
+  - Give the spots a soft bevel of 2 segments into the cap surface instead of vertical walls.

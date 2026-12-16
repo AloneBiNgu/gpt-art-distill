@@ -1,0 +1,389 @@
+{
+ "file": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\claude_baseline\\mushroom\\mushroom.blend",
+ "collections": {
+  "Collection": []
+ },
+ "non_mesh": [],
+ "meshes": [
+  {
+   "name": "mushroom_cap",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    6.6675,
+    6.2753,
+    3.0493
+   ],
+   "modifiers": [],
+   "verts": 1586,
+   "faces": 1656,
+   "tris_equiv": 3168,
+   "tri": 144,
+   "quad": 1512,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "cap_red"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 1656,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_cap_spots",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    5.1152,
+    4.0631,
+    1.4367
+   ],
+   "modifiers": [],
+   "verts": 390,
+   "faces": 384,
+   "tris_equiv": 672,
+   "tri": 96,
+   "quad": 288,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 96,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 384,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_foliage",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    7.027,
+    5.8253,
+    0.5301
+   ],
+   "modifiers": [],
+   "verts": 900,
+   "faces": 900,
+   "tris_equiv": 900,
+   "tri": 900,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 90,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 720,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "leaf"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 900,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_lanterns",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    1.33,
+    0.35,
+    0.515
+   ],
+   "modifiers": [],
+   "verts": 146,
+   "faces": 122,
+   "tris_equiv": 236,
+   "tri": 8,
+   "quad": 114,
+   "ngon": 0,
+   "islands": 14,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "metal",
+    "lantern_glow"
+   ],
+   "sharp_edges": 224,
+   "smooth_faces": 122,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_minis",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    3.8947,
+    0.6826,
+    0.7123
+   ],
+   "modifiers": [],
+   "verts": 552,
+   "faces": 552,
+   "tris_equiv": 984,
+   "tri": 120,
+   "quad": 432,
+   "ngon": 0,
+   "islands": 12,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 96,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "cream",
+    "cap_red"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 552,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_rocks",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    5.0217,
+    3.3938,
+    0.3321
+   ],
+   "modifiers": [],
+   "verts": 252,
+   "faces": 480,
+   "tris_equiv": 480,
+   "tri": 480,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "rock"
+   ],
+   "sharp_edges": 34,
+   "smooth_faces": 480,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_side_caps",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    6.1102,
+    2.3337,
+    1.7068
+   ],
+   "modifiers": [],
+   "verts": 1330,
+   "faces": 1404,
+   "tris_equiv": 2652,
+   "tri": 156,
+   "quad": 1248,
+   "ngon": 0,
+   "islands": 2,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "cap_red"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 1404,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_side_spots",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    5.5526,
+    1.4509,
+    0.8956
+   ],
+   "modifiers": [],
+   "verts": 245,
+   "faces": 240,
+   "tris_equiv": 420,
+   "tri": 60,
+   "quad": 180,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 60,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 240,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_side_stems",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    5.1163,
+    1.3773,
+    1.6947
+   ],
+   "modifiers": [],
+   "verts": 252,
+   "faces": 224,
+   "tris_equiv": 448,
+   "tri": 0,
+   "quad": 224,
+   "ngon": 0,
+   "islands": 2,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 56,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "trunk"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 224,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sign",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    1.63,
+    0.225,
+    1.14
+   ],
+   "modifiers": [],
+   "verts": 495,
+   "faces": 484,
+   "tris_equiv": 877,
+   "tri": 120,
+   "quad": 360,
+   "ngon": 4,
+   "islands": 19,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 45,
+   "loose_verts": 0,
+   "zero_area_faces": 34,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "wood_dark",
+    "wood_light",
+    "metal",
+    "cream"
+   ],
+   "sharp_edges": 812,
+   "smooth_faces": 484,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_trunk",
+   "parent": null,
+   "collections": [
+    "Scene Collection"
+   ],
+   "dimensions": [
+    5.2294,
+    4.3998,
+    3.55
+   ],
+   "modifiers": [],
+   "verts": 1300,
+   "faces": 1177,
+   "tris_equiv": 2373,
+   "tri": 0,
+   "quad": 1176,
+   "ngon": 1,
+   "islands": 56,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 117,
+   "loose_verts": 55,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "trunk",
+    "tunnel_dark"
+   ],
+   "sharp_edges": 128,
+   "smooth_faces": 1177,
+   "custom_normals": false
+  }
+ ]
+}

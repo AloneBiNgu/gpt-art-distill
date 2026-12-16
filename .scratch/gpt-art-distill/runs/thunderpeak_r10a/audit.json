@@ -1,0 +1,2006 @@
+{
+ "file": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\thunderpeak_r10a\\thunderpeak.blend",
+ "collections": {
+  "Collection": [],
+  "thunderpeak_clouds": [
+   "thunderpeak_cloud_main_01",
+   "thunderpeak_cloud_left_01",
+   "thunderpeak_cloud_right_01"
+  ],
+  "thunderpeak_glow": [
+   "thunderpeak_bolt_01",
+   "thunderpeak_glowframe_01",
+   "thunderpeak_glowframe_02"
+  ],
+  "thunderpeak_grass": [
+   "thunderpeak_grass_01",
+   "thunderpeak_grass_02",
+   "thunderpeak_grass_03",
+   "thunderpeak_grass_04",
+   "thunderpeak_grass_05",
+   "thunderpeak_grass_06",
+   "thunderpeak_grass_07"
+  ],
+  "thunderpeak_lanterns": [
+   "thunderpeak_lantern_01",
+   "thunderpeak_lanternglass_01",
+   "thunderpeak_lantern_02",
+   "thunderpeak_lanternglass_02"
+  ],
+  "thunderpeak_rocks": [
+   "thunderpeak_peak_main_01",
+   "thunderpeak_peak_left_01",
+   "thunderpeak_rock_t1_01",
+   "thunderpeak_rock_t1_02",
+   "thunderpeak_rock_t1_03",
+   "thunderpeak_rock_t1_04",
+   "thunderpeak_rock_t1_06",
+   "thunderpeak_rock_t1_07",
+   "thunderpeak_rock_t2_01",
+   "thunderpeak_rock_t2_02",
+   "thunderpeak_rock_t2_03",
+   "thunderpeak_rock_t2_04",
+   "thunderpeak_rock_t2_05",
+   "thunderpeak_rock_t3_01",
+   "thunderpeak_rock_t3_02",
+   "thunderpeak_rock_t3_03",
+   "thunderpeak_rock_t3_04",
+   "thunderpeak_rock_t4_01",
+   "thunderpeak_rock_t4_02",
+   "thunderpeak_rock_06",
+   "thunderpeak_rock_11",
+   "thunderpeak_rock_12",
+   "thunderpeak_rock_portal_01",
+   "thunderpeak_rock_a01",
+   "thunderpeak_rock_a03",
+   "thunderpeak_rock_a04",
+   "thunderpeak_rock_saddle_01",
+   "thunderpeak_rock_b01",
+   "thunderpeak_rock_b02",
+   "thunderpeak_rock_b03",
+   "thunderpeak_rock_b04",
+   "thunderpeak_rock_b05",
+   "thunderpeak_rock_b06"
+  ],
+  "thunderpeak_sign": [
+   "thunderpeak_sign_02",
+   "thunderpeak_sign_01",
+   "thunderpeak_sign_post_01",
+   "thunderpeak_signicon_01",
+   "thunderpeak_signicon_02"
+  ],
+  "thunderpeak_tunnel": [
+   "thunderpeak_tunnel_01"
+  ]
+ },
+ "non_mesh": [
+  [
+   "thunderpeak_root",
+   "EMPTY"
+  ]
+ ],
+ "meshes": [
+  {
+   "name": "thunderpeak_bolt_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_glow"
+   ],
+   "dimensions": [
+    3.8699,
+    2.504,
+    4.7855
+   ],
+   "modifiers": [],
+   "verts": 180,
+   "faces": 301,
+   "tris_equiv": 356,
+   "tri": 246,
+   "quad": 55,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 223,
+   "smooth_faces": 301,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_cloud_left_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_clouds"
+   ],
+   "dimensions": [
+    3.2249,
+    2.9587,
+    2.3948
+   ],
+   "modifiers": [],
+   "verts": 125,
+   "faces": 246,
+   "tris_equiv": 246,
+   "tri": 246,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 221,
+   "smooth_faces": 246,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_cloud_main_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_clouds"
+   ],
+   "dimensions": [
+    4.5364,
+    3.9367,
+    2.9228
+   ],
+   "modifiers": [],
+   "verts": 148,
+   "faces": 292,
+   "tris_equiv": 292,
+   "tri": 292,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 249,
+   "smooth_faces": 292,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_cloud_right_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_clouds"
+   ],
+   "dimensions": [
+    1.958,
+    1.3735,
+    1.4543
+   ],
+   "modifiers": [],
+   "verts": 89,
+   "faces": 174,
+   "tris_equiv": 174,
+   "tri": 174,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 136,
+   "smooth_faces": 174,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_glowframe_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_glow"
+   ],
+   "dimensions": [
+    0.8318,
+    1.2282,
+    3.2423
+   ],
+   "modifiers": [],
+   "verts": 42,
+   "faces": 59,
+   "tris_equiv": 80,
+   "tri": 38,
+   "quad": 21,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 49,
+   "smooth_faces": 59,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_glowframe_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_glow"
+   ],
+   "dimensions": [
+    1.2246,
+    1.0188,
+    3.2108
+   ],
+   "modifiers": [],
+   "verts": 42,
+   "faces": 59,
+   "tris_equiv": 80,
+   "tri": 38,
+   "quad": 21,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 54,
+   "smooth_faces": 59,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0965,
+    0.6722,
+    1.0364
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    0.9938,
+    0.6675,
+    0.9483
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    0.9652,
+    0.7419,
+    1.0606
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0684,
+    0.7368,
+    1.0682
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_05",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0719,
+    0.7263,
+    1.0207
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_06",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.1155,
+    0.6484,
+    0.9555
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_07",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0856,
+    0.7625,
+    1.0827
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 20,
+   "tris_equiv": 30,
+   "tri": 10,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 30,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 20,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lantern_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_lanterns"
+   ],
+   "dimensions": [
+    0.6,
+    0.5196,
+    1.05
+   ],
+   "modifiers": [],
+   "verts": 144,
+   "faces": 144,
+   "tris_equiv": 236,
+   "tri": 52,
+   "quad": 92,
+   "ngon": 0,
+   "islands": 13,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_metal"
+   ],
+   "sharp_edges": 228,
+   "smooth_faces": 144,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lantern_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_lanterns"
+   ],
+   "dimensions": [
+    0.6,
+    0.5196,
+    1.05
+   ],
+   "modifiers": [],
+   "verts": 144,
+   "faces": 144,
+   "tris_equiv": 236,
+   "tri": 52,
+   "quad": 92,
+   "ngon": 0,
+   "islands": 13,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_metal"
+   ],
+   "sharp_edges": 228,
+   "smooth_faces": 144,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lanternglass_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_lanterns"
+   ],
+   "dimensions": [
+    0.42,
+    0.3637,
+    0.4
+   ],
+   "modifiers": [],
+   "verts": 12,
+   "faces": 14,
+   "tris_equiv": 20,
+   "tri": 8,
+   "quad": 6,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_lamp_glass"
+   ],
+   "sharp_edges": 18,
+   "smooth_faces": 14,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lanternglass_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_lanterns"
+   ],
+   "dimensions": [
+    0.42,
+    0.3637,
+    0.4
+   ],
+   "modifiers": [],
+   "verts": 12,
+   "faces": 14,
+   "tris_equiv": 20,
+   "tri": 8,
+   "quad": 6,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_lamp_glass"
+   ],
+   "sharp_edges": 18,
+   "smooth_faces": 14,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_peak_left_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    5.2928,
+    4.9203,
+    7.7889
+   ],
+   "modifiers": [],
+   "verts": 46,
+   "faces": 72,
+   "tris_equiv": 88,
+   "tri": 56,
+   "quad": 16,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 49,
+   "smooth_faces": 72,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_peak_main_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    8.2,
+    5.7474,
+    9.336
+   ],
+   "modifiers": [],
+   "verts": 444,
+   "faces": 813,
+   "tris_equiv": 888,
+   "tri": 738,
+   "quad": 75,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 468,
+   "smooth_faces": 813,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_06",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    4.6913,
+    3.1969,
+    3.1788
+   ],
+   "modifiers": [],
+   "verts": 165,
+   "faces": 295,
+   "tris_equiv": 326,
+   "tri": 264,
+   "quad": 31,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 173,
+   "smooth_faces": 295,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_11",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    2.8876,
+    2.2283,
+    3.1832
+   ],
+   "modifiers": [],
+   "verts": 15,
+   "faces": 22,
+   "tris_equiv": 26,
+   "tri": 18,
+   "quad": 4,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 19,
+   "smooth_faces": 22,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_12",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    1.9955,
+    1.5319,
+    1.6025
+   ],
+   "modifiers": [],
+   "verts": 36,
+   "faces": 48,
+   "tris_equiv": 68,
+   "tri": 28,
+   "quad": 20,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 34,
+   "smooth_faces": 48,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_a01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    2.4638,
+    1.6334,
+    2.2364
+   ],
+   "modifiers": [],
+   "verts": 31,
+   "faces": 39,
+   "tris_equiv": 58,
+   "tri": 20,
+   "quad": 19,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 39,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_a03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    2.3992,
+    1.6363,
+    1.9806
+   ],
+   "modifiers": [],
+   "verts": 35,
+   "faces": 47,
+   "tris_equiv": 66,
+   "tri": 28,
+   "quad": 19,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 33,
+   "smooth_faces": 47,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_a04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    2.1693,
+    1.7681,
+    1.9863
+   ],
+   "modifiers": [],
+   "verts": 31,
+   "faces": 36,
+   "tris_equiv": 58,
+   "tri": 14,
+   "quad": 22,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 27,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_b01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    2.5276,
+    1.8387,
+    1.5166
+   ],
+   "modifiers": [],
+   "verts": 27,
+   "faces": 34,
+   "tris_equiv": 50,
+   "tri": 18,
+   "quad": 16,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 31,
+   "smooth_faces": 34,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_b02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    1.8069,
+    1.3222,
+    1.2409
+   ],
+   "modifiers": [],
+   "verts": 27,
+   "faces": 33,
+   "tris_equiv": 50,
+   "tri": 16,
+   "quad": 17,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 29,
+   "smooth_faces": 33,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_b03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    1.1546,
+    1.0534,
+    0.8551
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 23,
+   "tris_equiv": 38,
+   "tri": 8,
+   "quad": 15,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 23,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_b04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    1.023,
+    0.8771,
+    0.7177
+   ],
+   "modifiers": [],
+   "verts": 23,
+   "faces": 29,
+   "tris_equiv": 42,
+   "tri": 16,
+   "quad": 13,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 29,
+   "smooth_faces": 29,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_b05",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    1.874,
+    1.336,
+    1.0888
+   ],
+   "modifiers": [],
+   "verts": 34,
+   "faces": 43,
+   "tris_equiv": 64,
+   "tri": 22,
+   "quad": 21,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 32,
+   "smooth_faces": 43,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_b06",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    1.2636,
+    1.0935,
+    0.7828
+   ],
+   "modifiers": [],
+   "verts": 36,
+   "faces": 46,
+   "tris_equiv": 68,
+   "tri": 24,
+   "quad": 22,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 34,
+   "smooth_faces": 46,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_portal_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    5.5999,
+    2.9638,
+    4.8941
+   ],
+   "modifiers": [],
+   "verts": 301,
+   "faces": 526,
+   "tris_equiv": 602,
+   "tri": 450,
+   "quad": 76,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 289,
+   "smooth_faces": 526,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_saddle_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.524,
+    2.7479,
+    3.6003
+   ],
+   "modifiers": [],
+   "verts": 45,
+   "faces": 64,
+   "tris_equiv": 86,
+   "tri": 42,
+   "quad": 22,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 44,
+   "smooth_faces": 64,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t1_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    4.1217,
+    3.0996,
+    2.4632
+   ],
+   "modifiers": [],
+   "verts": 65,
+   "faces": 107,
+   "tris_equiv": 126,
+   "tri": 88,
+   "quad": 19,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 79,
+   "smooth_faces": 107,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t1_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.9614,
+    3.6878,
+    2.5632
+   ],
+   "modifiers": [],
+   "verts": 19,
+   "faces": 26,
+   "tris_equiv": 34,
+   "tri": 18,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 24,
+   "smooth_faces": 26,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t1_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    4.7486,
+    3.3793,
+    2.3632
+   ],
+   "modifiers": [],
+   "verts": 46,
+   "faces": 82,
+   "tris_equiv": 92,
+   "tri": 72,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 50,
+   "smooth_faces": 82,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t1_04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    7.23,
+    4.0073,
+    2.2632
+   ],
+   "modifiers": [],
+   "verts": 33,
+   "faces": 55,
+   "tris_equiv": 62,
+   "tri": 48,
+   "quad": 7,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 36,
+   "smooth_faces": 55,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t1_06",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.8982,
+    3.5399,
+    2.6632
+   ],
+   "modifiers": [],
+   "verts": 18,
+   "faces": 22,
+   "tris_equiv": 32,
+   "tri": 12,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 22,
+   "smooth_faces": 22,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t1_07",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.9968,
+    2.8685,
+    2.7632
+   ],
+   "modifiers": [],
+   "verts": 82,
+   "faces": 135,
+   "tris_equiv": 160,
+   "tri": 110,
+   "quad": 25,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 79,
+   "smooth_faces": 135,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t2_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.7662,
+    2.7308,
+    4.0453
+   ],
+   "modifiers": [],
+   "verts": 61,
+   "faces": 97,
+   "tris_equiv": 118,
+   "tri": 76,
+   "quad": 21,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 70,
+   "smooth_faces": 97,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t2_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    4.2755,
+    3.7199,
+    3.3453
+   ],
+   "modifiers": [],
+   "verts": 26,
+   "faces": 43,
+   "tris_equiv": 48,
+   "tri": 38,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 32,
+   "smooth_faces": 43,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t2_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    7.0106,
+    2.5641,
+    2.6453
+   ],
+   "modifiers": [],
+   "verts": 45,
+   "faces": 76,
+   "tris_equiv": 86,
+   "tri": 66,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 49,
+   "smooth_faces": 76,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t2_04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    4.1887,
+    3.2654,
+    3.4453
+   ],
+   "modifiers": [],
+   "verts": 15,
+   "faces": 19,
+   "tris_equiv": 26,
+   "tri": 12,
+   "quad": 7,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 19,
+   "smooth_faces": 19,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t2_05",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.9985,
+    2.8792,
+    3.3453
+   ],
+   "modifiers": [],
+   "verts": 45,
+   "faces": 74,
+   "tris_equiv": 86,
+   "tri": 62,
+   "quad": 12,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 53,
+   "smooth_faces": 74,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t3_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.3868,
+    2.9639,
+    3.3979
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 45,
+   "tris_equiv": 52,
+   "tri": 38,
+   "quad": 7,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 30,
+   "smooth_faces": 45,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t3_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    4.91,
+    1.9807,
+    3.1979
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 36,
+   "tris_equiv": 40,
+   "tri": 32,
+   "quad": 4,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 23,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t3_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.1577,
+    3.0492,
+    3.3979
+   ],
+   "modifiers": [],
+   "verts": 17,
+   "faces": 22,
+   "tris_equiv": 30,
+   "tri": 14,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 22,
+   "smooth_faces": 22,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t3_04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    2.8511,
+    1.6962,
+    3.0979
+   ],
+   "modifiers": [],
+   "verts": 24,
+   "faces": 36,
+   "tris_equiv": 44,
+   "tri": 28,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 32,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t4_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    5.5617,
+    2.2084,
+    2.539
+   ],
+   "modifiers": [],
+   "verts": 18,
+   "faces": 21,
+   "tris_equiv": 32,
+   "tri": 10,
+   "quad": 11,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 21,
+   "smooth_faces": 21,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_t4_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rocks"
+   ],
+   "dimensions": [
+    3.3524,
+    2.7014,
+    2.2947
+   ],
+   "modifiers": [],
+   "verts": 19,
+   "faces": 28,
+   "tris_equiv": 34,
+   "tri": 22,
+   "quad": 6,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 22,
+   "smooth_faces": 28,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    2.4,
+    1.2018,
+    1.1585
+   ],
+   "modifiers": [],
+   "verts": 146,
+   "faces": 148,
+   "tris_equiv": 240,
+   "tri": 56,
+   "quad": 92,
+   "ngon": 0,
+   "islands": 13,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_wood"
+   ],
+   "sharp_edges": 210,
+   "smooth_faces": 148,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    3.3,
+    1.15,
+    1.0848
+   ],
+   "modifiers": [],
+   "verts": 120,
+   "faces": 118,
+   "tris_equiv": 196,
+   "tri": 40,
+   "quad": 78,
+   "ngon": 0,
+   "islands": 11,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_wood"
+   ],
+   "sharp_edges": 192,
+   "smooth_faces": 118,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign_post_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    2.01,
+    0.12,
+    0.24
+   ],
+   "modifiers": [],
+   "verts": 48,
+   "faces": 52,
+   "tris_equiv": 88,
+   "tri": 16,
+   "quad": 36,
+   "ngon": 0,
+   "islands": 2,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_wood_dark"
+   ],
+   "sharp_edges": 96,
+   "smooth_faces": 52,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_signicon_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    0.68,
+    0.1472,
+    0.54
+   ],
+   "modifiers": [],
+   "verts": 26,
+   "faces": 35,
+   "tris_equiv": 48,
+   "tri": 22,
+   "quad": 13,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_icon_cream"
+   ],
+   "sharp_edges": 32,
+   "smooth_faces": 35,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_signicon_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    2.45,
+    0.1,
+    0.38
+   ],
+   "modifiers": [],
+   "verts": 44,
+   "faces": 38,
+   "tris_equiv": 68,
+   "tri": 8,
+   "quad": 30,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 66,
+   "smooth_faces": 38,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_tunnel_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_tunnel"
+   ],
+   "dimensions": [
+    3.4225,
+    4.82,
+    3.05
+   ],
+   "modifiers": [],
+   "verts": 86,
+   "faces": 126,
+   "tris_equiv": 172,
+   "tri": 80,
+   "quad": 46,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    null,
+    "thunderpeak_tunnel_dark"
+   ],
+   "sharp_edges": 69,
+   "smooth_faces": 126,
+   "custom_normals": false
+  }
+ ]
+}

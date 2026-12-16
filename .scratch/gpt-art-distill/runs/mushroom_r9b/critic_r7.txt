@@ -1,0 +1,63 @@
+The five problems, in order of priority:
+
+**1. The trunk is a straight-sided cone instead of a flared, rooted bell (rules 1, 2, 4, 5)**
+- **Where:** side, back and 3/4 views, trunk and base.
+- **What is wrong:** the trunk edges run straight from cap to ground. Hard creases split it into flat planes, and the footprint ends in sharp star points (back view, bottom left and right corners). It reads like a draped tent or a pyramid. The concept trunk has concave sides that flare sharply at the base. It also has 5–6 rounded root lobes, two of which bulge out on either side of the door. Deep vertical grain grooves run up into the gills.
+- **Fix:**
+  - Rebuild the trunk as a 24–32 segment radial body with a concave profile, placing 3–4 horizontal loops in the bottom third.
+  - Scale the base ring about 1.3x and round off the star points.
+  - Pull out 5–6 root buttresses, including two that frame the door.
+  - Cut 8–12 vertical grooves that taper into the gill fan, as the secondary layer.
+
+**2. The cap rim is a thick vertical slab with polygon corners, and the cap is too regular (rules 1, 2, 3, 7)**
+- **Where:** back and 3/4 views, cap edge. Front view, cap tilt.
+- **What is wrong:**
+  - The rim is a flat-faced band with visible hard corners, worst at the back view right end and the 3/4 right end.
+  - The top is a flat plateau with regular horizontal facet rings.
+  - The concept rim rolls under into a rounded lip, with a red inner band visible below the gills.
+  - The concept crown is higher and offset to the right, the left side droops clearly lower, and the dome facets are irregular.
+- **Fix:**
+  - Reprofile the edge as a C-curve that tucks 5–8% of the radius inward under the cap.
+  - Raise the rim silhouette to 36–40 radial segments, keeping the large dome facets but breaking up their ring alignment.
+  - Push the crown up and to the right, and drop the left rim about 10% lower than the right.
+
+**3. The cap spots are flat, undersized, misplaced and inconsistent (rules 1, 6, 9)**
+- **Where:** front and 3/4 views, top of the cap. Back view.
+- **What is wrong:**
+  - The front spots are nearly flush inlays with polygonal outlines, so they barely read in gray.
+  - The large spot sits centred, while in the concept it is offset to the upper right and spans about 30% of the cap width.
+  - The back spots are raised blobs, so the treatment changes from view to view.
+  - The concept spots are thick, pillowy discs.
+- **Fix:**
+  - Make every spot a raised disc, 3–5% of the cap radius thick, with a rounded bevel of 2 segments and a 20–24 segment outline.
+  - Enlarge the main spot to about 0.3x the cap width and move it to the upper right.
+  - Add a medium spot on the left front, matching the concept.
+
+**4. Visible primitive assembly at the sign, the side mushrooms and the base clutter (rules 4, 5)**
+- **Where:**
+  - 3/4 and front views: the sign boards and lanterns.
+  - 3/4 view: the right side mushroom.
+  - Side view: the left flank of the trunk.
+- **What is wrong:**
+  - The sign is a stack of unbevelled boxes stuck onto the trunk surface. The concept's top board has an arched top and sits on posts.
+  - The side mushroom caps sit straight on the trunk, with almost no visible stem and no blend. The concept stems are thick, long and curve outward from the trunk.
+  - In the side view, leaves and grass blades poke out of the trunk wall at mid-height, unconnected to the ground.
+- **Fix:**
+  - Bevel the boards, add 1–2 segments of edge rounding, give the top board an arched top, and recess the sign slightly into the bark.
+  - Extend the side mushroom stems to about 1.5x the cap height, curve them outward, and blend them into the trunk with a flared collar of 2–3 loops.
+  - Move all foliage down onto the ground line, grouped in the two clumps the concept shows.
+
+**5. The triangle budget is spent on clutter instead of silhouette, and the back is empty (rules 8, 10, 11)**
+- **Where:**
+  - 3/4 wireframe: spots, foliage, tiny mushrooms, lanterns.
+  - Back view: the whole trunk.
+- **What is wrong:**
+  - The densest mesh sits inside the flat spot discs and in the base foliage and tiny mushrooms.
+  - The cap rim and trunk profile run on few loops, with long thin triangles on the trunk faces.
+  - The back view has no secondary or tertiary detail at all.
+- **Fix:**
+  - Reduce the spot interiors to simple fans.
+  - Cut each foliage clump to 60–120 tris and each tiny mushroom to 8–12 radial segments.
+  - Move the saved budget into the cap rim loops and the trunk flare and roots from fix 1.
+  - Carry the grain grooves and at least one root lobe around to the back.
+  - Add one small mushroom or rock group at the back base so the back view has a focal point.

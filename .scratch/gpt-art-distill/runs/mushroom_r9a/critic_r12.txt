@@ -1,0 +1,53 @@
+**1. Main cap: wrong mass, symmetric silhouette, assembled from primitives**
+- **What is wrong:** The concept cap is broad and fairly flat. It is about 2.5× wider than it is tall, droops low on the front-left, rides higher on the right, and its thick rim rolls under toward the gills. The model's cap is a tall, symmetric helmet dome, about 1.6–1.7× wider than tall, wrapped in a uniform band rim. The spots are flat cylinder discs with hard vertical sides, not the concept's soft pillowy lenses.
+- **Where:** Back and side views show the dome shape. The 3/4 view shows the band rim and the cylinder spots. The wireframe shows the rim as a separate cylinder ring and a dense pole at the crown.
+- **Fix:**
+  - Lower the crown by about 30% and widen the overhang by 10–15%.
+  - Tilt the cap 8–10° down toward the front-left.
+  - Rebuild cap and rim as one shell, with the lip curling under and thickest at the front.
+  - Replace the crown pole with a quad cap or grid fill.
+  - Make the spots domed lenses with a soft rounded edge and almost no side wall. Scale the front-top spot up so it spans about 25% of the cap width, as in the concept.
+
+**2. Trunk: thin stem over a cloth-like skirt instead of a massive rooted trunk**
+- **What is wrong:** In the concept, the trunk is about 40% of the cap width at the top. It flares into heavy root lobes and has vertical grooves running from the gills to the ground. In the model, the top is narrow and the base spreads out as a thin, wavy, draped hem. No groove detail runs up the trunk.
+- **Where:** Back and side views show the narrow top and skirt hem. Two spikes stick out of the trunk sides in the back view and read as horns.
+- **Fix:**
+  - Widen the trunk top to about 40% of the cap diameter and the base to about 75%.
+  - Sculpt 5–7 thick root buttresses with rounded, bulging ends that sit on the ground.
+  - Cut vertical grooves that run from the gill line down into the gaps between roots, with 2–3 edge loops per groove so they stay soft.
+  - Remove the side spikes.
+
+**3. Gills: jagged sawtooth fringe instead of radial rounded fins**
+- **What is wrong:** The gills read as crumpled zigzag paper teeth hanging below the rim. In the concept they are thick, rounded fins that radiate from the trunk top to the inside of the rim, tucked up under the cap.
+- **Where:**
+  - Front view: triangular teeth along the whole cap underside.
+  - Side and 3/4 views: crumpled edges.
+  - Wireframe: a very dense mesh tangle in this zone.
+- **Fix:**
+  - Build the gills as 24–28 radial ridges on a recessed cap underside, with rounded crests about 3 segments across.
+  - Keep every gill above the rim line.
+  - Let the ridges flow straight into the trunk grooves from item 2, so the cap and trunk connect.
+  - Delete the hidden, overlapping gill geometry to bring the triangle count back down.
+
+**4. Side mushrooms: wrong placement and size, plugged-in cylinder stems, low-segment caps**
+- **Placement and size:** In the concept, the left mushroom is small and sits at about 45% of the total height, sticking out well past the trunk silhouette. The right one is larger and sits at about 55–60%, clear of the main cap's shadow. In the model's front view, the left one is hidden under the main cap. The right one sits low and tight to the trunk.
+- **Stems:** They are straight cylinders stuck into the trunk with a hard intersection seam.
+- **Caps:** They are faceted hemispheres taller than the concept's, with a flat dark disc underneath and no rolled rim or gills.
+- **Where:** Front view for placement, 3/4 view for the right stem seam and the faceting, side view for the left cap's flat underside.
+- **Fix:**
+  - Move both mushrooms to the concept positions.
+  - Curve each stem out and up from the trunk, and blend the root into the trunk with a flared fillet so there is no visible seam.
+  - Raise the cap segment count to 20–24 and flatten the caps to about 1.6× wider than tall.
+  - Add the rolled rim and 12–16 gills, matching the main cap.
+
+**5. Doorway and sign: shallow box frame instead of a deep rounded tunnel**
+- **What is wrong:** In the concept, the entrance is a deep, round-topped tunnel framed by 2–3 concentric arch rings. A large two-tier plank sign sits above it, with lanterns hanging from it. In the model, the door is a near-rectangular frame with flat inner walls and little depth. The sign is a small, thin plate, and the lanterns are too small to read.
+- **Base dressing:** At ground level, the foliage is flat shard cards. The small mushrooms and rocks from the concept are missing or too small to read.
+- **Where:** Front and 3/4 views.
+- **Fix:**
+  - Round the arch and recess the tunnel to at least 0.5× the door width.
+  - Add 2–3 bevelled concentric rings stepping inward.
+  - Scale the sign up about 1.5× and give it real thickness, plank grooves and a corner-capped frame.
+  - Double the lantern size.
+  - Replace the shard foliage with clumps of thick, rounded leaves.
+  - Add the two small mushrooms and two rocks at the door base, placed asymmetrically as in the concept.

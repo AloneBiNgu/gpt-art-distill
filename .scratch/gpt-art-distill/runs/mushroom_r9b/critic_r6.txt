@@ -1,0 +1,44 @@
+**1. Main cap: wrong profile, no tilt, no gill underside (rules 1, 2, 3)**
+- **What is wrong:** The concept cap is a tall faceted dome with a rolled lip. It tilts down toward the front-left, and deep radial gills fill its underside. The model's cap reads as a lampshade. It has a flat plateau on top, a straight cone slope and a vertical band for the rim. It sits level and perfectly round. Underneath, a row of pebble-like lumps replaces the gills.
+- **Where:** Front and side views show the flat top and the vertical brim. The 3/4 view shows the lumps under the rim.
+- **Fix:**
+  - Raise the crown about 15–20% into one continuous dome and remove the plateau.
+  - Turn the rim inward over 2–3 loops so the lip curls under.
+  - Tilt the cap about 8–10° down toward the front-left, and drop the left lobe lower than the right.
+  - Break the round outline into 6–7 broad lobes of uneven radius.
+  - Hollow the underside into a concave bowl. Add about 24 tapered radial gill fins running from the rim to the stem.
+
+**2. Trunk: straight faceted cone with a "skirt" hem (rules 1, 2, 10)**
+- **What is wrong:** In the concept, the trunk pinches in under the gills and flares into root buttresses. Vertical flutes run its full height. The model's trunk is a near-straight cone with large flat facets. Its bottom edge is a wavy hem, so from the back it reads as a cloth dress.
+- **Where:** Back and side views show this worst. In the front view, the trunk shoulders run straight into the cap.
+- **Fix:**
+  - Give the profile a concave curve. Narrow the neck to about 30% of the cap width just under the gills, then flare it out at the ground.
+  - Replace the hem with 4–5 root lobes that spread onto the ground. Two of them should frame the door.
+  - Cut 5–7 soft vertical flutes that run from the gills down into the roots.
+  - Raise the radial segments to about 24–32 so the curvature stops reading as facets.
+
+**3. Side mushrooms: fused to the trunk, no stems, no negative space (rules 1, 4, 5)**
+- **What is wrong:** In the concept, both small mushrooms grow out on their own curved stems, with clear air between each cap and the trunk. In the model, the caps press flat against the trunk wall. From the side they read as a hump on the trunk, and from the 3/4 view the right cap reads as a faceted boulder.
+- **Where:** Side view, the mid-trunk hump. 3/4 view, the right cap. Front view, the left cap hugging the trunk.
+- **Fix:**
+  - Give each mushroom its own curved stem branching 30–40° outward from the trunk, with a soft fillet where it joins.
+  - Move both caps 15–20% outward so a sky gap appears. The left one goes lower and smaller, the right one higher and larger.
+  - Add short gills under each cap.
+  - Raise the cap radial segments from about 12–16 to 24.
+
+**4. Entrance arch reads as stacked primitive tubes (rules 5, 4, 1)**
+- **What is wrong:** The concept's tunnel is carved deep into the trunk, with soft concentric recessed rings and a rounded arch. The model's doorway is built from separate torus-like tube arches stuck onto the trunk surface. The outer frame is pointed, and the lanterns are long thin posts.
+- **Where:** Front and 3/4 views, the door area.
+- **Fix:**
+  - Replace the tube arches with an inset extruded into the trunk mesh. Use a round arch with 2–3 stepped recess rings and beveled, softened edges.
+  - Push the tunnel back about 1.5× its current depth.
+  - Move the lanterns up to hang from the sign on short chains on either side of the arch.
+
+**5. Triangles spent on base clutter instead of form; noisy prop scatter (rules 6, 8, 11)**
+- **What is wrong:** The concept has a clear base: two leafy bush masses per side, one or two rocks, and two or three small mushrooms. The model scatters many tiny mushrooms and pebbles around the base. Flat leaf cards stick out of the trunk wall at mid-height.
+- **Where:** The wireframe shows the base props as the densest mesh, while the trunk has long sparse polygons. The cap's flat top also carries evenly spaced rings that do not shape anything. Front view shows the base noise. Side and 3/4 views show the leaf cards on the trunk wall.
+- **Fix:**
+  - Replace the scatter with concept-matched groups: one bush volume per side made of 6–10 broad leaves, 1–2 rocks and 2 small mushrooms.
+  - Delete the leaf cards on the trunk wall.
+  - Remove the redundant rings on the cap top.
+  - Spend the saved triangles on the trunk curvature and roots, the cap lip and the side-mushroom caps.

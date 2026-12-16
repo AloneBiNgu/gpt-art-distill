@@ -1,0 +1,509 @@
+{
+ "J": 0.6785714285714285,
+ "spread": 0.05357142857142849,
+ "J_rules": {
+  "proportion": 0.75,
+  "silhouette_volume": 0.75,
+  "asymmetry": 0.75,
+  "transitions": 0.5,
+  "not_primitive": 0.75,
+  "detail_hierarchy": 0.75,
+  "purposeful_edges": 0.5,
+  "clean_topology": 0.5,
+  "gray_appeal": 0.75,
+  "all_views": 0.75,
+  "tris_optimized": 0.75,
+  "concept_fidelity": 0.6666666666666666
+ },
+ "runs": [
+  {
+   "J": 0.6428571428571429,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.75,
+    "all_views": 0.75,
+    "tris_optimized": 0.75,
+    "concept_fidelity": 0.5
+   },
+   "raw": {
+    "proportion": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "silhouette_volume": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "asymmetry": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "transitions": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "not_primitive": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "detail_hierarchy": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "purposeful_edges": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "clean_topology": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "gray_appeal": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "all_views": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "tris_optimized": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "concept_fidelity": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    }
+   }
+  },
+  {
+   "J": 0.6964285714285714,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.75,
+    "all_views": 0.75,
+    "tris_optimized": 0.75,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "silhouette_volume": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "asymmetry": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "transitions": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "not_primitive": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "detail_hierarchy": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "purposeful_edges": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "clean_topology": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "gray_appeal": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "all_views": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "tris_optimized": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "concept_fidelity": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    }
+   }
+  },
+  {
+   "J": 0.6964285714285714,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.75,
+    "all_views": 0.75,
+    "tris_optimized": 0.75,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "silhouette_volume": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "asymmetry": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "transitions": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "not_primitive": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "detail_hierarchy": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "purposeful_edges": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "clean_topology": {
+     "type": "score",
+     "score": 2,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "gray_appeal": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "all_views": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "tris_optimized": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    },
+    "concept_fidelity": {
+     "type": "score",
+     "score": 3,
+     "probabilities": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0
+     },
+     "confidence": 1
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+## 1. Trunk is a convex dome/cone, not a flared trunk
+
+**What is wrong:** In the concept, the trunk narrows under the gills, then flares out to the ground in a trumpet curve, with thick root buttresses framing the door. The model's base does not match:
+- From the front, it is a rounded bell with convex shoulders.
+- From the side and back, it is a straight-sided cone with evenly spaced, identical, hard-creased flutes. It reads as a pleated skirt or lampshade.
+- There is no visible neck between the gills and the sign.
+
+**Where:** Front, side and back views, from the base up to the underside of the cap.
+
+**Fix:** Re-block the trunk with a concave profile.
+- Make the neck about 35–40% of the base width, directly under the gills, and visible as bare trunk above the sign.
+- Flare it out with an S-curve to full width at the ground.
+- Replace the uniform flutes with 5–7 irregular root buttresses of different widths and spacing. Make the largest two flank the door, and run all of them up into the neck as soft rounded ridges, not creases.
+
+## 2. Cap silhouette is a flat lens with a sharp crease
+
+**What is wrong:**
+- The cap is flat-topped and centered, and nearly level from left to right.
+- Its rim is a single sharp bevel. From the back and side, it reads as a UFO or disc.
+- The concept has a taller, asymmetric dome: the crown is offset to the right, the left rim droops lower, and there is a thick rolled lip that curls under.
+- The gills under the cap are thin, shallow plates. In the concept they are thick radiating ribs that read clearly from the front.
+
+**Where:** Main cap in all views, most visible from the back and side. The gills are visible from the front and 3/4.
+
+**Fix:**
+- Raise the crown by about 25–30% of the cap's height and shift the peak toward the right side.
+- Drop the left rim by about 5–8% of the cap's width.
+- Replace the crease with a rolled rim of 2–3 loops that curls under by about the rim's thickness.
+- Rebuild the gills as fewer, thicker wedge ribs (roughly 16–20 around) that converge into the neck, deep enough to cast readable shadow.
+
+## 3. Side mushrooms look bolted on
+
+**What is wrong:**
+- The stems are short, straight cylinders that stick out of the dome with a hard intersection line.
+- The caps are bulbous hemispheres sitting almost against the trunk.
+- From the side, the right mushroom reads as a lump stuck to the trunk.
+- In the concept, the stems are thick and curved, grow out of the trunk with a flared root, and lean outward so the caps stand clear. The caps are flatter, with a rim and visible gills.
+
+**Where:** Front, side and 3/4 views, on both side mushrooms.
+
+**Fix:**
+- Model each stem as a curved tube with 8–12 sides that leans outward and upward.
+- Merge or fillet the root into the trunk with a flare about 1.5× the stem's diameter.
+- Lengthen the stems so each cap clears the trunk by at least one cap radius.
+- Flatten each cap to about 0.5× its width in height, and add a rim lip and short gills underneath.
+- Keep the left mushroom smaller and lower than the right, as in the concept.
+
+## 4. Base dressing is noise and breaks the detail hierarchy
+
+**What is wrong:**
+- The whole base ring is scattered with dozens of tiny mushrooms, pebbles and thin, spiky leaf shards, spread evenly all the way around.
+- In gray clay this reads as fuzz, and it competes with the door, which should be the main secondary focal point.
+- The concept has two compact front clusters (broad rounded leaves, 1–2 rocks and 2 mini mushrooms each) plus a leafy bush at each side.
+
+**Where:** Front, side and 3/4 views, around the base perimeter.
+
+**Fix:**
+- Remove the ring scatter.
+- Build two front clusters at the door corners and one bush at each side.
+- Use broad leaves with thickness, 6–10 per clump, instead of shards.
+- Make the rocks chunky, with 2 per cluster.
+- Make the mini mushrooms about 2× their current size, so each one reads as a shape and not a speck.
+
+## 5. Tris are spent where they don't show and missing where they do
+
+**What is wrong:**
+- **Hidden density:** The wireframe shows a separate, dense ring of geometry intersecting inside the cap shell, which looks like the gill disc. It also shows a dense column of vertical edges through the trunk neck, hidden under the cap, and the heaviest density in the base clutter.
+- **Under-segmented silhouettes:** The large cap spot is a visible octagon from the front and 3/4. The spots are flat discs with vertical walls pasted onto the cap, which is visible primitive assembly. The cap rim shows faceting stepping along its silhouette.
+
+**Where:** The 3/4 wireframe (cap interior, trunk neck, base). The front and 3/4 views (cap spots and rim).
+
+**Fix:**
+- Delete the internal faces and fuse the gills to the cap's underside as one surface.
+- Cut the trunk neck's vertical loops to what the buttresses need.
+- Reallocate those tris:
+  - Rebuild the spots as oval pillows with 16–24 segments that follow the cap's curvature, with a rounded, beveled edge that blends into the cap.
+  - Add segments to the cap rim's silhouette loop until the outline reads as a smooth curve from every view.

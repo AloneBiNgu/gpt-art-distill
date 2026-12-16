@@ -1,0 +1,176 @@
+{
+ "judge": "omp -p --model anthropic/claude-opus-5-5",
+ "J": 0.6392857142857142,
+ "spread": 0.0892857142857143,
+ "J_rules": {
+  "proportion": 0.7,
+  "silhouette_volume": 0.75,
+  "asymmetry": 0.75,
+  "transitions": 0.5,
+  "not_primitive": 0.65,
+  "detail_hierarchy": 0.75,
+  "purposeful_edges": 0.5,
+  "clean_topology": 0.5,
+  "gray_appeal": 0.5,
+  "all_views": 0.75,
+  "tris_optimized": 0.5,
+  "concept_fidelity": 0.7
+ },
+ "runs": [
+  {
+   "J": 0.6607142857142857,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.5,
+    "all_views": 0.75,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 3,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 2,
+    "gray_appeal": 2,
+    "all_views": 3,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  },
+  {
+   "J": 0.6607142857142857,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.5,
+    "all_views": 0.75,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 3,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 2,
+    "gray_appeal": 2,
+    "all_views": 3,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  },
+  {
+   "J": 0.5714285714285714,
+   "J_rules": {
+    "proportion": 0.5,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.5,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.5,
+    "all_views": 0.75,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.5
+   },
+   "raw": {
+    "proportion": 2,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 2,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 2,
+    "gray_appeal": 2,
+    "all_views": 3,
+    "tris_optimized": 2,
+    "concept_fidelity": 2
+   }
+  },
+  {
+   "J": 0.6607142857142857,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.5,
+    "all_views": 0.75,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 3,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 2,
+    "gray_appeal": 2,
+    "all_views": 3,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  },
+  {
+   "J": 0.6428571428571429,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.5,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.5,
+    "gray_appeal": 0.5,
+    "all_views": 0.75,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 2,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 2,
+    "gray_appeal": 2,
+    "all_views": 3,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  }
+ ]
+}

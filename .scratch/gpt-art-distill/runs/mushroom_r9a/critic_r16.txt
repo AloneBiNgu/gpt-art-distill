@@ -1,0 +1,58 @@
+1. **Cap underside is built from separate flat gill planks.**
+   - **What is wrong:** In the concept, the gills are thick, rounded radial ribs. They sit inside a heavy rolled red rim and merge into the trunk neck as flutes. In the model, the gills are thin, straight boards with dark gaps between them. They hang below and outside the cap rim like a skirt and stop at the trunk with a hard seam. This is visible primitive assembly and a hard transition at the most-seen part of the asset.
+   - **Where:** Front (under the cap, left and right of the trunk) and 3/4 (under the cap between the side mushrooms).
+   - **Fix:**
+     - Rebuild the underside as one continuous surface with about 24–28 radial ridges.
+     - Give each ridge a rounded U profile, tapering from about 2× width at the rim to 1× at the neck.
+     - Recess the ridges 5–10% inside the rim so the thick rim lip frames them. Thicken that lip to about 8% of cap width and curl it down and inward.
+     - Run every ridge into a trunk flute so they share edge loops.
+
+2. **Side mushrooms are capsule-on-hemisphere primitives stuck into the trunk.**
+   - **What is wrong:**
+     - The stems are straight cylinders that pierce the trunk with no fillet; there is a hard crease where the right stem enters.
+     - The caps are hemispheres with flat undersides and no gills, and their low segment count shows as facets.
+     - In the concept, the stems curve up and outward and flare into the trunk like roots. The right mushroom is clearly larger and higher than the left, about 1.5×. In the model the two read almost the same height and are tucked against the trunk.
+   - **Where:** Side (left mini cap and its stub stem), 3/4 (right mini mushroom stem) and front.
+   - **Fix:**
+     - Model each stem as an S-curved tube that is 1.6× wider where it meets the trunk, with a 2–3 loop blend into it.
+     - Raise the right mushroom so its cap top sits just under the main rim, and scale it to about 33% of main cap width.
+     - Push both caps about 10% further out from the trunk and tilt them outward 15–20°.
+     - Add 10–12 gill ridges under each cap.
+     - Use 20–24 radial segments on the caps.
+
+3. **Trunk is a smooth, faceted cone with no flutes, and the door is architecture instead of a carved tunnel.**
+   - **What is wrong:**
+     - In the concept, deep vertical root flutes run from the gill neck to the ground, and the door is an organic tunnel with a thick rounded rim and concentric inner rings.
+     - In the model, the trunk front is flat planar panels, with flutes only as base lobes in the back view.
+     - The door has boxy pilasters, a stepped stone arch and a flat floor apron sticking out in front.
+     - The lanterns are small posts on the frame instead of hanging from the sign.
+   - **Where:** Front (trunk above and beside the door, door frame, floor slab), back (trunk above the lobes) and 3/4.
+   - **Fix:**
+     - Cut 6–8 continuous flutes from the neck to the base lobes, so the base lobes become the ends of these flutes.
+     - Replace the pilasters with a single rolled rim (round cross-section, about 12% of door width) and 2 inset rings stepping into the tunnel.
+     - Delete the protruding floor slab and let the trunk meet the ground.
+     - Hang the lanterns on short chains from the lower sign board corners.
+
+4. **Base dressing reads as shards, not leafy clumps.**
+   - **What is wrong:** The concept shows rounded broad-leaf clumps, rocks and small mushrooms at both front corners, plus foliage behind the trunk sides. The model has flat, spiky triangle cards splayed on the ground. In gray they read as crystals or noise, and there are no clear rocks. From the back only a few spikes poke out.
+   - **Where:** Front and 3/4 (base corners), side (cards lying flat), back.
+   - **Fix:**
+     - Build 4 clumps of 5–7 cupped, teardrop leaves each, about 6–8 quads per leaf with slight thickness. Place them front-left, front-right, and behind the left and right flanks.
+     - Add 2–3 rounded rocks (about 60–80 tris each).
+     - Place mini mushrooms as in the concept: 2 at front-left, 1 at front-right.
+     - Remove the triangle cards.
+
+5. **Tri budget and topology are misallocated, with shading artifacts on the cap.**
+   - **What is wrong:**
+     - The wireframe is dense and overlapping at the base (foliage, door, sign) and shows hidden geometry inside the cap and trunk.
+     - The cap dome uses a UV-sphere grid with a pole at the crown.
+     - The spots have only about 8–10 sided outlines and hard step edges, which show as polygonal rims.
+     - There are dark streaks and banding on the cap top and a horizontal stepped look in the side view.
+     - The three back spots sit in an evenly spaced row, which reads mechanical.
+   - **Where:** 3/4 wireframe (base and cap interior), back (spot outlines, dark streaks near the crown), 3/4 (streak top-right), side (cap banding).
+   - **Fix:**
+     - Delete interior and intersecting faces, and cut foliage and door density about 50%.
+     - Spend those tris on the cap silhouette and rim (48+ radial segments) and on spot outlines (16–20 sides, with a 2-loop soft bevel).
+     - Replace the crown pole with a quad-patch top whose edge flow follows the spot outlines.
+     - Recalculate normals and set hard edges only on deliberate facet lines.
+     - Vary the back spots in size (about 0.6×, 1×, 0.8×), height and spacing.

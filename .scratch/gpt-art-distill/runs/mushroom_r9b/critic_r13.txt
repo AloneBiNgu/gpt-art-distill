@@ -1,0 +1,49 @@
+### 1. The trunk is a straight, pleated cone instead of a flared, rooted bell
+
+- **What is wrong:** In the concept, the trunk is narrow under the gills and flares hard into the ground in its lowest third. Its root buttresses vary in width, and two large ones frame the door. The model's trunk has straight sides and about a dozen evenly spaced vertical flutes, so it reads like an extruded star or a skirt. It ends in a hard, flat bottom edge.
+- **Where:** Most visible in the back view (the whole trunk) and the side view (the right flank and the base edge).
+- **Fix:**
+  - Re-profile the trunk as a concave curve: neck at about 35% of the cap diameter, almost no flare in the upper half, then widening sharply in the bottom 30%.
+  - Replace the uniform flutes with 5–7 buttresses of different widths and depths. Make the two front ones the biggest, wrapping the door.
+  - Roll the bottom into the ground with a soft bevel or lip instead of the sharp horizontal edge.
+
+### 2. The cap is a flat, symmetric lens; the concept's cap is a tilted dome with facets
+
+- **What is wrong:** In the concept, the crown is higher and peaks right of center. The left side droops lower and reaches further out. The rim thickens and curls under. The surface is broken into flat planes.
+- **What the model does:** The model's cap has a flat top and a near-symmetric outline. The rim is a uniform band with one sharp horizontal crease that runs all the way around. The surface is smooth-shaded.
+- **Where:** The front view (outline and top), the 3/4 view (rim band), and the back view (a perfectly even ellipse).
+- **Fix:**
+  - Raise the crown 15–20% and move the apex to the right and slightly back.
+  - Drop the left rim about 10% of the cap height and let it reach further out.
+  - Vary the rim thickness, thicker on the low side, and roll it under instead of creasing it.
+  - Give it 16–20 radial segments with hard edges or flat-shaded planes so it gets the concept's faceted read.
+  - Make the spots thicker, like pillows, with a soft bevel.
+
+### 3. The cap, gills and side mushrooms are stuck on, not grown together
+
+- **What is wrong (gills):** The gills read as separate fingers or spikes hanging below the rim, with gaps between them. This is clearest on the right side in the 3/4 view and in the side view. In the concept they are thick radial ribs that run from the rim into the trunk neck.
+- **What is wrong (cap seam):** The back view shows a dark gap line between the cap underside and the top of the trunk, so the cap looks set on top of the trunk.
+- **What is wrong (side stems):** The side-mushroom stems meet the trunk like cylinders pushed into it (front view, both sides) with no flare.
+- **Fix:**
+  - Rebuild the gills as 16–20 continuous ribs that taper from the rim and converge into a flared trunk neck, and close the seam.
+  - Give each side stem a fillet or root flare where it leaves the trunk. Curve it outward and upward as in the concept.
+  - Reduce the right side cap by about 10%; in the 3/4 view it reads swollen and crowds the main cap.
+
+### 4. The entrance is thin arch frames, not a recessed tunnel
+
+- **What is wrong:** In the concept, the door is a deep tunnel carved into the trunk, with 3–4 soft concentric rings receding inward. The large root masses beside it frame it. The model has several thin, bent-tube arches and vertical root strands laid over a shallow opening, which reads as primitives assembled on the surface.
+- **Where:** The front view and the 3/4 view (door area).
+- **Fix:**
+  - Cut a real recess about half the door width deep, with 3–4 stepped, rounded rings that shrink as they go in.
+  - Delete the thin tube arches.
+  - Hang the lanterns on short chains from the sign's bottom plank instead of on side poles. The pole is visible sticking out in the side view.
+
+### 5. The base clutter is noisy, and tris are spent in the wrong place
+
+- **What is wrong:** The foliage, mini-mushrooms and pebbles are scattered as many tiny, separate pieces that read as noise in clay. The concept has one compact clump on each side of the door (chunky leaves, a rock, 1–2 small mushrooms), plus leaf clusters at the back corners.
+- **Where:** The front view and the 3/4 view (base, both sides of the door), and the side view (floating pebbles and props).
+- **Tri budget:** The wireframe shows the densest mesh at the base clutter and under the gills. The cap's outer silhouette and the trunk profile stay coarse.
+- **Fix:**
+  - Merge the clutter into 2 front clumps and 2 back-corner clumps, with larger leaves and fewer of them. Remove the stray pebbles.
+  - Cut the foliage and prop tris to about a quarter.
+  - Put the saved budget into the cap rim's radial segments and the trunk's flare loops, where the silhouette needs the curvature.

@@ -1,0 +1,59 @@
+1. **Trunk is a plain cone, not a rooted, flared base**
+   - **What is wrong:** In the concept the trunk is a wide, root-buttressed base. Its profile is concave, it is cut by deep vertical grooves, and it widens into the gills at the top. The model trunk is a smooth, straight-sided cone with nothing on its surface. Its bottom edge is a coarse, notched polygon that reads as a cloth skirt, not roots. The side and back views carry no secondary form at all, which breaks rules 1, 2, 6 and 10.
+   - **Where:** Side and back views show it most, on the whole trunk and its ground contact. In the front view the base is also narrower than the concept, where the base is roughly 70% of the cap width.
+   - **Fix:** Rebuild the trunk on 24–32 radial segments.
+     - Give it a concave flare: base about 1.6× the width at mid-height.
+     - Pull out 6–8 buttress roots all the way around, including the back. Separate them with soft grooves that run vertically up the trunk and fade out under the gills.
+     - Widen the top of the trunk so it blends into the gill ribs. It should not butt flat against the cap underside.
+
+2. **Side mushrooms are built from visible primitives**
+   - **What is wrong:** Each stem is a bent tube with a sphere at the elbow where it meets the trunk. Each cap is a flat saucer with a small knob on top. The concept has thick stems that grow out of the trunk like branches, with a flared, fused root. Its caps are domed, with a thick red rim and visible gills. This breaks rules 1, 4 and 5.
+   - **Where:**
+     - 3/4 view, right mushroom: the sphere is plainly visible on the trunk below the cap.
+     - Side view, left mushroom: a faceted cap sits on a ball.
+     - Front view: both caps read as thin discs.
+   - **Fix:**
+     - Delete the joint spheres. Model each stem as one continuous tapered sweep that comes out of the trunk with a fillet about 1.5× the stem diameter.
+     - Re-shape the caps as half-domes with height about 0.45× width, a rolled rim, and 10–12 gill ribs underneath.
+     - Scale the right mushroom up to about 35% of the main cap width and raise it so its cap tucks under the main cap's rim.
+     - Keep the left one at about 22% width and lower, as in the concept.
+
+3. **Main cap silhouette and underside do not match the concept**
+   - **What is wrong:**
+     - **Silhouette:** The concept cap is a high, lopsided dome. Its peak is off-centre to the right, and the left side droops clearly lower.
+     - **Rim:** It has a thick rolled red rim with a band visible before the gills.
+     - **Gills:** About 20 fat, rounded gill ribs radiate out and merge into the trunk.
+     - **Model:** The cap is a near-symmetric flattened lens with a thin edge. Under it is a dark cavity of a few sharp triangular folds that look like draped cloth.
+     - **Spots:** They are flat coins with a stepped bevel ring. In the concept they are soft, raised cream pads.
+   - **Where:** Front and 3/4 views show the underside and the folds. The side view shows the flat lens profile. Spots are visible in all views.
+   - **Fix:**
+     - Raise the dome crown by about 30% and shift the peak about 15% of the cap width to the right. Drop the left rim about 10% lower than the right.
+     - Add a rolled rim lip turning inward under the cap, about 6% of the cap radius.
+     - Replace the folds with about 20 rounded, evenly spaced gill ribs from rim to trunk.
+     - Make the spots slightly domed pads with a soft edge. Remove the bevel step.
+
+4. **Doorway reads as a stuck-on box, not a tunnel carved into the trunk**
+   - **What is wrong:** The concept door is a wide, low arch at ground level. Several concentric arch bands recede into darkness, and thick root lips frame it on both sides. The model has a tall, narrow arch with straight jambs and a flat plate frame. In 3/4 it is an extruded rectangular tunnel sticking out of the trunk like a ramp. The sign and lanterns are too small to read. This breaks rules 1, 4 and 5.
+   - **Where:** Front view (door shape and frame) and 3/4 view (box extrusion), trunk front.
+   - **Fix:**
+     - Widen the opening to about 40% of the trunk base width and lower it to about 1/3 of trunk height, with a rounder arch top.
+     - Cut it into the trunk mesh, not as a separate box.
+     - Add 3 inset concentric arch rings stepping inward, and a dark back wall about 1 door-width deep.
+     - Let two of the roots from fix 1 form the side lips.
+     - Scale the sign about 1.3× and the lanterns about 2×.
+
+5. **Base dressing and tris are spent in the wrong places**
+   - **What is wrong:**
+     - **Leaves:** The concept has compact clumps of rounded leaves at the two front corners, plus rocks and two or three readable small mushrooms. The model scatters spiky, star-shaped leaf cards flat on the ground all around the base. They read as shards and noise, and they compete with the primary forms.
+     - **Rocks:** None are present.
+     - **Small mushrooms:** They are tiny.
+     - **Wireframe:** Very dense patches in the foliage and the cap spots, and a dense uniform lat-long grid over the whole cap. Meanwhile the trunk base silhouette is visibly faceted, and there is a radial pole at the bottom centre. This breaks rules 6, 8 and 11.
+   - **Where:**
+     - Front and 3/4 views: around the trunk base.
+     - Wireframe: lower left cluster, cap grid, bottom pole.
+   - **Fix:**
+     - Replace the scattered cards with 2–3 rounded leaf clumps per front corner. Make the leaves broad, 5–7 leaves per clump, with simple 2-segment bends.
+     - Add 2–3 low rocks and 3 small mushrooms at about 2× their current size.
+     - Reduce the cap grid, keeping density only at the rim and the silhouette curvature.
+     - Remove the bottom pole, since the base faces the ground.
+     - Move the saved tris into the trunk's radial segments and the root profiles.

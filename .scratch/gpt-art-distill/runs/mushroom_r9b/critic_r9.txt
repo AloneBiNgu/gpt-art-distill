@@ -1,0 +1,54 @@
+Ordered by visual impact, most important first.
+
+**1. The trunk reads as a smooth tent or skirt, not a fluted, root-flared stalk**
+- **Where:** All views of the trunk, worst in the back and side views. The back view shows a bell or cloth shape with four soft corner lobes and a wavy hem. There are no grooves, and nothing marks it as part of a mushroom. The concept trunk narrows to a clear waist under the gills, then flares into root buttresses with deep vertical flutes. The model has no waist; it goes straight from a wide base into the cap. The doorway follows the same flat logic: it is a squared frame with pointed inner arches stuck onto the surface. The concept has a round tunnel arch with thick, layered rims sunk into the trunk.
+- **Fix:**
+  - Rebuild the trunk as a lofted cylinder with 20–24 radial segments.
+  - Pinch the waist at the gill junction to about 40–45 % of the base width.
+  - Cut 8–10 vertical flute grooves that run from the gills down into 4–5 uneven root flares at the ground.
+  - Recut the door as a round arch with 2–3 inset rim rings that follow the trunk curvature.
+
+**2. The main cap is a symmetric flattened cone with a thin edge, not a tilted, domed, thick-rimmed cap**
+- **Where:**
+  - Front and 3/4 views: the top is a flat plateau and the sides are straight cone slopes.
+  - Side view: the rim pinches to a sharp, faceted edge on the right.
+  - Back view: the cap is perfectly even.
+- **Concept:** The cap sits higher on the right and droops on the left. It has a convex dome and a thick rolled rim with a visible lip.
+- **Spots:** They are flat discs with hard bevels. They have about 8 visible sides (octagonal in the 3/4 view).
+- **Fix:**
+  - Reprofile the cap as a convex arc instead of straight slopes.
+  - Tilt it 5–8° so the right side is higher, and drop the left rim further.
+  - Add a rolled rim that is 2–3 edge loops thick and turns under into the gill plane.
+  - Rebuild the spots at 16–20 segments, slightly domed and softly sunk into the cap. Make the large spot about 1.5× its current size and move it off-center to the right, as in the concept.
+
+**3. The gills are almost lost; the concept's main secondary read under the cap is missing**
+- **Where:** Front, side and 3/4 views, under the main cap. The gills show only as a thin scalloped band and a few lobes, and the cap underside is barely visible. In the concept, the gills are chunky radiating fins. They are clearly visible from the front and flow down into the trunk.
+- **Fix:**
+  - Deepen the cap underside by about 30 %.
+  - Model 18–24 thick, wedge-section fins that run radially from the rim to the stem.
+  - Merge the fin roots into the trunk flutes so they read as one continuous flow.
+  - Lift the cap slightly, or tilt the underside toward the camera, so the gills show in the front view.
+
+**4. The side mushrooms are stuck-on blobs with no stalks**
+- **Where:** All views, worst in side, back and 3/4.
+  - Side view: the left mushroom is a lumpy sphere pressed into the trunk.
+  - Back view: both side mushrooms read as balls.
+  - 3/4 view: the right one shows a second small cap stacked under it, like two overlapping spheres.
+- **Concept:** The left mushroom is small and low. The right one is about 1.6× larger and sits higher. Each has a thick stalk that curves out of the trunk, plus a flat dome cap with gills.
+- **Fix:**
+  - Give each side mushroom a curved stalk with 10–12 segments, joined to the trunk with 2–3 fillet loops instead of an intersection.
+  - Flatten the caps to about 0.5 height-to-width and add a rolled rim and 10–12 gill fins.
+  - Scale the right mushroom to about 1.6× the left and raise it.
+  - Delete the extra stacked cap.
+
+**5. Triangles are spent where they don't show, and the visible silhouette is starved**
+- **Where:**
+  - 3/4 wireframe: there is a dense block of vertical edges under the cap center. This is hidden stem or gill geometry inside the cap.
+  - Wireframe: the cap, side mushrooms and props interpenetrate the trunk with no connecting loops.
+  - Meanwhile the visible cap rim is faceted in the side view, and the spots are octagonal.
+  - Base props (rock chips, spiky grass, tiny mushrooms) are scattered debris. They only sit on the front corners, and the back view is empty.
+- **Fix:**
+  - Delete the hidden interior geometry inside the cap and trunk.
+  - Weld or fillet the cap–stem and side-stalk joints.
+  - Move the saved triangles to the cap rim (at least 32 segments around), the spots and the gill fins.
+  - Replace the chips with 3–4 grouped rounded rocks plus leaf clusters made of broad leaf cards. Place one smaller group on the back and side so the base reads from every view.

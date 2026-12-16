@@ -1,0 +1,10 @@
+{
+ "iou": 0.8967,
+ "yaw": 0,
+ "pitch": 10,
+ "masks": {
+  "concept": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\mushroom_r3\\silhouette_concept.png",
+  "render": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\mushroom_r3\\silhouette_render.png",
+  "overlap": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\mushroom_r3\\silhouette_overlap.png"
+ }
+}

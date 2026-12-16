@@ -1,0 +1,1488 @@
+{
+ "file": "C:\\Users\\LAP14771\\Downloads\\ThunderPeak_Source6.3VTRIPO.blend",
+ "collections": {
+  "01 \u00b7 Mountain": [
+   "01_Vault_and_summit"
+  ],
+  "02 \u00b7 Cloud banks": [],
+  "03 \u00b7 Lightning": [],
+  "04 \u00b7 Guild sign": [],
+  "05 \u00b7 Hanging lanterns": [],
+  "06 \u00b7 Golden sedge": [],
+  "Collection": [
+   "tripo_part_99",
+   "tripo_part_98",
+   "tripo_part_97",
+   "tripo_part_96",
+   "tripo_part_95.001",
+   "tripo_part_92.001",
+   "tripo_part_91",
+   "tripo_part_90",
+   "tripo_part_9",
+   "tripo_part_89",
+   "tripo_part_88",
+   "tripo_part_81",
+   "tripo_part_8.002",
+   "tripo_part_78",
+   "tripo_part_77.001",
+   "tripo_part_7",
+   "tripo_part_68",
+   "tripo_part_64.001",
+   "tripo_part_62",
+   "tripo_part_61",
+   "tripo_part_6",
+   "tripo_part_55",
+   "tripo_part_54",
+   "tripo_part_51",
+   "tripo_part_5.001",
+   "tripo_part_42",
+   "tripo_part_4.001",
+   "tripo_part_32",
+   "tripo_part_3.002",
+   "tripo_part_27",
+   "tripo_part_26",
+   "tripo_part_24",
+   "tripo_part_23",
+   "tripo_part_22",
+   "tripo_part_21",
+   "tripo_part_20",
+   "tripo_part_2",
+   "tripo_part_19",
+   "tripo_part_18",
+   "tripo_part_14",
+   "tripo_part_12.001",
+   "tripo_part_11",
+   "tripo_part_103.001",
+   "tripo_part_1.002"
+  ]
+ },
+ "non_mesh": [],
+ "meshes": [
+  {
+   "name": "01_Vault_and_summit",
+   "parent": null,
+   "collections": [
+    "01 \u00b7 Mountain"
+   ],
+   "dimensions": [
+    34.2613,
+    29.4295,
+    28.3158
+   ],
+   "modifiers": [],
+   "verts": 3566,
+   "faces": 5016,
+   "tris_equiv": 6632,
+   "tri": 3400,
+   "quad": 1616,
+   "ngon": 0,
+   "islands": 125,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 5285,
+   "smooth_faces": 4416,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_1.002",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.6405,
+    0.1927,
+    1.7269
+   ],
+   "modifiers": [],
+   "verts": 182,
+   "faces": 167,
+   "tris_equiv": 310,
+   "tri": 24,
+   "quad": 143,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 52,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 167,
+   "custom_normals": false
+  },
+  {
+   "name": "tripo_part_103.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    5.9577,
+    0.0,
+    2.7458
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 6,
+   "faces": 4,
+   "tris_equiv": 4,
+   "tri": 4,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 6,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 4,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_11",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    6.752,
+    0.8116,
+    3.0738
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 499,
+   "faces": 904,
+   "tris_equiv": 904,
+   "tri": 904,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 9,
+   "boundary_edges": 96,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 904,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_12.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    7.4428,
+    0.8462,
+    2.6076
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 978,
+   "faces": 1637,
+   "tris_equiv": 1637,
+   "tri": 1637,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 8,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 77,
+   "boundary_edges": 423,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 1637,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_14",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    9.6532,
+    5.785,
+    5.2669
+   ],
+   "modifiers": [],
+   "verts": 171,
+   "faces": 338,
+   "tris_equiv": 338,
+   "tri": 338,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_18",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    5.7677,
+    3.8509,
+    3.1602
+   ],
+   "modifiers": [],
+   "verts": 145,
+   "faces": 286,
+   "tris_equiv": 286,
+   "tri": 286,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_19",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    9.8604,
+    10.862,
+    8.7552
+   ],
+   "modifiers": [],
+   "verts": 147,
+   "faces": 264,
+   "tris_equiv": 264,
+   "tri": 264,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "tripo_part_2",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.6405,
+    1.8823,
+    0.9498
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 313,
+   "faces": 564,
+   "tris_equiv": 564,
+   "tri": 564,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 38,
+   "boundary_edges": 116,
+   "loose_verts": 0,
+   "zero_area_faces": 7,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 564,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_20",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.5353,
+    0.2072,
+    0.5526
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 113,
+   "faces": 197,
+   "tris_equiv": 197,
+   "tri": 197,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 29,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 197,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_21",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.708,
+    0.1554,
+    0.4663
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 108,
+   "faces": 192,
+   "tris_equiv": 192,
+   "tri": 192,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 192,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_22",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.708,
+    0.1554,
+    0.4663
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 108,
+   "faces": 192,
+   "tris_equiv": 192,
+   "tri": 192,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 192,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_23",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    11.0174,
+    9.8431,
+    16.906
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 96,
+   "faces": 178,
+   "tris_equiv": 178,
+   "tri": 178,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 12,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 178,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_24",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    2.3658,
+    3.2638,
+    1.606
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 461,
+   "faces": 879,
+   "tris_equiv": 879,
+   "tri": 879,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 7,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 21,
+   "loose_verts": 0,
+   "zero_area_faces": 2,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 879,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_26",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.7096,
+    2.0722,
+    1.5887
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 372,
+   "faces": 705,
+   "tris_equiv": 705,
+   "tri": 705,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 21,
+   "loose_verts": 0,
+   "zero_area_faces": 1,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 705,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_27",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    2.6076,
+    2.6593,
+    2.1413
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 446,
+   "faces": 862,
+   "tris_equiv": 862,
+   "tri": 862,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 8,
+   "loose_verts": 0,
+   "zero_area_faces": 3,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 862,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_3.002",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    35.3478,
+    28.3551,
+    25.4367
+   ],
+   "modifiers": [],
+   "verts": 451,
+   "faces": 772,
+   "tris_equiv": 772,
+   "tri": 772,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 1,
+   "boundary_edges": 134,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "tripo_part_32",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.5196,
+    0.7426,
+    1.4851
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 80,
+   "faces": 150,
+   "tris_equiv": 150,
+   "tri": 150,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 8,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 150,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_4.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    14.143,
+    8.6516,
+    6.7002
+   ],
+   "modifiers": [],
+   "verts": 306,
+   "faces": 608,
+   "tris_equiv": 608,
+   "tri": 608,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 0,
+   "custom_normals": false
+  },
+  {
+   "name": "tripo_part_42",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.0706,
+    1.0016,
+    0.7771
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 74,
+   "faces": 144,
+   "tris_equiv": 144,
+   "tri": 144,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 144,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_5.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.6405,
+    1.8823,
+    0.9498
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 314,
+   "faces": 555,
+   "tris_equiv": 555,
+   "tri": 555,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 41,
+   "boundary_edges": 127,
+   "loose_verts": 0,
+   "zero_area_faces": 6,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 555,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_51",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.7771,
+    1.1743,
+    1.2088
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 70,
+   "faces": 136,
+   "tris_equiv": 136,
+   "tri": 136,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 136,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_54",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.0188,
+    0.3972,
+    1.3124
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 69,
+   "faces": 134,
+   "tris_equiv": 134,
+   "tri": 134,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 134,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_55",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.967,
+    0.3108,
+    0.8462
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 75,
+   "faces": 134,
+   "tris_equiv": 134,
+   "tri": 134,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 2,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 2,
+   "boundary_edges": 12,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 134,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_6",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.5369,
+    1.7441,
+    1.6751
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 274,
+   "faces": 528,
+   "tris_equiv": 528,
+   "tri": 528,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 18,
+   "loose_verts": 0,
+   "zero_area_faces": 7,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 528,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_61",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    3.1602,
+    2.4694,
+    2.5557
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 513,
+   "faces": 993,
+   "tris_equiv": 993,
+   "tri": 993,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 7,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 7,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 993,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_62",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    2.8839,
+    2.2967,
+    2.7457
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 422,
+   "faces": 799,
+   "tris_equiv": 799,
+   "tri": 799,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 7,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 25,
+   "loose_verts": 0,
+   "zero_area_faces": 1,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 799,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_64.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    2.4867,
+    2.6421,
+    1.9686
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 346,
+   "faces": 667,
+   "tris_equiv": 667,
+   "tri": 667,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 7,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 667,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_68",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    3.8164,
+    2.5557,
+    3.5746
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 568,
+   "faces": 1085,
+   "tris_equiv": 1085,
+   "tri": 1085,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 8,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 27,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 1085,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_7",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    1.5369,
+    1.7441,
+    1.6751
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 274,
+   "faces": 527,
+   "tris_equiv": 527,
+   "tri": 527,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 21,
+   "loose_verts": 0,
+   "zero_area_faces": 5,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 527,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_77.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    2.6248,
+    2.5039,
+    2.4867
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 432,
+   "faces": 836,
+   "tris_equiv": 836,
+   "tri": 836,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 6,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 836,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_78",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    2.7975,
+    2.6594,
+    1.8822
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 418,
+   "faces": 808,
+   "tris_equiv": 808,
+   "tri": 808,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 6,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 6,
+   "loose_verts": 0,
+   "zero_area_faces": 2,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 808,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_8.002",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.1727,
+    0.5699,
+    0.5699
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 207,
+   "faces": 414,
+   "tris_equiv": 414,
+   "tri": 414,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 414,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_81",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    11.9499,
+    1.5369,
+    8.5134
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 72,
+   "faces": 120,
+   "tris_equiv": 120,
+   "tri": 120,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 120,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_88",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.3281,
+    0.0691,
+    0.3108
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 57,
+   "faces": 100,
+   "tris_equiv": 100,
+   "tri": 100,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 12,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 100,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_89",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.2245,
+    0.0518,
+    0.2245
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 45,
+   "faces": 76,
+   "tris_equiv": 76,
+   "tri": 76,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 12,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 76,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_9",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.1727,
+    0.5699,
+    0.5699
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 207,
+   "faces": 414,
+   "tris_equiv": 414,
+   "tri": 414,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 414,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_90",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    6.8902,
+    5.2153,
+    4.0236
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 47,
+   "faces": 72,
+   "tris_equiv": 72,
+   "tri": 72,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 20,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 72,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_91",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    3.6955,
+    4.0063,
+    2.124
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 33,
+   "faces": 49,
+   "tris_equiv": 49,
+   "tri": 49,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 15,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 49,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_92.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    6.4412,
+    0.1645,
+    1.9208
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 36,
+   "faces": 48,
+   "tris_equiv": 48,
+   "tri": 48,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 48,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_95.001",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.4835,
+    2.0722,
+    0.4835
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 24,
+   "faces": 24,
+   "tris_equiv": 24,
+   "tri": 24,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 24,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_96",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.4835,
+    2.0722,
+    0.4835
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 24,
+   "faces": 24,
+   "tris_equiv": 24,
+   "tri": 24,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 24,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_97",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.4835,
+    2.0722,
+    0.4835
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 24,
+   "faces": 24,
+   "tris_equiv": 24,
+   "tri": 24,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 24,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_98",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.4835,
+    2.0722,
+    0.4835
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 24,
+   "faces": 24,
+   "tris_equiv": 24,
+   "tri": 24,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 24,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 24,
+   "custom_normals": true
+  },
+  {
+   "name": "tripo_part_99",
+   "parent": null,
+   "collections": [
+    "Collection"
+   ],
+   "dimensions": [
+    0.1554,
+    0.1381,
+    0.0863
+   ],
+   "modifiers": [
+    "NODES:Smooth by Angle"
+   ],
+   "verts": 16,
+   "faces": 24,
+   "tris_equiv": 24,
+   "tri": 24,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 6,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [],
+   "materials": [],
+   "sharp_edges": 0,
+   "smooth_faces": 24,
+   "custom_normals": true
+  }
+ ]
+}

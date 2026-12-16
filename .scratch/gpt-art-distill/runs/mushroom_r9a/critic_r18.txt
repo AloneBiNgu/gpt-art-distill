@@ -1,0 +1,47 @@
+**1. The main cap is too flat, too even and too centred (the biggest silhouette miss)**
+- **What is wrong:** The concept cap is a tall faceted dome. Its peak sits right of centre, it droops on the left, and it has a thick rolled lip that curls under. The model's cap is a flattened lens with an even, thin rim and a level, symmetrical top. The spots are bevelled discs with hard vertical sides and a groove ring, so they look glued on.
+- **Where:** Front and side views show the low crown and thin rim. The back view shows the disc-like spots.
+- **Fix:** Raise the crown about 35% and move its peak about 10% of the cap width to the right. Drop the left rim about 8–10%. Thicken the rim to about 1.5× and roll it under into a lip. Rebuild each spot as a low, soft-edged swell inside the cap mesh, with no side wall and no groove. Make the top spot an off-centre oval, like the concept.
+
+**2. The side mushrooms are visible primitives**
+- **What is wrong:** The stems are straight cylinders that butt into the trunk with no blend. The caps are low-segment hemispheres, roughly 12 sides, with a flat bottom and no gills. The two mushrooms are almost the same size and height. In the concept, the right one is clearly larger and higher.
+- **Where:**
+  - 3/4 view: the right stem is a short stub cylinder poking out under its cap.
+  - Side view: the cap is faceted and flat-bottomed.
+  - Front view: the two stems are parallel, tilted tubes.
+- **Fix:**
+  - Rebuild each stem as a curved, tapered tube that grows out of the trunk from about mid-height, with a filleted root flare at the joint.
+  - Give the caps about 24 radial segments, a rolled rim and a ring of 10–12 gill fins underneath.
+  - Scale the right mushroom up about 20% and raise it about 15% above the left one.
+
+**3. The gills and the cap-to-trunk junction break the main read**
+- **What is wrong:** The concept's thick, tapered gill fins converge into a flared trunk top. That is the key secondary form. In the model, the gills are thin, separate slats that sit recessed and float under the rim. The trunk meets them as a plain cylinder.
+- **Where:** Front view, under the cap. In the 3/4 view the slats look like loose planks.
+- **Fix:**
+  - Replace the slats with 14–18 wedge fins that are wide and deep at the rim and taper inward.
+  - Flare the top of the trunk outward so the fins merge into it with soft fillets.
+  - Pull the rim up slightly so the fins read from the front.
+
+**4. The entrance is a flat panel, not a hole carved into the trunk; the sign and lanterns are undersized**
+- **What is wrong:** The door is a stuck-on arch frame with pillars on a flattened front face. The concept has a deep tunnel with concentric stepped rings, and the trunk's root ridges wrap around the opening. The sign is narrow, and its top board does not read as arched. The lanterns barely read at all.
+- **Where:** Front view and 3/4 view, at the door and sign.
+- **Fix:**
+  - Remove the flat front plane.
+  - Boolean or retopo a tunnel that is at least half the door width deep, with 2–3 inset concentric rings.
+  - Let the trunk ridges curve around the arch.
+  - Scale the sign to about 60% of the trunk width at that height, and give it an arched top board on top of the hourglass plank.
+  - Hang the lanterns at the door's upper corners at about a quarter of the door height.
+
+**5. The trunk base and foliage are too regular and spiky, and the tris are in the wrong places**
+- **What is wrong:**
+  - The base is a regular fluted column with 4–5 equal, symmetrical lobes. The concept has 6–8 unequal root ridges that run up toward the gills.
+  - The base foliage is small, white, spiky shards. The concept has rounded leaf clumps with rocks, which are a major secondary mass at both front corners.
+  - The wireframe shows dense loops in the hidden cap underside, at the base and in the small props. Meanwhile the cap and side-cap silhouettes are under-segmented.
+- **Where:**
+  - Back and side views: the base lobes.
+  - Front and 3/4 views: the foliage.
+  - 3/4 wireframe: the tri distribution.
+- **Fix:**
+  - Vary the lobe widths and lengths, and run 6–8 shallow root ridges up the trunk.
+  - Replace the spikes with 3–4 rounded leaf clumps per side, plus 2–3 rocks.
+  - Delete the redundant rings under the cap and the hidden interior geometry, and spend those tris on the main cap and the side caps.

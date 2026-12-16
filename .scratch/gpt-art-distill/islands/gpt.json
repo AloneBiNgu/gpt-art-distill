@@ -1,0 +1,2377 @@
+[
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   28.192,
+   24.342,
+   25.856
+  ],
+  "center": [
+   -24.128,
+   12.171,
+   12.928
+  ],
+  "tris": 296,
+  "verts": 150,
+  "faces": 260,
+  "quad_share": 0.138,
+  "mean_dihedral": 23.7,
+  "sharp_share_30": 0.275
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   14.484,
+   18.403,
+   19.644
+  ],
+  "center": [
+   -33.953,
+   12.288,
+   9.824
+  ],
+  "tris": 86,
+  "verts": 45,
+  "faces": 86,
+  "quad_share": 0.0,
+  "mean_dihedral": 30.0,
+  "sharp_share_30": 0.333
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   12.722,
+   15.005,
+   14.452
+  ],
+  "center": [
+   -13.92,
+   13.249,
+   7.23
+  ],
+  "tris": 86,
+  "verts": 45,
+  "faces": 86,
+  "quad_share": 0.0,
+  "mean_dihedral": 32.6,
+  "sharp_share_30": 0.372
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   10.71,
+   9.889,
+   15.484
+  ],
+  "center": [
+   -28.27,
+   4.227,
+   7.798
+  ],
+  "tris": 46,
+  "verts": 25,
+  "faces": 46,
+  "quad_share": 0.0,
+  "mean_dihedral": 37.4,
+  "sharp_share_30": 0.435
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   9.072,
+   10.569,
+   16.635
+  ],
+  "center": [
+   -16.458,
+   4.356,
+   8.387
+  ],
+  "tris": 46,
+  "verts": 25,
+  "faces": 46,
+  "quad_share": 0.0,
+  "mean_dihedral": 37.5,
+  "sharp_share_30": 0.42
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   9.538,
+   11.456,
+   13.465
+  ],
+  "center": [
+   -12.439,
+   9.8,
+   6.754
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.9,
+  "sharp_share_30": 0.433
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   9.664,
+   10.874,
+   13.657
+  ],
+  "center": [
+   -35.058,
+   9.393,
+   6.835
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.4,
+  "sharp_share_30": 0.411
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   12.103,
+   9.319,
+   12.498
+  ],
+  "center": [
+   -25.118,
+   21.123,
+   6.288
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 27.4,
+  "sharp_share_30": 0.411
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   10.364,
+   7.859,
+   14.974
+  ],
+  "center": [
+   -22.08,
+   7.143,
+   16.372
+  ],
+  "tris": 52,
+  "verts": 28,
+  "faces": 52,
+  "quad_share": 0.0,
+  "mean_dihedral": 49.7,
+  "sharp_share_30": 0.513
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   13.86,
+   7.441,
+   11.614
+  ],
+  "center": [
+   -23.797,
+   2.166,
+   5.809
+  ],
+  "tris": 126,
+  "verts": 65,
+  "faces": 126,
+  "quad_share": 0.0,
+  "mean_dihedral": 31.4,
+  "sharp_share_30": 0.344
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   13.948,
+   10.341,
+   7.538
+  ],
+  "center": [
+   -19.342,
+   12.117,
+   24.547
+  ],
+  "tris": 456,
+  "verts": 230,
+  "faces": 454,
+  "quad_share": 0.004,
+  "mean_dihedral": 22.1,
+  "sharp_share_30": 0.217
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   10.959,
+   9.042,
+   10.371
+  ],
+  "center": [
+   -33.395,
+   17.952,
+   5.222
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.8,
+  "sharp_share_30": 0.467
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   10.175,
+   9.806,
+   9.068
+  ],
+  "center": [
+   -16.571,
+   20.216,
+   4.575
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 27.1,
+  "sharp_share_30": 0.367
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   9.611,
+   6.234,
+   14.891
+  ],
+  "center": [
+   -22.015,
+   6.238,
+   16.363
+  ],
+  "tris": 52,
+  "verts": 28,
+  "faces": 52,
+  "quad_share": 0.0,
+  "mean_dihedral": 49.7,
+  "sharp_share_30": 0.513
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   6.365,
+   9.86,
+   13.377
+  ],
+  "center": [
+   -30.579,
+   6.872,
+   6.703
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 32.2,
+  "sharp_share_30": 0.4
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.543,
+   9.606,
+   9.636
+  ],
+  "center": [
+   -14.504,
+   3.348,
+   4.844
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 29.5,
+  "sharp_share_30": 0.411
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.012,
+   8.19,
+   10.496
+  ],
+  "center": [
+   -12.224,
+   6.103,
+   5.272
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 27.6,
+  "sharp_share_30": 0.4
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   6.293,
+   8.158,
+   10.347
+  ],
+  "center": [
+   -30.93,
+   3.27,
+   5.191
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 31.0,
+  "sharp_share_30": 0.422
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.531,
+   8.393,
+   8.161
+  ],
+  "center": [
+   -35.504,
+   3.755,
+   4.091
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.0,
+  "sharp_share_30": 0.4
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   8.001,
+   6.276,
+   8.718
+  ],
+  "center": [
+   -25.057,
+   8.932,
+   18.369
+  ],
+  "tris": 26,
+  "verts": 15,
+  "faces": 26,
+  "quad_share": 0.0,
+  "mean_dihedral": 48.5,
+  "sharp_share_30": 0.513
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   9.325,
+   8.295,
+   5.248
+  ],
+  "center": [
+   -30.504,
+   12.258,
+   19.382
+  ],
+  "tris": 306,
+  "verts": 155,
+  "faces": 303,
+  "quad_share": 0.01,
+  "mean_dihedral": 20.3,
+  "sharp_share_30": 0.189
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   6.726,
+   7.952,
+   7.236
+  ],
+  "center": [
+   -36.987,
+   9.993,
+   3.627
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.2,
+  "sharp_share_30": 0.367
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.966,
+   7.685,
+   4.827
+  ],
+  "center": [
+   -10.917,
+   1.211,
+   2.442
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.6,
+  "sharp_share_30": 0.367
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   8.321,
+   6.11,
+   5.317
+  ],
+  "center": [
+   -30.156,
+   21.811,
+   2.702
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 26.4,
+  "sharp_share_30": 0.333
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.411,
+   6.781,
+   4.203
+  ],
+  "center": [
+   -33.431,
+   0.686,
+   2.114
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 27.4,
+  "sharp_share_30": 0.311
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.213,
+   6.561,
+   9.916
+  ],
+  "center": [
+   -16.615,
+   9.233,
+   18.868
+  ],
+  "tris": 26,
+  "verts": 15,
+  "faces": 26,
+  "quad_share": 0.0,
+  "mean_dihedral": 48.0,
+  "sharp_share_30": 0.538
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.434,
+   6.137,
+   9.098
+  ],
+  "center": [
+   -27.971,
+   1.301,
+   4.602
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 20,
+  "quad_share": 0.0,
+  "mean_dihedral": 50.8,
+  "sharp_share_30": 0.6
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.434,
+   6.137,
+   9.098
+  ],
+  "center": [
+   -19.434,
+   1.301,
+   4.602
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 20,
+  "quad_share": 0.0,
+  "mean_dihedral": 50.8,
+  "sharp_share_30": 0.6
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.048,
+   3.841,
+   8.958
+  ],
+  "center": [
+   -27.974,
+   0.076,
+   4.602
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 20,
+  "quad_share": 0.0,
+  "mean_dihedral": 50.9,
+  "sharp_share_30": 0.6
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.048,
+   3.841,
+   8.958
+  ],
+  "center": [
+   -19.432,
+   0.076,
+   4.602
+  ],
+  "tris": 20,
+  "verts": 12,
+  "faces": 20,
+  "quad_share": 0.0,
+  "mean_dihedral": 50.9,
+  "sharp_share_30": 0.6
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   5.465,
+   6.34,
+   2.995
+  ],
+  "center": [
+   -13.977,
+   8.511,
+   18.766
+  ],
+  "tris": 144,
+  "verts": 74,
+  "faces": 144,
+  "quad_share": 0.0,
+  "mean_dihedral": 21.7,
+  "sharp_share_30": 0.222
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   4.515,
+   4.207,
+   3.669
+  ],
+  "center": [
+   -17.162,
+   -0.711,
+   1.865
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 28.3,
+  "sharp_share_30": 0.378
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.936,
+   4.065,
+   2.03
+  ],
+  "center": [
+   -29.287,
+   -0.484,
+   1.034
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 26.6,
+  "sharp_share_30": 0.278
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   4.161,
+   3.724,
+   1.599
+  ],
+  "center": [
+   -14.886,
+   -1.785,
+   0.832
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 26.3,
+  "sharp_share_30": 0.311
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   6.43,
+   0.987,
+   3.212
+  ],
+  "center": [
+   -23.702,
+   2.229,
+   11.889
+  ],
+  "tris": 64,
+  "verts": 34,
+  "faces": 41,
+  "quad_share": 0.561,
+  "mean_dihedral": 32.6,
+  "sharp_share_30": 0.767
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.417,
+   2.518,
+   2.115
+  ],
+  "center": [
+   -18.1,
+   -2.3,
+   1.092
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 60,
+  "quad_share": 0.0,
+  "mean_dihedral": 27.9,
+  "sharp_share_30": 0.344
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   6.853,
+   1.049,
+   2.328
+  ],
+  "center": [
+   -23.734,
+   2.044,
+   9.517
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.596,
+   1.327,
+   1.79
+  ],
+  "center": [
+   -25.356,
+   1.967,
+   12.745
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   3.596,
+   1.327,
+   1.79
+  ],
+  "center": [
+   -22.049,
+   1.967,
+   12.745
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.498,
+   1.419,
+   0.565
+  ],
+  "center": [
+   -23.703,
+   1.828,
+   8.602
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   7.498,
+   1.419,
+   0.565
+  ],
+  "center": [
+   -23.703,
+   1.828,
+   10.499
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.662,
+   2.931,
+   1.997
+  ],
+  "center": [
+   -26.538,
+   3.694,
+   9.85
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.662,
+   2.931,
+   1.997
+  ],
+  "center": [
+   -20.868,
+   3.694,
+   9.85
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.878,
+   0.44,
+   2.57
+  ],
+  "center": [
+   -13.682,
+   2.657,
+   10.184
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.898,
+   0.434,
+   2.537
+  ],
+  "center": [
+   -34.334,
+   4.106,
+   8.474
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.24,
+   1.214,
+   1.331
+  ],
+  "center": [
+   -26.034,
+   1.149,
+   6.09
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 36,
+  "quad_share": 0.667,
+  "mean_dihedral": 37.1,
+  "sharp_share_30": 0.727
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.24,
+   1.214,
+   1.331
+  ],
+  "center": [
+   -21.372,
+   1.149,
+   6.09
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 36,
+  "quad_share": 0.667,
+  "mean_dihedral": 37.1,
+  "sharp_share_30": 0.727
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.805,
+   0.428,
+   2.499
+  ],
+  "center": [
+   -34.127,
+   7.993,
+   14.02
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.55,
+   1.518,
+   0.732
+  ],
+  "center": [
+   -26.034,
+   1.149,
+   7.021
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 36,
+  "quad_share": 0.667,
+  "mean_dihedral": 43.5,
+  "sharp_share_30": 0.848
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.55,
+   1.518,
+   0.732
+  ],
+  "center": [
+   -21.372,
+   1.149,
+   7.021
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 36,
+  "quad_share": 0.667,
+  "mean_dihedral": 43.5,
+  "sharp_share_30": 0.848
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.64,
+   0.404,
+   2.355
+  ],
+  "center": [
+   -30.579,
+   -2.621,
+   1.194
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.835,
+   0.956,
+   1.874
+  ],
+  "center": [
+   -26.569,
+   1.967,
+   11.381
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.835,
+   0.956,
+   1.874
+  ],
+  "center": [
+   -20.836,
+   1.967,
+   11.381
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   2.466,
+   0.389,
+   1.515
+  ],
+  "center": [
+   -13.289,
+   2.43,
+   9.646
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.6,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   2.477,
+   0.384,
+   1.497
+  ],
+  "center": [
+   -33.947,
+   3.883,
+   7.942
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.6,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.593,
+   1.234,
+   1.943
+  ],
+  "center": [
+   -27.073,
+   1.89,
+   9.584
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.593,
+   1.234,
+   1.943
+  ],
+  "center": [
+   -20.332,
+   1.89,
+   9.584
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   2.376,
+   0.378,
+   1.472
+  ],
+  "center": [
+   -33.745,
+   7.772,
+   13.497
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.7,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.725,
+   0.432,
+   1.686
+  ],
+  "center": [
+   -23.68,
+   1.612,
+   11.824
+  ],
+  "tris": 204,
+  "verts": 104,
+  "faces": 132,
+  "quad_share": 0.545,
+  "mean_dihedral": 29.4,
+  "sharp_share_30": 0.53
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.518,
+   0.356,
+   2.077
+  ],
+  "center": [
+   -10.369,
+   1.663,
+   5.286
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.45,
+   0.362,
+   2.108
+  ],
+  "center": [
+   -27.195,
+   5.181,
+   14.685
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   2.18,
+   0.357,
+   1.384
+  ],
+  "center": [
+   -30.219,
+   -2.83,
+   0.7
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.7,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.389,
+   0.356,
+   2.07
+  ],
+  "center": [
+   -16.734,
+   -3.242,
+   1.064
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.426,
+   1.396,
+   0.499
+  ],
+  "center": [
+   -26.034,
+   1.149,
+   5.274
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 36,
+  "quad_share": 0.667,
+  "mean_dihedral": 37.0,
+  "sharp_share_30": 0.606
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.426,
+   1.396,
+   0.499
+  ],
+  "center": [
+   -21.372,
+   1.149,
+   5.274
+  ],
+  "tris": 60,
+  "verts": 32,
+  "faces": 36,
+  "quad_share": 0.667,
+  "mean_dihedral": 37.0,
+  "sharp_share_30": 0.606
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.251,
+   0.321,
+   2.094
+  ],
+  "center": [
+   -14.225,
+   20.567,
+   8.6
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.8,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.232,
+   0.321,
+   2.093
+  ],
+  "center": [
+   -24.976,
+   21.893,
+   12.594
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.8,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.993,
+   0.315,
+   1.224
+  ],
+  "center": [
+   -10.051,
+   1.48,
+   4.851
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.6,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.934,
+   0.32,
+   1.238
+  ],
+  "center": [
+   -26.873,
+   4.994,
+   14.243
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.7,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.865,
+   0.315,
+   1.215
+  ],
+  "center": [
+   -16.418,
+   -3.426,
+   0.629
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.7,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.739,
+   0.414,
+   2.105
+  ],
+  "center": [
+   -34.956,
+   3.996,
+   8.254
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.2,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.71,
+   0.42,
+   2.132
+  ],
+  "center": [
+   -14.309,
+   2.544,
+   9.962
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.2,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.743,
+   0.293,
+   1.218
+  ],
+  "center": [
+   -13.907,
+   20.379,
+   8.159
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 61.1,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.724,
+   0.293,
+   1.217
+  ],
+  "center": [
+   -24.658,
+   21.705,
+   12.153
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 61.1,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.671,
+   0.408,
+   2.072
+  ],
+  "center": [
+   -34.736,
+   7.884,
+   13.804
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.2,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.77,
+   0.389,
+   1.531
+  ],
+  "center": [
+   -14.716,
+   2.43,
+   9.655
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.608,
+   0.385,
+   1.951
+  ],
+  "center": [
+   -31.156,
+   -2.725,
+   0.99
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.1,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.764,
+   0.378,
+   1.488
+  ],
+  "center": [
+   -35.136,
+   7.772,
+   13.505
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.727,
+   0.384,
+   1.513
+  ],
+  "center": [
+   -35.348,
+   3.883,
+   7.951
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -27.105,
+   1.273,
+   10.515
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -20.301,
+   1.273,
+   10.482
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -27.073,
+   1.273,
+   8.619
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -20.332,
+   1.273,
+   8.585
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -26.79,
+   1.273,
+   12.213
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -20.616,
+   1.273,
+   12.213
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.781,
+   0.617,
+   0.825
+  ],
+  "center": [
+   -23.703,
+   1.273,
+   13.444
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 40.7,
+  "sharp_share_30": 0.68
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.766,
+   0.357,
+   1.4
+  ],
+  "center": [
+   -31.54,
+   -2.83,
+   0.709
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.574,
+   0.339,
+   1.723
+  ],
+  "center": [
+   -10.876,
+   1.572,
+   5.107
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.2,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.62,
+   0.607,
+   0.865
+  ],
+  "center": [
+   -26.034,
+   1.149,
+   8.153
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.6,
+  "sharp_share_30": 0.64
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.62,
+   0.607,
+   0.865
+  ],
+  "center": [
+   -21.372,
+   1.149,
+   8.153
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.6,
+  "sharp_share_30": 0.64
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.539,
+   0.345,
+   1.746
+  ],
+  "center": [
+   -27.712,
+   5.088,
+   14.502
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.1,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.518,
+   0.339,
+   1.715
+  ],
+  "center": [
+   -17.242,
+   -3.333,
+   0.884
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.1,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.813,
+   0.293,
+   1.236
+  ],
+  "center": [
+   -25.889,
+   21.705,
+   12.162
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.9,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.794,
+   0.293,
+   1.237
+  ],
+  "center": [
+   -15.138,
+   20.379,
+   8.168
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.9,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.699,
+   0.32,
+   1.253
+  ],
+  "center": [
+   -28.058,
+   4.994,
+   14.251
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.962,
+   0.278,
+   1.045
+  ],
+  "center": [
+   -25.971,
+   1.425,
+   9.534
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.962,
+   0.278,
+   1.045
+  ],
+  "center": [
+   -25.971,
+   1.416,
+   9.534
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.713,
+   0.315,
+   1.23
+  ],
+  "center": [
+   -17.589,
+   -3.426,
+   0.637
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.622,
+   0.315,
+   1.237
+  ],
+  "center": [
+   -11.205,
+   1.48,
+   4.858
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 60.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.397,
+   0.308,
+   1.732
+  ],
+  "center": [
+   -14.748,
+   20.474,
+   8.418
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.308,
+   1.731
+  ],
+  "center": [
+   -25.499,
+   21.801,
+   12.412
+  ],
+  "tris": 36,
+  "verts": 20,
+  "faces": 18,
+  "quad_share": 1.0,
+  "mean_dihedral": 59.5,
+  "sharp_share_30": 0.667
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.434,
+   0.425,
+   0.832
+  ],
+  "center": [
+   -26.034,
+   1.149,
+   7.471
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 44.1,
+  "sharp_share_30": 0.64
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.434,
+   0.425,
+   0.832
+  ],
+  "center": [
+   -21.372,
+   1.149,
+   7.471
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 44.1,
+  "sharp_share_30": 0.64
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.008,
+   0.278,
+   0.16
+  ],
+  "center": [
+   -25.971,
+   1.442,
+   10.05
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   1.008,
+   0.278,
+   0.16
+  ],
+  "center": [
+   -25.971,
+   1.434,
+   9.051
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -27.105,
+   0.964,
+   10.515
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -20.301,
+   0.964,
+   10.482
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -27.073,
+   0.964,
+   8.619
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -20.332,
+   0.964,
+   8.585
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -26.79,
+   0.964,
+   12.213
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -20.616,
+   0.964,
+   12.213
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.391,
+   0.247,
+   0.413
+  ],
+  "center": [
+   -23.703,
+   0.964,
+   13.444
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 28,
+  "quad_share": 0.571,
+  "mean_dihedral": 42.2,
+  "sharp_share_30": 0.72
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -25.442,
+   1.258,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -26.138,
+   1.73,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -26.619,
+   1.048,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -25.923,
+   0.577,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -20.78,
+   1.258,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -21.476,
+   1.73,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -21.957,
+   1.048,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.143,
+   0.139,
+   1.231
+  ],
+  "center": [
+   -21.261,
+   0.577,
+   6.073
+  ],
+  "tris": 16,
+  "verts": 10,
+  "faces": 11,
+  "quad_share": 0.455,
+  "mean_dihedral": 66.3,
+  "sharp_share_30": 0.789
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.567,
+   0.216,
+   0.106
+  ],
+  "center": [
+   -24.711,
+   1.473,
+   9.55
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.472,
+   0.216,
+   0.106
+  ],
+  "center": [
+   -22.458,
+   1.473,
+   9.55
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.378,
+   0.216,
+   0.106
+  ],
+  "center": [
+   -23.23,
+   1.473,
+   9.55
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.378,
+   0.216,
+   0.106
+  ],
+  "center": [
+   -21.372,
+   1.473,
+   9.55
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ },
+ {
+  "object": "01_Vault_and_summit",
+  "size": [
+   0.315,
+   0.216,
+   0.106
+  ],
+  "center": [
+   -23.892,
+   1.473,
+   9.55
+  ],
+  "tris": 44,
+  "verts": 24,
+  "faces": 26,
+  "quad_share": 0.692,
+  "mean_dihedral": 40.1,
+  "sharp_share_30": 1.0
+ }
+]

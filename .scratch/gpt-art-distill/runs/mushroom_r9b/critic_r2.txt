@@ -1,0 +1,59 @@
+**1. Trunk is a straight cone; the concept has a waisted, root-flared trunk**
+- **What is wrong:** The concept trunk narrows under the gills, then flares into thick root buttresses with deep vertical grooves. The model trunk has straight sides and smooth flat panels. In the back view the base breaks into three soft lobes that read as a draped sheet, not wood or fungus.
+- **Where:** Front, side and back views, the whole trunk.
+- **Fix:**
+  - Pull in a concave waist just below the gills, about 55–60% of the base width.
+  - Build 5–6 root buttresses that flare out at ground level. Two of them should frame the door.
+  - Cut 8–10 shallow vertical grooves that follow each buttress into the gills.
+  - Run the edge loops along the buttress crests and groove floors, not as horizontal rings.
+
+**2. Main cap is a thin lens with a knife-edge rim, weak tilt and flat spot hierarchy**
+- **What is wrong:**
+  - The side and back views show a flat disc with a sharp horizontal crease at the rim. The concept has a thick rim that rolls under.
+  - The crown is a flat plateau. In the concept the cap peaks off-centre and droops lower on the left.
+  - The model has about six small spots of similar size, all octagonal plates with hard bevels. The concept has two dominant soft discs: a large one top-right and a medium one on the left.
+  - The back view shows a dark faceted notch at the right end of the rim, which looks like a shading or normals error.
+- **Where:** Side and back views (rim), front view (crown and spots), back view right edge (artifact).
+- **Fix:**
+  - Add a rolled rim band about 8–10% of the cap radius deep, turned under with 2 support loops.
+  - Raise the crown about 15% and move the peak right and forward. Tilt the left side down 8–10°.
+  - Enlarge the top spot to about 35% of cap width and the left spot to about 20%. Delete or shrink the rest.
+  - Rebuild the spots as raised pillow discs with 12–16 sides and a rounded bevel.
+  - Recalculate or unify normals and weld the split at the right rim.
+
+**3. Gills are a crumpled skirt instead of chunky radial fins**
+- **What is wrong:** The concept's main secondary form is a ring of large radial gill blades. They run from just inside the rim down into the trunk top and are clearly visible in the front view. The model has a flat dark underside with a narrow crinkled band hugging the trunk. The wireframe shows that band as a very dense strip of vertical edges, so many tris go into a form that does not read.
+- **Where:** Front and 3/4 views under the cap; the dense ring in the 3/4 wireframe.
+- **Fix:**
+  - Delete the crinkle band.
+  - Model 20–24 tapered gill wedges, inset about 10% from the rim. Give them rounded edges, 2–3 segments across each blade.
+  - Have the gills converge into the trunk waist and blend them into the groove pattern from fix 1.
+
+**4. Side mushrooms are bolted-on hemisphere-and-cylinder primitives jammed under the main cap**
+- **What is wrong:**
+  - In the concept, the side mushrooms grow out of the trunk on curved stems. A clear gap of background separates them from the main rim, and the right one is noticeably bigger and higher.
+  - In the model their caps are pushed up into the main cap underside, so their stems are hidden and the silhouettes merge.
+  - The side view shows a plain dome on a straight cylinder, stuck onto the cone with a hard intersection, with grass spikes hiding the seam.
+  - The caps are tall hemispheres with no rim or gills.
+- **Where:** Front view (both side mushrooms), side view (the near side mushroom).
+- **Fix:**
+  - Lower both side mushrooms about 15% of total height so a clear gap shows under the main rim.
+  - Scale the right cap to about 1.4× the left.
+  - Flatten each cap to roughly 0.5 height-to-width. Give each a rolled rim and 10–12 gills.
+  - Bend the stems outward and upward 20–30° from the trunk.
+  - Blend each stem root into the trunk with a flared fillet of 2–3 loops instead of a boolean intersection.
+
+**5. The entrance reads as a shallow flat archway, not a deep tunnel with a thick rounded frame**
+- **What is wrong:**
+  - The concept doorway has a fat rounded frame, several stepped arches receding inward, and a deep dark tunnel. This is the asset's focal point.
+  - The model has a thin arch strip on straight posts that reach the ground, and a shallow niche whose lit back wall is visible.
+  - The sign boards are thin flat slabs.
+  - The small rocks and mushrooms at the base are scattered evenly, too tiny to read, and densely meshed in the wireframe. The concept groups them into a few clumps with leafy bushes.
+- **Where:** Front and 3/4 views, door, sign and base props; 3/4 wireframe for prop density.
+- **Fix:**
+  - Push the opening back at least one door-width deep.
+  - Add 3 inset concentric arch rings, each stepped back and slightly smaller.
+  - Rebuild the frame as a half-torus with 12–16 segments and a rounded profile that melts into the two front buttresses.
+  - Thicken the sign boards to about 1/6 of their height and round their corners.
+  - Group the base props into 2 clumps, one each side of the door, with bush masses.
+  - Cut the small mushrooms to 8–10 sides and spend those tris on the trunk and gills instead.

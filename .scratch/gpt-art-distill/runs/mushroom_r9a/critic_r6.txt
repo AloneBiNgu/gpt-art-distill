@@ -1,0 +1,65 @@
+## 1. Gills missing under every cap
+
+**What is wrong:** In the concept, the underside of the main cap shows large radiating gill fins. They fan from the trunk neck to the rim and are the main secondary read of the asset. The model has only a thin dark band there (front) and a row of small scallop bumps along the rim (3/4). The side caps have no gills at all.
+
+**Where:** Front and 3/4 views, under the main cap and both side caps.
+
+**Fix:**
+- Model 18–22 wedge-shaped gill fins under the main cap. Each fin should be about 1/12 of the cap radius thick at the rim and taper to a rounded edge.
+- Run each fin from the trunk neck to about 85% of the cap radius, recessed 5–8% inside the rim lip.
+- Give the side caps 8–10 fins each.
+- Delete the rim scallop bumps.
+
+## 2. Trunk is flat in depth and its base flare is a jagged skirt
+
+**What is wrong:** From the front the trunk is wide. From the side it shrinks to a narrow stalk, about half its front width. Its base spreads out as a thin skirt with hard, sharp polygon points. The concept trunk is a massive round cone, and its base splits into thick, rounded root lobes with vertical flutes.
+
+**Where:** Side, back and 3/4 views, lower trunk and ground contact.
+
+**Fix:**
+- Rebuild the trunk cross-section close to round, with depth at least 85% of width, on 20–24 radial segments.
+- Shape the base as 6–8 rounded root lobes. Each lobe should be thick at the ground, not knife-thin.
+- Carve shallow vertical flutes running up into the neck.
+- Smooth-shade the trunk and remove the flat polygonal ground skirt.
+
+## 3. Side mushrooms read as assembled primitives
+
+**What is wrong:**
+- Both stems are bent tubes of constant thickness that rise from the ground next to the trunk. In the concept they grow out of the trunk mass and taper.
+- The right cap in the 3/4 view reads as a cylinder: vertical walls, flat bottom, and a visible seam where its stem meets the trunk.
+
+**Where:** Front and 3/4 views, left and right side mushrooms.
+
+**Fix:**
+- Root each stem into the trunk at about 30–40% of trunk height, with a filleted blend of 2–3 transition loops.
+- Taper each stem from about 1.6× at its base to 1× under the cap.
+- Reshape each cap as a low dome with a rolled, overhanging rim and an open, gilled underside (see problem 1).
+- Keep the right mushroom larger and higher than the left one, as in the concept.
+
+## 4. Entrance is a bolted-on box frame, not a tunnel carved into the trunk
+
+**What is wrong:** The doorway has square pillars, a lintel and a flat floor slab that sticks out in front of the trunk. The concept entrance is a deep arched tunnel cut into the trunk. It has a thick, rounded lip and is framed by the root flares on both sides.
+
+**Where:** 3/4 and front views, base center.
+
+**Fix:**
+- Delete the pillars and the floor slab.
+- Cut an arched recess into the trunk, about 0.4× the trunk radius deep, with a rounded bevel of 2 loops on the rim.
+- Let the two nearest root lobes wrap the sides of the arch.
+- Hang the lanterns from the sign bar, as in the concept, not from the pillars.
+
+## 5. Tris spent in the wrong places, and the spots are stuck-on discs
+
+**What is wrong:**
+- The wireframe shows a dense, uniform grid over the top of the cap, dense rings on each spot, and heavy clusters in the foliage and small props at the base.
+- At the same time, the trunk flare and the cap rim roll are under-segmented (jagged base, horizontal banding on the cap in the side view).
+- The spots are separate, uniformly round raised discs. The top spot forms a hump that breaks the cap silhouette (front view).
+- The concept spots are flat ovals of varied size, sitting flush with the cap.
+
+**Where:** 3/4 wireframe (whole model); front view (cap top); back view (spots).
+
+**Fix:**
+- Bring the cap down to about 32 radial × 10 rings, with extra loops concentrated in the rim roll.
+- Make the spots flat ellipses of varied size, inset into the cap surface with 1 bevel loop. Make the top spot the largest and flush with the cap.
+- Strip the foliage and small ground props to low-poly leaf cards or simple shapes.
+- Reinvest the saved tris in the trunk lobes, the gill fins and the stem blends.

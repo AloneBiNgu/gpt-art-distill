@@ -1,0 +1,10 @@
+{
+ "iou": 0.9483,
+ "yaw": -5,
+ "pitch": 0,
+ "masks": {
+  "concept": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\thunderpeak_tripo\\silhouette_concept.png",
+  "render": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\thunderpeak_tripo\\silhouette_render.png",
+  "overlap": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\thunderpeak_tripo\\silhouette_overlap.png"
+ }
+}

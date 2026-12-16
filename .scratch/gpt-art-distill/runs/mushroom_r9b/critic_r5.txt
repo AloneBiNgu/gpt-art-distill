@@ -1,0 +1,46 @@
+**1. Cap underside: the gill band does not read, and the rim lip is missing.**
+- **What's wrong:** In the concept, thick rounded gill fins radiate from the stem out to the rim, and a rolled red lip curls under the edge. On the model, the gills read as crumpled, pinched drapes (front) and as spiky crystal shards (3/4). They hang only near the stem and do not reach the rim. The rim itself is a thin edge with a flat underside, and the trunk top stops abruptly against the gills instead of flaring into them.
+- **Topology:** The 3/4 wireframe shows a dense radial fan of edges converging at the center under the cap. That is the heaviest tri spend on the model, and it buys a shape that doesn't read.
+- **Where:** Front, 3/4 and 3/4 wire, cap underside.
+- **Fix:**
+  - Rebuild the gills as about 24 discrete fins with a rounded cross-section, each running from a stem collar to just inside the rim, widest at the outer end.
+  - Add a rolled rim lip about 8–10 % of the cap radius thick, curling down and in.
+  - Flare the top 15 % of the trunk outward into the gill collar.
+  - Model the fins as quad strips with about 6–8 loops each, terminating against the collar ring instead of meeting at a pole.
+
+**2. Trunk silhouette and flutes: straight cone with fabric pleats instead of a flared, rooted trunk.**
+- **What's wrong:** The concept trunk has concave sides: narrow under the cap, sweeping out into rounded root buttresses that wrap the door. The model trunk is straight-sided. Its flutes are sharp, evenly spaced creases that end in points, so the base reads as a pleated skirt with a star-shaped footprint. The bottom silhouette also steps visibly from too few radial segments.
+- **Where:** Back and side views, whole trunk. Front view, trunk sides.
+- **Fix:**
+  - Redraw the profile as a concave curve, narrowest at about 60 % of the height, with the base about 1.5× that width.
+  - Replace the pleats with 7–9 irregular, rounded root lobes of varied width. Make the two largest frame the doorway, and widen and soften their crests.
+  - Raise the base ring from roughly 16 to 32 radial segments so the ground silhouette is smooth.
+  - Put support loops in the valleys, not on the crests.
+
+**3. Main cap mass: flat-topped, near-symmetric "lampshade" instead of a tilted dome.**
+- **What's wrong:** The concept cap is a domed mass. Its apex sits right of center, the left side droops noticeably lower than the right, and the surface is broken into large faceted planes. The model cap has a flat plateau top and a near-level, symmetric rim. It reads as a truncated cone, most clearly in the 3/4 and back views.
+- **Where:** Front, 3/4 and back views, cap top and rim line.
+- **Fix:**
+  - Raise and round the crown by about 15–20 % of the cap height.
+  - Move the apex about 10 % right of center.
+  - Tilt the cap 6–8° so the left rim sits lower.
+  - Add 3–4 low-frequency undulations to the rim.
+  - To match the concept's faceting, break the top into about 12–16 large planar facets with hard edges, instead of a smooth lat-long dome.
+
+**4. Side mushrooms: visible primitive assembly.**
+- **What's wrong:** Each side mushroom is a hemisphere cap on a straight cylinder, butted into the trunk with a hard intersection. The caps have flat undersides and no gills or rim. In the concept, the stems arc outward from the trunk, swell and merge into it at the base, and carry the same gill and rim language as the main cap.
+- **Where:** Side view (left mushroom, clearest), front and 3/4 views (both).
+- **Fix:**
+  - Bend each stem into a 15–25° outward arc.
+  - Thicken the stem root about 1.5× and blend it into the trunk with a fillet: bridge edge loops, or boolean then remesh.
+  - Give each cap 12–16 gill fins and a rolled rim lip matching item 1.
+  - Keep the right mushroom about 1.3× the left and set higher.
+
+**5. Entrance and sign: wrong arch shape and an undersized focal point.**
+- **Arch:** The concept arch is a round semicircle with thick, rounded, concentric rings stepping into the tunnel. The model arch is slightly pointed, with a boxy stepped frame and flat slab pilasters.
+- **Sign:** The concept sign is a large two-tier board about as wide as the doorway: an arched top board with a raised mushroom icon, over a plank with an hourglass. The model sign is a thin, small stack of boxes, and the mushroom-icon board barely reads (front). The lanterns are small boxes.
+- **Where:** Front and 3/4 views, door and sign.
+- **Fix:**
+  - Make the arch a true semicircle with 3 rounded, receding ring bevels, the outer frame about 12 % of the door width thick. Remove the slab pilasters and let the root lobes from item 2 frame the door.
+  - Scale the sign up about 1.4× to the door width. Give the top board an arched top edge and a mushroom icon raised clearly off the board, and add corner brackets on the plank.
+  - Hang the lanterns from the plank ends on short chains, at about the arch spring line.

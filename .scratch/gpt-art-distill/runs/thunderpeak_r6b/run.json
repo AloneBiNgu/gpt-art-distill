@@ -1,0 +1,6 @@
+{
+  "blend": ".scratch/gpt-art-distill/runs/thunderpeak_r6b/thunderpeak.blend",
+  "prefix": "thunderpeak",
+  "concept": ".scratch/gpt-art-distill/concepts/thunderpeak.png",
+  "min_parts": 8
+}

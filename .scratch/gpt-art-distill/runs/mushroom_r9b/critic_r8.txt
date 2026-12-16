@@ -1,0 +1,69 @@
+**1. The trunk is a squat bell, and the cap sits too low.** The overall mass does not match the concept.
+- **What is wrong:** In the concept, a tall trunk narrows to a neck under the cap and flares into a wide, root-fluted base. The cap sits about 40% of total height above the ground. The model has almost no visible trunk. The base is a low dome, and the gill skirt drops almost onto the door.
+- **Where:**
+  - In the side view the base reads as a faceted pyramid with a sharp corner at the back.
+  - In the back view it is a plain smooth skirt with no flutes or roots, so it fails rule 10.
+- **Fix:**
+  - Raise the cap about 25% of total height.
+  - Rebuild the trunk as one flared column. Make the neck about 35% of cap width and the base about 75% of cap width.
+  - Sculpt 6–8 root flutes from the neck to the ground, all the way around including the back.
+  - Round off the side-view corner with 2–3 extra vertical loops.
+
+**2. The cap is a symmetric "flying saucer" with a knife-edge rim.**
+- **What is wrong:** In the concept, the cap is a broad, softly domed shape tilted down to the left. It has a thick, rolled-under rim with a visible red underside band. In the model:
+  - The rim is a sharp single edge.
+  - The dome peaks to a point.
+  - The silhouette shows straight polygon segments in the front and 3/4 views.
+  - In the back view there are flat facets and a hard vertex on the right rim.
+  - The spots are flat octagonal discs. The concept's spots are large, soft, raised ovals, with the top-right one dominant.
+- **Fix:**
+  - Tilt the cap about 8–10° down on the viewer's left (front view).
+  - Lower and widen the dome crown.
+  - Build a rounded rim lip about 8–10% of the cap radius thick, curling under.
+  - Raise the radial segments on the cap to about 32 so the silhouette stays round.
+  - Make the spots 16–24-sided raised ovals with a bevelled edge. Scale the top-right spot to about 1.5× its current size and place it off-center to the right.
+
+**3. Gills and the trunk-to-cap transition read as a hanging curtain.**
+- **What is wrong:** In the concept, deep, thick radial gill blades run from the trunk neck out to the rim, and the trunk flares into them. In the model:
+  - The underside is a pleated skirt with shallow folds in the front and 3/4 views.
+  - The back view shows jagged, tooth-like spikes.
+  - There is no logical transition into the trunk (rules 4 and 6).
+  - The wireframe shows this zone as the densest part of the mesh, for little readable form (rule 11).
+- **Fix:**
+  - Replace the skirt with about 20–24 discrete, rounded gill blades. Each should be thicker at the rim and tuck under the rim lip.
+  - Root every blade into the trunk neck with a smooth fillet.
+  - Cap each blade at about 4–6 segments along its length, and move the saved triangles to the cap silhouette.
+
+**4. The side mushrooms are tucked, undersized, and pasted on.**
+- **What is wrong:** In the concept:
+  - The right mushroom is clearly larger and higher.
+  - Its stem curves out of the trunk at mid height.
+  - Its cap breaks the trunk silhouette well clear of the main cap.
+  - The left mushroom sits lower, at about door-top height.
+
+  In the model:
+  - Both mushrooms hide under the main cap rim with their stems barely visible (front view).
+  - In the side view, the near mushroom is a blob that intersects the trunk with a hard seam (rule 5).
+- **Fix:**
+  - Move the right mushroom outward until its outer cap edge passes the trunk silhouette by about 15% of its own cap width. Scale it to about 1.3× and drop its cap below the main rim with a clear gap.
+  - Lower the left mushroom about 10% of total height.
+  - Model both stems as curved, tapering columns that grow out of the trunk with a blended root flare, not an intersection.
+  - Give their caps the same rolled rim as the main cap.
+
+**5. The entrance and sign are boxy, flat, and miss the concept's design.**
+- **What is wrong:** In the concept:
+  - The entrance is a round tunnel arch with 2–3 concentric recessed rings set into the trunk between root bulges.
+  - There are two stacked signboards: an arched top board with a mushroom icon, and a wide lower board with an hourglass and bars.
+  - Lanterns hang from the lower board's corners.
+
+  In the model (front and 3/4 views):
+  - The door is a near-rectangular portal with box pillars and a shallow recess.
+  - There is a single flat board.
+  - The lanterns are small posts beside the door.
+  - Around the base, rocks and props are raw cubes and isolated blades. Cubes float beside the base in the side and back views.
+- **Fix:**
+  - Cut a round-topped tunnel about one third of the base width. Give it 3 stepped inset rings and at least 1 ring-depth of real recess.
+  - Remove the pillars.
+  - Split the sign into an arched top plank and a wider lower board, each with chamfered frame strips and corner plates.
+  - Hang the lanterns on short chains from the lower board's corners.
+  - Replace the cube rocks with bevelled, irregular low-poly stones half-buried in the base. Group them with leaf clumps at the two front corners as in the concept.

@@ -1,0 +1,1163 @@
+{
+ "file": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\mushroom_r5b\\mushroom.blend",
+ "collections": {
+  "mushroom_caps": [
+   "mushroom_cap_01",
+   "mushroom_gills_01",
+   "mushroom_sidecap_01",
+   "mushroom_sidegills_01",
+   "mushroom_sidecap_02",
+   "mushroom_sidegills_02"
+  ],
+  "mushroom_foliage": [
+   "mushroom_bush_01",
+   "mushroom_bush_02",
+   "mushroom_bush_03",
+   "mushroom_bush_04"
+  ],
+  "mushroom_lanterns": [
+   "mushroom_lantern_01",
+   "mushroom_lantern_02"
+  ],
+  "mushroom_props": [
+   "mushroom_smallshroom_01",
+   "mushroom_smallshroom_02",
+   "mushroom_smallshroom_03"
+  ],
+  "mushroom_rocks": [
+   "mushroom_rock_01",
+   "mushroom_rock_02",
+   "mushroom_rock_03"
+  ],
+  "mushroom_sign": [
+   "mushroom_sign_board_02",
+   "mushroom_sign_board_01",
+   "mushroom_sign_icon_01",
+   "mushroom_sign_icon_02"
+  ],
+  "mushroom_spots": [
+   "mushroom_spot_01",
+   "mushroom_spot_02",
+   "mushroom_spot_03",
+   "mushroom_spot_04",
+   "mushroom_spot_05",
+   "mushroom_spot_06"
+  ],
+  "mushroom_stems": [
+   "mushroom_sidestem_01",
+   "mushroom_sidestem_02"
+  ],
+  "mushroom_trunk": [
+   "mushroom_trunk_01",
+   "mushroom_tunnelframe_01"
+  ]
+ },
+ "non_mesh": [
+  [
+   "mushroom_root",
+   "EMPTY"
+  ]
+ ],
+ "meshes": [
+  {
+   "name": "mushroom_bush_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_foliage"
+   ],
+   "dimensions": [
+    1.0597,
+    0.6889,
+    1.3886
+   ],
+   "modifiers": [],
+   "verts": 90,
+   "faces": 100,
+   "tris_equiv": 160,
+   "tri": 40,
+   "quad": 60,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_leaf"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 100,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_bush_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_foliage"
+   ],
+   "dimensions": [
+    1.4348,
+    1.1627,
+    0.7339
+   ],
+   "modifiers": [],
+   "verts": 144,
+   "faces": 160,
+   "tris_equiv": 256,
+   "tri": 64,
+   "quad": 96,
+   "ngon": 0,
+   "islands": 8,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_leaf"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 160,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_bush_03",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_foliage"
+   ],
+   "dimensions": [
+    1.1162,
+    0.4571,
+    1.1003
+   ],
+   "modifiers": [],
+   "verts": 90,
+   "faces": 100,
+   "tris_equiv": 160,
+   "tri": 40,
+   "quad": 60,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_leaf"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 100,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_bush_04",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_foliage"
+   ],
+   "dimensions": [
+    1.61,
+    1.1943,
+    1.0392
+   ],
+   "modifiers": [],
+   "verts": 144,
+   "faces": 160,
+   "tris_equiv": 256,
+   "tri": 64,
+   "quad": 96,
+   "ngon": 0,
+   "islands": 8,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_leaf"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 160,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_cap_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_caps"
+   ],
+   "dimensions": [
+    9.904,
+    9.5454,
+    4.7642
+   ],
+   "modifiers": [],
+   "verts": 322,
+   "faces": 340,
+   "tris_equiv": 640,
+   "tri": 40,
+   "quad": 300,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_cap_red"
+   ],
+   "sharp_edges": 34,
+   "smooth_faces": 340,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_gills_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_caps"
+   ],
+   "dimensions": [
+    8.3519,
+    8.3331,
+    3.0535
+   ],
+   "modifiers": [],
+   "verts": 360,
+   "faces": 400,
+   "tris_equiv": 640,
+   "tri": 160,
+   "quad": 240,
+   "ngon": 0,
+   "islands": 20,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_gill_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 400,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_lantern_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_lanterns"
+   ],
+   "dimensions": [
+    0.4871,
+    0.4866,
+    0.768
+   ],
+   "modifiers": [],
+   "verts": 66,
+   "faces": 74,
+   "tris_equiv": 116,
+   "tri": 32,
+   "quad": 42,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_metal",
+    "mushroom_glow"
+   ],
+   "sharp_edges": 96,
+   "smooth_faces": 74,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_lantern_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_lanterns"
+   ],
+   "dimensions": [
+    0.4871,
+    0.4866,
+    0.768
+   ],
+   "modifiers": [],
+   "verts": 66,
+   "faces": 74,
+   "tris_equiv": 116,
+   "tri": 32,
+   "quad": 42,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_metal",
+    "mushroom_glow"
+   ],
+   "sharp_edges": 96,
+   "smooth_faces": 74,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_rock_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_rocks"
+   ],
+   "dimensions": [
+    0.6378,
+    0.6133,
+    0.6629
+   ],
+   "modifiers": [],
+   "verts": 20,
+   "faces": 36,
+   "tris_equiv": 36,
+   "tri": 36,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_rock"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_rock_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_rocks"
+   ],
+   "dimensions": [
+    0.4306,
+    0.3833,
+    0.3779
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 40,
+   "tris_equiv": 40,
+   "tri": 40,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_rock"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 40,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_rock_03",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_rocks"
+   ],
+   "dimensions": [
+    0.5855,
+    0.5397,
+    0.4941
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 38,
+   "tris_equiv": 38,
+   "tri": 38,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_rock"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 38,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sidecap_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_caps"
+   ],
+   "dimensions": [
+    2.2055,
+    2.1561,
+    1.4532
+   ],
+   "modifiers": [],
+   "verts": 178,
+   "faces": 192,
+   "tris_equiv": 352,
+   "tri": 32,
+   "quad": 160,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_cap_red"
+   ],
+   "sharp_edges": 83,
+   "smooth_faces": 192,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sidecap_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_caps"
+   ],
+   "dimensions": [
+    3.4321,
+    3.03,
+    2.1651
+   ],
+   "modifiers": [],
+   "verts": 178,
+   "faces": 192,
+   "tris_equiv": 352,
+   "tri": 32,
+   "quad": 160,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_cap_red"
+   ],
+   "sharp_edges": 80,
+   "smooth_faces": 192,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sidegills_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_caps"
+   ],
+   "dimensions": [
+    1.5276,
+    1.5109,
+    0.7516
+   ],
+   "modifiers": [],
+   "verts": 216,
+   "faces": 240,
+   "tris_equiv": 384,
+   "tri": 96,
+   "quad": 144,
+   "ngon": 0,
+   "islands": 12,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_gill_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 240,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sidegills_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_caps"
+   ],
+   "dimensions": [
+    2.2672,
+    2.2195,
+    1.1193
+   ],
+   "modifiers": [],
+   "verts": 216,
+   "faces": 240,
+   "tris_equiv": 384,
+   "tri": 96,
+   "quad": 144,
+   "ngon": 0,
+   "islands": 12,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_gill_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 240,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sidestem_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_stems"
+   ],
+   "dimensions": [
+    2.5019,
+    1.511,
+    2.2948
+   ],
+   "modifiers": [],
+   "verts": 110,
+   "faces": 120,
+   "tris_equiv": 216,
+   "tri": 24,
+   "quad": 96,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_stem_wood"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 120,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sidestem_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_stems"
+   ],
+   "dimensions": [
+    2.6597,
+    1.7167,
+    3.0663
+   ],
+   "modifiers": [],
+   "verts": 110,
+   "faces": 120,
+   "tris_equiv": 216,
+   "tri": 24,
+   "quad": 96,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_stem_wood"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 120,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sign_board_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_sign"
+   ],
+   "dimensions": [
+    1.95,
+    0.2,
+    0.7267
+   ],
+   "modifiers": [],
+   "verts": 66,
+   "faces": 73,
+   "tris_equiv": 128,
+   "tri": 18,
+   "quad": 55,
+   "ngon": 0,
+   "islands": 2,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_sign_board",
+    "mushroom_sign_frame"
+   ],
+   "sharp_edges": 78,
+   "smooth_faces": 73,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sign_board_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_sign"
+   ],
+   "dimensions": [
+    2.42,
+    1.4294,
+    1.58
+   ],
+   "modifiers": [],
+   "verts": 152,
+   "faces": 130,
+   "tris_equiv": 244,
+   "tri": 16,
+   "quad": 114,
+   "ngon": 0,
+   "islands": 15,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_sign_board",
+    "mushroom_sign_frame",
+    "mushroom_metal"
+   ],
+   "sharp_edges": 252,
+   "smooth_faces": 130,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sign_icon_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_sign"
+   ],
+   "dimensions": [
+    0.48,
+    0.06,
+    0.46
+   ],
+   "modifiers": [],
+   "verts": 26,
+   "faces": 35,
+   "tris_equiv": 48,
+   "tri": 22,
+   "quad": 13,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 32,
+   "smooth_faces": 35,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_sign_icon_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_sign"
+   ],
+   "dimensions": [
+    1.455,
+    0.06,
+    0.38
+   ],
+   "modifiers": [],
+   "verts": 60,
+   "faces": 62,
+   "tris_equiv": 100,
+   "tri": 24,
+   "quad": 38,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_glow"
+   ],
+   "sharp_edges": 90,
+   "smooth_faces": 62,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_smallshroom_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_props"
+   ],
+   "dimensions": [
+    0.8097,
+    0.7746,
+    0.8751
+   ],
+   "modifiers": [],
+   "verts": 148,
+   "faces": 170,
+   "tris_equiv": 284,
+   "tri": 56,
+   "quad": 114,
+   "ngon": 0,
+   "islands": 3,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_cap_red",
+    "mushroom_stem_wood",
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 152,
+   "smooth_faces": 170,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_smallshroom_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_props"
+   ],
+   "dimensions": [
+    0.5274,
+    0.5037,
+    0.5107
+   ],
+   "modifiers": [],
+   "verts": 148,
+   "faces": 170,
+   "tris_equiv": 284,
+   "tri": 56,
+   "quad": 114,
+   "ngon": 0,
+   "islands": 3,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_cap_red",
+    "mushroom_stem_wood",
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 159,
+   "smooth_faces": 170,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_smallshroom_03",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_props"
+   ],
+   "dimensions": [
+    0.6215,
+    0.6206,
+    0.6971
+   ],
+   "modifiers": [],
+   "verts": 148,
+   "faces": 170,
+   "tris_equiv": 284,
+   "tri": 56,
+   "quad": 114,
+   "ngon": 0,
+   "islands": 3,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_cap_red",
+    "mushroom_stem_wood",
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 155,
+   "smooth_faces": 170,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_spot_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_spots"
+   ],
+   "dimensions": [
+    2.8588,
+    2.0503,
+    1.4143
+   ],
+   "modifiers": [],
+   "verts": 102,
+   "faces": 120,
+   "tris_equiv": 200,
+   "tri": 40,
+   "quad": 80,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 120,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_spot_02",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_spots"
+   ],
+   "dimensions": [
+    1.4447,
+    1.4219,
+    0.9018
+   ],
+   "modifiers": [],
+   "verts": 82,
+   "faces": 96,
+   "tris_equiv": 160,
+   "tri": 32,
+   "quad": 64,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 96,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_spot_03",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_spots"
+   ],
+   "dimensions": [
+    1.7226,
+    1.5637,
+    1.1366
+   ],
+   "modifiers": [],
+   "verts": 82,
+   "faces": 96,
+   "tris_equiv": 160,
+   "tri": 32,
+   "quad": 64,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 96,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_spot_04",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_spots"
+   ],
+   "dimensions": [
+    1.3696,
+    0.9216,
+    0.9674
+   ],
+   "modifiers": [],
+   "verts": 72,
+   "faces": 84,
+   "tris_equiv": 140,
+   "tri": 28,
+   "quad": 56,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 84,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_spot_05",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_spots"
+   ],
+   "dimensions": [
+    0.8271,
+    0.6365,
+    0.4869
+   ],
+   "modifiers": [],
+   "verts": 52,
+   "faces": 60,
+   "tris_equiv": 100,
+   "tri": 20,
+   "quad": 40,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 60,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_spot_06",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_spots"
+   ],
+   "dimensions": [
+    0.6685,
+    0.4572,
+    0.3467
+   ],
+   "modifiers": [],
+   "verts": 42,
+   "faces": 48,
+   "tris_equiv": 80,
+   "tri": 16,
+   "quad": 32,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_spot_cream"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 48,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_trunk_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_trunk"
+   ],
+   "dimensions": [
+    7.3909,
+    6.597,
+    5.2503
+   ],
+   "modifiers": [],
+   "verts": 913,
+   "faces": 1020,
+   "tris_equiv": 1822,
+   "tri": 218,
+   "quad": 802,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_stem_wood",
+    "mushroom_tunnel_dark"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 1020,
+   "custom_normals": false
+  },
+  {
+   "name": "mushroom_tunnelframe_01",
+   "parent": "mushroom_root",
+   "collections": [
+    "mushroom_trunk"
+   ],
+   "dimensions": [
+    3.32,
+    1.8669,
+    2.16
+   ],
+   "modifiers": [],
+   "verts": 298,
+   "faces": 312,
+   "tris_equiv": 584,
+   "tri": 40,
+   "quad": 272,
+   "ngon": 0,
+   "islands": 3,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "mushroom_stem_wood"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 312,
+   "custom_normals": false
+  }
+ ]
+}

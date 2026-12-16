@@ -1,0 +1,57 @@
+## 1. Trunk mass is a plain cone or skirt instead of a rooted, fluted trunk
+
+- **What:** In the front view, the trunk reads as a faceted, straight-sided cone. In the side and back views, it is a smooth bell with a wavy, cloth-like hem. The concept trunk has a concave flare, thick root buttresses spreading left and right at ground level, and deep vertical grooves running from the gills down into the roots. None of that structure is present, so the largest mass after the cap reads as fabric, not wood.
+- **Where:** Front, side and back views, whole trunk and base edge.
+- **Fix:**
+  - Pull the trunk sides in at mid-height for a concave profile.
+  - Add 4–5 root lobes at the base. Make the two flanking the door the largest, pushed about 10% wider than the current base.
+  - Cut 10–14 vertical grooves that follow the lobes up to the gills.
+  - Replace the wavy hem with rounded root toes that sit flat on the ground.
+
+## 2. Main cap: too narrow, thin rim off the front view, spots look like glued-on coins
+
+- **What:**
+  - In the front view, the cap is about 1.2× the base width. In the concept it is about 1.4×, and its left side droops clearly lower than the right.
+  - In the side and back views, the rim thins to a knife edge and the cap reads as a symmetric smooth dome. The concept rim is a thick rolled band that curls under.
+  - The spots are 12–16-sided flat discs sitting proud with a hard step. This is visible primitive assembly. The concept spots are soft, slightly domed and embedded in the cap.
+- **Where:** Front (width and tilt), side and back (rim, spots), 3/4 (large top spot).
+- **Fix:**
+  - Scale the cap about 15% in width.
+  - Drop the left rim about 10% of cap height and keep the right side higher.
+  - Model a continuous rolled lip all the way around, about 15–20% of cap height, with 2 support loops.
+  - Rebuild the spots at 24+ segments, conformed to the cap curvature and sunk so only a soft bevelled rise shows.
+
+## 3. Side mushrooms: straight cylinders stuck into the trunk
+
+- **What:**
+  - The stems are straight, thick cylinders that end abruptly in the trunk.
+  - There is a dark flat patch on the stem where it meets the trunk. This is a shading break, likely from interpenetrating faces or bad normals.
+  - The caps are tall helmet domes with visible faceted bands, and they have no rim or gills.
+  - In the concept, the stems curve outward like branches from a flared collar that blends into the trunk. Their caps are wide, flatter domes with a thick rim and visible gills.
+- **Where:** Side view (left mushroom stem, dark patch), 3/4 view (right mushroom stem and cap), front view (both caps).
+- **Fix:**
+  - Give each stem 3–4 loops and bend it outward.
+  - Flare the stem base about 1.5× and merge it into the trunk mesh. Recalculate normals and remove the dark patch.
+  - Flatten the caps about 25%.
+  - Add a rolled rim and a ring of 10–12 gill fins under each cap.
+
+## 4. Gills are flat planks, not fins flowing into the trunk
+
+- **What:** In the 3/4 view, the gills are flat slabs with gaps between them, sitting separately under the cap. In the concept they are thick, rounded radial fins that converge and flow into the top of the trunk and continue as the trunk grooves. The wireframe also shows the gill disc packed with dense concentric rings that add tris without shaping anything.
+- **Where:** 3/4 and front views, underside of the main cap. Wireframe, the horizontal disc under the cap.
+- **Fix:**
+  - Rebuild as 16–20 wedge fins with rounded outer edges.
+  - Taper each fin's root into the trunk top, aligned with a trunk groove from fix 1.
+  - Use radial edge flow only and delete the concentric rings.
+
+## 5. Topology and tri spend: overlapping shells, dense clutter, sparse silhouettes
+
+- **What:**
+  - The wireframe shows many interpenetrating separate shells: cap, gill disc, trunk, door arch and sign, with hidden geometry inside the trunk and under the cap.
+  - The base foliage clumps (bottom left and right) are the densest areas on the model. They read as spiky shards, not the concept's rounded leaves with mini mushrooms and rocks.
+  - Meanwhile, the silhouettes that matter are under-segmented: the polygonal rim in the back view and the banded side-mushroom caps in the side view.
+- **Where:** 3/4 wireframe (whole model, base clusters), back view (cap rim), side view (side mushroom cap).
+- **Fix:**
+  - Delete the hidden interior faces and merge the trunk, gills and stems into one continuous mesh.
+  - Decimate the foliage to simple 5–8-tri rounded leaf cards. Add 2–3 small red mushrooms and 2 rocks as in the concept.
+  - Spend the saved tris on extra radial segments for the main cap rim and the side-cap domes, so the silhouette curves read smoothly.

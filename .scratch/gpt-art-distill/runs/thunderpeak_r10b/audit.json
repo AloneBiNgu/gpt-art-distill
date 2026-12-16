@@ -1,0 +1,2034 @@
+{
+ "file": "D:\\VNG\\team_art\\.scratch\\gpt-art-distill\\runs\\thunderpeak_r10b\\thunderpeak.blend",
+ "collections": {
+  "thunderpeak_cloud": [
+   "thunderpeak_cloud_01",
+   "thunderpeak_cloud_02",
+   "thunderpeak_cloud_03"
+  ],
+  "thunderpeak_glow": [
+   "thunderpeak_bolt_01",
+   "thunderpeak_tunnel_frame_01"
+  ],
+  "thunderpeak_grass": [
+   "thunderpeak_grass_01",
+   "thunderpeak_grass_02",
+   "thunderpeak_grass_03",
+   "thunderpeak_grass_04",
+   "thunderpeak_grass_05",
+   "thunderpeak_grass_06",
+   "thunderpeak_grass_07",
+   "thunderpeak_grass_08",
+   "thunderpeak_grass_09",
+   "thunderpeak_grass_10",
+   "thunderpeak_grass_11"
+  ],
+  "thunderpeak_lantern": [
+   "thunderpeak_lantern_01",
+   "thunderpeak_lantern_02"
+  ],
+  "thunderpeak_rock": [
+   "thunderpeak_peak_01",
+   "thunderpeak_peak_02",
+   "thunderpeak_rock_01",
+   "thunderpeak_rock_02",
+   "thunderpeak_rock_03",
+   "thunderpeak_rock_04",
+   "thunderpeak_rock_05",
+   "thunderpeak_rock_06",
+   "thunderpeak_rock_07",
+   "thunderpeak_rock_08",
+   "thunderpeak_rock_09",
+   "thunderpeak_rock_10",
+   "thunderpeak_rock_11",
+   "thunderpeak_rock_12",
+   "thunderpeak_rock_13",
+   "thunderpeak_rock_14",
+   "thunderpeak_rock_15",
+   "thunderpeak_rock_16",
+   "thunderpeak_rock_17",
+   "thunderpeak_rock_18",
+   "thunderpeak_rock_19",
+   "thunderpeak_rock_20",
+   "thunderpeak_rock_21",
+   "thunderpeak_rock_22",
+   "thunderpeak_rock_23",
+   "thunderpeak_rock_24",
+   "thunderpeak_rock_25",
+   "thunderpeak_rock_26",
+   "thunderpeak_rock_27",
+   "thunderpeak_rock_28",
+   "thunderpeak_rock_29",
+   "thunderpeak_rock_30",
+   "thunderpeak_rock_31",
+   "thunderpeak_rock_32",
+   "thunderpeak_rock_33"
+  ],
+  "thunderpeak_sign": [
+   "thunderpeak_sign_01",
+   "thunderpeak_sign_icon_01",
+   "thunderpeak_sign_icon_02"
+  ],
+  "thunderpeak_tunnel": [
+   "thunderpeak_tunnel_01"
+  ]
+ },
+ "non_mesh": [
+  [
+   "thunderpeak_root",
+   "EMPTY"
+  ]
+ ],
+ "meshes": [
+  {
+   "name": "thunderpeak_bolt_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_glow"
+   ],
+   "dimensions": [
+    4.4039,
+    3.8554,
+    5.0706
+   ],
+   "modifiers": [],
+   "verts": 140,
+   "faces": 138,
+   "tris_equiv": 276,
+   "tri": 0,
+   "quad": 138,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 157,
+   "smooth_faces": 138,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_cloud_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_cloud"
+   ],
+   "dimensions": [
+    5.1902,
+    3.1689,
+    2.3354
+   ],
+   "modifiers": [],
+   "verts": 142,
+   "faces": 280,
+   "tris_equiv": 280,
+   "tri": 280,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 267,
+   "smooth_faces": 280,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_cloud_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_cloud"
+   ],
+   "dimensions": [
+    3.225,
+    2.1878,
+    1.6215
+   ],
+   "modifiers": [],
+   "verts": 132,
+   "faces": 260,
+   "tris_equiv": 260,
+   "tri": 260,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 210,
+   "smooth_faces": 260,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_cloud_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_cloud"
+   ],
+   "dimensions": [
+    2.2272,
+    1.4566,
+    1.1413
+   ],
+   "modifiers": [],
+   "verts": 102,
+   "faces": 200,
+   "tris_equiv": 200,
+   "tri": 200,
+   "quad": 0,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_cloud"
+   ],
+   "sharp_edges": 119,
+   "smooth_faces": 200,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0207,
+    0.3024,
+    0.7606
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0451,
+    0.2896,
+    0.7516
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0524,
+    0.2871,
+    0.9063
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0974,
+    0.3931,
+    0.8537
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_05",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0932,
+    0.3374,
+    0.8475
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_06",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0684,
+    0.2875,
+    0.8316
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_07",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.1048,
+    0.2995,
+    0.8363
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_08",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0267,
+    0.4039,
+    0.8886
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_09",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.07,
+    0.2858,
+    0.8958
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_10",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    0.9815,
+    0.2246,
+    0.8093
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_grass_11",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_grass"
+   ],
+   "dimensions": [
+    1.0508,
+    0.2661,
+    0.873
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 12,
+   "tris_equiv": 20,
+   "tri": 4,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 4,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 28,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 0,
+   "smooth_faces": 12,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lantern_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_lantern"
+   ],
+   "dimensions": [
+    0.4243,
+    0.4243,
+    1.16
+   ],
+   "modifiers": [],
+   "verts": 88,
+   "faces": 66,
+   "tris_equiv": 132,
+   "tri": 0,
+   "quad": 66,
+   "ngon": 0,
+   "islands": 11,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_metal",
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 132,
+   "smooth_faces": 66,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_lantern_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_lantern"
+   ],
+   "dimensions": [
+    0.4243,
+    0.4243,
+    1.16
+   ],
+   "modifiers": [],
+   "verts": 88,
+   "faces": 66,
+   "tris_equiv": 132,
+   "tri": 0,
+   "quad": 66,
+   "ngon": 0,
+   "islands": 11,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_metal",
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 132,
+   "smooth_faces": 66,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_peak_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    9.576,
+    7.0578,
+    10.0925
+   ],
+   "modifiers": [],
+   "verts": 251,
+   "faces": 448,
+   "tris_equiv": 498,
+   "tri": 398,
+   "quad": 50,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 270,
+   "smooth_faces": 448,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_peak_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    6.6216,
+    5.4524,
+    8.1549
+   ],
+   "modifiers": [],
+   "verts": 45,
+   "faces": 77,
+   "tris_equiv": 86,
+   "tri": 68,
+   "quad": 9,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 53,
+   "smooth_faces": 77,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.3961,
+    3.8219,
+    2.2448
+   ],
+   "modifiers": [],
+   "verts": 20,
+   "faces": 33,
+   "tris_equiv": 36,
+   "tri": 30,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 24,
+   "smooth_faces": 33,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.6729,
+    2.2395,
+    2.4249
+   ],
+   "modifiers": [],
+   "verts": 20,
+   "faces": 32,
+   "tris_equiv": 36,
+   "tri": 28,
+   "quad": 4,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 24,
+   "smooth_faces": 32,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_03",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.0545,
+    2.6074,
+    2.8688
+   ],
+   "modifiers": [],
+   "verts": 27,
+   "faces": 43,
+   "tris_equiv": 50,
+   "tri": 36,
+   "quad": 7,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 32,
+   "smooth_faces": 43,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_04",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    1.8208,
+    1.6234,
+    2.02
+   ],
+   "modifiers": [],
+   "verts": 45,
+   "faces": 79,
+   "tris_equiv": 86,
+   "tri": 72,
+   "quad": 7,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 46,
+   "smooth_faces": 79,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_05",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.9736,
+    2.157,
+    2.4666
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 32,
+   "tris_equiv": 38,
+   "tri": 26,
+   "quad": 6,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 28,
+   "smooth_faces": 32,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_06",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.4862,
+    4.1711,
+    2.8879
+   ],
+   "modifiers": [],
+   "verts": 24,
+   "faces": 34,
+   "tris_equiv": 44,
+   "tri": 24,
+   "quad": 10,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 25,
+   "smooth_faces": 34,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_07",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.0791,
+    3.3621,
+    2.2988
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 36,
+   "tris_equiv": 40,
+   "tri": 32,
+   "quad": 4,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 21,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_08",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    3.058,
+    2.7711,
+    3.0252
+   ],
+   "modifiers": [],
+   "verts": 20,
+   "faces": 32,
+   "tris_equiv": 36,
+   "tri": 28,
+   "quad": 4,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 25,
+   "smooth_faces": 32,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_09",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.5473,
+    2.7343,
+    2.8756
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 37,
+   "tris_equiv": 40,
+   "tri": 34,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 27,
+   "smooth_faces": 37,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_10",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    3.8267,
+    3.0101,
+    3.0249
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 38,
+   "tris_equiv": 40,
+   "tri": 36,
+   "quad": 2,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 38,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_11",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    3.8998,
+    3.4665,
+    3.2084
+   ],
+   "modifiers": [],
+   "verts": 31,
+   "faces": 50,
+   "tris_equiv": 58,
+   "tri": 42,
+   "quad": 8,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 37,
+   "smooth_faces": 50,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_12",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.4929,
+    3.1085,
+    3.3271
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 34,
+   "tris_equiv": 38,
+   "tri": 30,
+   "quad": 4,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 24,
+   "smooth_faces": 34,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_13",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    4.3977,
+    2.3402,
+    3.8531
+   ],
+   "modifiers": [],
+   "verts": 211,
+   "faces": 384,
+   "tris_equiv": 418,
+   "tri": 350,
+   "quad": 34,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 232,
+   "smooth_faces": 384,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_14",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.3784,
+    2.7271,
+    2.0302
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 37,
+   "tris_equiv": 40,
+   "tri": 34,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 37,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_15",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.531,
+    2.6041,
+    2.2043
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 35,
+   "tris_equiv": 40,
+   "tri": 30,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 24,
+   "smooth_faces": 35,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_16",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.0387,
+    2.6655,
+    1.4737
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 36,
+   "tris_equiv": 38,
+   "tri": 34,
+   "quad": 2,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 19,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_17",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.7581,
+    2.4045,
+    1.4429
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 36,
+   "tris_equiv": 38,
+   "tri": 34,
+   "quad": 2,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 20,
+   "smooth_faces": 36,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_18",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    3.4501,
+    2.0072,
+    1.416
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 31,
+   "tris_equiv": 38,
+   "tri": 24,
+   "quad": 7,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 23,
+   "smooth_faces": 31,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_19",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.6502,
+    2.1384,
+    1.4574
+   ],
+   "modifiers": [],
+   "verts": 22,
+   "faces": 37,
+   "tris_equiv": 40,
+   "tri": 34,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 19,
+   "smooth_faces": 37,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_20",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.4826,
+    4.2126,
+    2.6193
+   ],
+   "modifiers": [],
+   "verts": 19,
+   "faces": 31,
+   "tris_equiv": 34,
+   "tri": 28,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 24,
+   "smooth_faces": 31,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_21",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    2.4494,
+    3.7837,
+    3.0392
+   ],
+   "modifiers": [],
+   "verts": 20,
+   "faces": 31,
+   "tris_equiv": 36,
+   "tri": 26,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 31,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_22",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    5.434,
+    3.8097,
+    3.0474
+   ],
+   "modifiers": [],
+   "verts": 18,
+   "faces": 31,
+   "tris_equiv": 32,
+   "tri": 30,
+   "quad": 1,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 21,
+   "smooth_faces": 31,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_23",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    5.5583,
+    3.198,
+    3.4049
+   ],
+   "modifiers": [],
+   "verts": 28,
+   "faces": 47,
+   "tris_equiv": 52,
+   "tri": 42,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 30,
+   "smooth_faces": 47,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_24",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    3.2279,
+    3.0342,
+    2.6715
+   ],
+   "modifiers": [],
+   "verts": 19,
+   "faces": 32,
+   "tris_equiv": 34,
+   "tri": 30,
+   "quad": 2,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 32,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_25",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    4.3203,
+    3.2021,
+    3.2383
+   ],
+   "modifiers": [],
+   "verts": 23,
+   "faces": 37,
+   "tris_equiv": 42,
+   "tri": 32,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 37,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_26",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    4.8073,
+    3.2804,
+    3.3131
+   ],
+   "modifiers": [],
+   "verts": 32,
+   "faces": 57,
+   "tris_equiv": 60,
+   "tri": 54,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 36,
+   "smooth_faces": 57,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_27",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    4.3765,
+    2.5593,
+    2.3418
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 33,
+   "tris_equiv": 38,
+   "tri": 28,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 21,
+   "smooth_faces": 33,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_28",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    1.5607,
+    1.1647,
+    1.1227
+   ],
+   "modifiers": [],
+   "verts": 19,
+   "faces": 33,
+   "tris_equiv": 34,
+   "tri": 32,
+   "quad": 1,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 19,
+   "smooth_faces": 33,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_29",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    1.2388,
+    1.1122,
+    0.9913
+   ],
+   "modifiers": [],
+   "verts": 21,
+   "faces": 33,
+   "tris_equiv": 38,
+   "tri": 28,
+   "quad": 5,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 26,
+   "smooth_faces": 33,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_30",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    1.3684,
+    1.1256,
+    1.2184
+   ],
+   "modifiers": [],
+   "verts": 20,
+   "faces": 33,
+   "tris_equiv": 36,
+   "tri": 30,
+   "quad": 3,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 25,
+   "smooth_faces": 33,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_31",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    5.3,
+    2.5895,
+    6.1
+   ],
+   "modifiers": [],
+   "verts": 226,
+   "faces": 413,
+   "tris_equiv": 452,
+   "tri": 374,
+   "quad": 39,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock",
+    null
+   ],
+   "sharp_edges": 243,
+   "smooth_faces": 413,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_32",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    1.057,
+    0.7931,
+    0.8369
+   ],
+   "modifiers": [],
+   "verts": 13,
+   "faces": 21,
+   "tris_equiv": 22,
+   "tri": 20,
+   "quad": 1,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 19,
+   "smooth_faces": 21,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_rock_33",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_rock"
+   ],
+   "dimensions": [
+    0.9275,
+    0.6463,
+    0.7643
+   ],
+   "modifiers": [],
+   "verts": 14,
+   "faces": 23,
+   "tris_equiv": 24,
+   "tri": 22,
+   "quad": 1,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_rock"
+   ],
+   "sharp_edges": 21,
+   "smooth_faces": 23,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    2.7458,
+    0.514,
+    1.6851
+   ],
+   "modifiers": [],
+   "verts": 156,
+   "faces": 170,
+   "tris_equiv": 276,
+   "tri": 64,
+   "quad": 106,
+   "ngon": 0,
+   "islands": 9,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_wood",
+    "thunderpeak_metal"
+   ],
+   "sharp_edges": 253,
+   "smooth_faces": 170,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign_icon_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    0.678,
+    0.1605,
+    0.5989
+   ],
+   "modifiers": [],
+   "verts": 39,
+   "faces": 48,
+   "tris_equiv": 74,
+   "tri": 22,
+   "quad": 26,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_cream"
+   ],
+   "sharp_edges": 51,
+   "smooth_faces": 48,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_sign_icon_02",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_sign"
+   ],
+   "dimensions": [
+    1.9209,
+    0.137,
+    0.3842
+   ],
+   "modifiers": [],
+   "verts": 50,
+   "faces": 44,
+   "tris_equiv": 80,
+   "tri": 8,
+   "quad": 36,
+   "ngon": 0,
+   "islands": 5,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_grass"
+   ],
+   "sharp_edges": 78,
+   "smooth_faces": 44,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_tunnel_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_tunnel"
+   ],
+   "dimensions": [
+    3.9727,
+    6.3426,
+    3.4241
+   ],
+   "modifiers": [],
+   "verts": 161,
+   "faces": 270,
+   "tris_equiv": 322,
+   "tri": 218,
+   "quad": 52,
+   "ngon": 0,
+   "islands": 1,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_tunnel"
+   ],
+   "sharp_edges": 182,
+   "smooth_faces": 270,
+   "custom_normals": false
+  },
+  {
+   "name": "thunderpeak_tunnel_frame_01",
+   "parent": "thunderpeak_root",
+   "collections": [
+    "thunderpeak_glow"
+   ],
+   "dimensions": [
+    4.1956,
+    0.625,
+    3.608
+   ],
+   "modifiers": [],
+   "verts": 32,
+   "faces": 28,
+   "tris_equiv": 56,
+   "tri": 0,
+   "quad": 28,
+   "ngon": 0,
+   "islands": 2,
+   "non_manifold_edges": 0,
+   "non_manifold_verts": 0,
+   "boundary_edges": 0,
+   "loose_verts": 0,
+   "zero_area_faces": 0,
+   "uv_layers": [
+    "Float2"
+   ],
+   "materials": [
+    "thunderpeak_glow"
+   ],
+   "sharp_edges": 42,
+   "smooth_faces": 28,
+   "custom_normals": false
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+**1. Cap underside: no gills, no rolled rim, reads as a flat slab**
+- **What is wrong:** The concept's cap has a thick rolled red lip and a deep underside full of radiating cream gills, which carry the whole top half. The model instead shows a thin, flat disc under a cone-shaped cap. A dark seam runs where the two parts meet, and the trunk simply pokes into that flat plate. The spots are also wrong: they read as inset craters with a bevelled border, not raised domed pads.
+- **Where:**
+  - The seam and the flat plate are clearest in the front and back views, along the cap rim.
+  - In the 3/4 wireframe, the underside disc shows as a separate horizontal plane cutting through the cap.
+  - The inset spots show in the front and 3/4 views.
+- **Fix:**
+  - Rebuild the cap as one shell.
+  - Give the lip a thickness of about 8–10 % of the cap's width and curl it down and inward.
+  - Make the underside a concave bowl.
+  - Add about 20–24 tapered gill fins that run from a ring around the trunk out to the lip.
+  - Model the spots as raised, soft-edged domes about 3–5 % of the cap's width tall.
+  - Move the largest spot to the upper right of the cap, as in the concept.
+
+**2. Trunk: a plain cone with no buttress roots and a hard joint into the cap**
+- **What is wrong:** In the concept the trunk flares into thick root lobes with vertical fluting. At the top it widens again into the gill ring. The model's trunk is a smooth cone. Its base ends in a thin wavy skirt that reads like cloth, and its top is a narrow cylinder stuck into the cap with no transition.
+- **Where:** The skirt shows in the back and side views. The narrow neck under the cap shows in the 3/4 and front views.
+- **Fix:**
+  - Push 5–6 root lobes out from the base, rising to about 35–40 % of the trunk's height, with soft creases between them.
+  - Cut 6–8 shallow vertical grooves running up the trunk.
+  - Flare the top of the trunk about 20 % wider so it blends into the gills.
+  - Remove the skirt edge so the base sits on the ground with real volume.
+
+**3. Side mushrooms look like stick-on primitives**
+- **What is wrong:** The concept's side stems are thick, curved, and grow out of the trunk with a soft fillet, about 30–40 % of their cap's width. The model's stems are thin straight cylinders, about 10–15 % of their cap's width, pushed into the trunk with a hard intersection. Their caps are plain hemispheres with no lip or gills.
+- **Where:**
+  - The thin stems show in the back view, both sides, and the side view, right mushroom.
+  - The hemisphere caps show in the front view.
+- **Fix:**
+  - Rebuild each stem as a curved, tapered stem about 3× thicker.
+  - Merge each stem into the trunk with a blended root flare.
+  - Give the small caps the same lip and gill treatment as the main cap.
+  - Keep the right mushroom clearly larger and higher than the left.
+
+**4. Entrance and sign read as a framed door on a flat wall, not a carved tunnel**
+- **What is wrong:** The concept's entrance is a large, deep tunnel cut into the trunk, with concentric stepped rings, two lanterns hanging from the sign, and no frame. The model has a wooden arch frame placed in front of a shallow inset. The opening is too small, and the lanterns cannot be read.
+- **Where:** Front and 3/4 views, lower centre of the trunk.
+- **Fix:**
+  - Remove the arch frame.
+  - Cut the opening into the trunk at about 35 % of the trunk's base width.
+  - Make it at least half the opening's width deep, with 2–3 stepped, bevelled rings.
+  - Add two lanterns hanging from the bottom board.
+  - Widen the boards to span the opening, as in the concept.
+
+**5. Polygons spent evenly instead of on silhouette, with faceting artifacts**
+- **What is wrong:** The wireframe shows a dense, even grid of horizontal loops on the trunk and cap top, and those loops shape nothing. Meanwhile the cap rim, the most visible silhouette, stays polygonal. The cap also shows irregular stepped shading breaks that look like accidents, not intended facets. The tiny grass spikes and ground mushrooms are dense for their size, while the leafy foliage clumps from the concept are missing.
+- **Where:**
+  - The uniform grid shows in the 3/4 wireframe, trunk and cap top.
+  - The shading breaks show on the cap's right rim in the 3/4 view and on the right cap edge in the front view.
+- **Fix:**
+  - Remove the evenly spaced trunk loops.
+  - Keep only the loops that define the root lobes, the grooves, and the top flare.
+  - Give the cap and its lip about 32–40 radial segments.
+  - Put the cap's facet edges where they define planes as in the concept, and set smoothing groups or hard edges deliberately.
+  - Cut the grass spikes down and spend those tris on 2–3 leafy clumps of low-poly leaf cards at the base, each side.

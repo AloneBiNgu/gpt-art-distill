@@ -1,0 +1,36 @@
+1. **Trunk mass is far too narrow and barely flares.**
+   - **Where:** front and 3/4 views, the main trunk from the cap to the ground.
+   - **What is wrong:** In the concept the trunk base spans about 70% of the cap width and swells into a wide bell. Here the base is about 40% of the cap width and the sides are nearly straight. The house reads as a mushroom on a post instead of a squat, heavy dwelling. The doorway also loses its frame of thick trunk wall on each side.
+   - **Fix:** Widen the base ring to about 70% of the cap diameter. Keep the neck under the cap at about 35%. Pull the lower third outward in a concave bell curve. Add 2–3 horizontal loops in the flare zone so the curvature holds.
+
+2. **The cap underside is a flat disc with no gills, and the cap meets the trunk at a hard intersection.**
+   - **Where:** front, side and back views, under the main cap rim. A dark seam line runs all around the rim, and the trunk plugs straight into a flat plate.
+   - **What is wrong:** The concept's strongest secondary read is a thick rolled lip, then a ring of large radial gills that sweep down and become the trunk's top. None of this exists here. This breaks rules 1, 4 and 5.
+   - **Fix:** Thicken the rim into a rounded lip about 2× its current height, with an inward roll. Recess the underside into a shallow cone. Model 16–20 radial gill ridges from the lip to the trunk. Extend the inner ends of the gills down 10–15% of the trunk height so they fuse into the trunk surface. This replaces the seam with a continuous transition.
+
+3. **The side mushrooms are bolted-on primitives, and the right one is placed wrong.**
+   - **Where:** front view, where the right mushroom sits too high and is half hidden behind the main cap. Side view, where a dark slot or hole shows where the stem enters the trunk. 3/4 view, where both stems are straight thin cylinders with a hard ring where they meet the trunk.
+   - **What is wrong:** In the concept the right mushroom is the larger one, its cap sits clearly below the main rim at sign height, and both stems curve and flare out of the trunk like branches.
+   - **Fix:**
+     - Move the right mushroom forward and down by about 15% of the total height, so its cap top sits under the main rim.
+     - Scale it about 1.3× so it is clearly larger than the left one.
+     - Rebuild both stems as curved tapers: thick at the trunk, thinner under the cap, 8–10 sides.
+     - Blend each stem into the trunk with a fillet loop and close the hole.
+     - Give both side caps a thick lip and simple gills to match the main cap.
+
+4. **The trunk surface has no flutes or root ridges, so the side and back views read as a smooth cone.**
+   - **Where:** back view (the whole trunk is one undivided cone) and side view (only a slight lumpy base).
+   - **What is wrong:** The concept carries 8–12 vertical flutes that run from the gills down into root buttresses on the ground. That is the trunk's secondary detail level. Without it there is no primary/secondary hierarchy on the biggest mass, and the back view has nothing to read (rules 6, 9 and 10).
+   - **Fix:**
+     - Cut 8–12 vertical grooves following the trunk curvature, aligned with the gill ridges above.
+     - Space them unevenly, so the asymmetry looks natural.
+     - Push 4–5 of the ridges out at the bottom into root buttresses that spread onto the ground.
+     - Drive these with the existing vertical edge loops rather than adding new geometry.
+
+5. **The foliage is noisy, crumpled spikes that eat the triangle budget, while the main forms stay coarse.**
+   - **Where:** front and side views at the base: jagged, star-shaped leaf clusters. 3/4 wireframe: the densest mesh on the whole model is in these clumps and the tiny base mushrooms, while the trunk and cap use sparse grids.
+   - **What is wrong:** The concept has a few clumps of broad, rounded leaves plus rocks. In gray clay the current leaves read as broken shards.
+   - **Fix:**
+     - Replace the foliage with 3–4 clumps of 5–7 broad, rounded, slightly cupped leaves, about 6–10 tris each.
+     - Add the 2–3 rounded rocks from the concept beside the doorway.
+     - Spend the saved triangles on more radial segments for the cap rim and trunk silhouette (for example, 24 to 32 around).

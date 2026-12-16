@@ -1,0 +1,74 @@
+## 1. Main cap is a smooth, level, symmetric dome
+
+- **What's wrong:**
+  - The concept cap leans hard: the left rim drops about 10% of cap width lower than the right, and the crown sits right of centre.
+  - The concept rim undulates, the lip is thick and rolled, and the top is broken into broad faceted planes.
+  - The model cap is an even ellipsoid with a level rim, a centred crown and fully smooth shading.
+  - From the back it reads as a scaled sphere.
+  - The spots are flat coins with a stepped hard bevel. In the concept they are soft, slightly domed pads.
+- **Where:** Front (left rim does not droop), back (pure ellipsoid), side (smooth, even curvature).
+- **Fix:**
+  - **Tilt and crown:** Tilt the rim plane about 8–10° down toward the viewer's left. Move the crown about 10% of cap width to the right.
+  - **Rim:** Add 5–6 soft lobes to the rim, about ±3–4% of radius. Thicken the rolled lip to about 6% of cap width and turn it under.
+  - **Facets:** Rebuild the top at about 24 radial × 7 rings. Use auto-smooth around 25–30°, or mark sharp edges, so the large facets read in clay.
+  - **Spots:** Give each spot a dome about 15% of its diameter tall, with a rounded edge that blends into the cap.
+
+## 2. Trunk top is too wide, and the gills are thin, spiky blades
+
+- **What's wrong:**
+  - In the concept, the trunk necks in to about 30% of cap width where it meets the gills. Thick, round-ended gills then fan out from it, and the vertical root flutes run up into them.
+  - In the model, the trunk top is about 49% of cap width with a flat shoulder under the gills.
+  - The model gills are thin, knife-edged triangles that read as an accordion skirt.
+  - Result: weak overhang, and a hard break between trunk and cap.
+- **Where:** Front (trunk shoulders at the gill line), 3/4 (sawtooth gill ring), side (gills appear as a thin layered plate).
+- **Fix:**
+  - Narrow the upper trunk by about 35–40% so it necks in under the cap. Keep the base flare as it is.
+  - Replace the gills with 20–24 chunky fins, each about one third of the gap between fins, with rounded beveled tips.
+  - Run the trunk flutes up and merge them into the gill roots so the transition is soft.
+
+## 3. Side mushrooms sit in the wrong place, have the wrong proportions, and read as glued-on primitives
+
+- **What's wrong:**
+  - In the concept, both stems grow out of the lower trunk at about door-sign height, curve outward and up, and fuse into the root flare. The left cap clearly sits lower than the right.
+  - In the model, both caps are jammed right under the main cap at nearly the same height.
+  - The stems are short, low-segment cylinders stuck straight into the trunk with a hard intersection.
+  - The caps are flat-bottomed hemispheres.
+  - The stems are flat-shaded and the caps smooth. This leaves dark faceted patches.
+- **Where:**
+  - Front: both small caps sit high, with stubby stems.
+  - 3/4: the right stem is faceted, with a hard seam into the trunk.
+  - Side: a dark faceted patch under the small cap.
+- **Fix:**
+  - **Position:** Lower the left mushroom by about 20% of total height. Lower the right one by about 10%.
+  - **Stems:** Lengthen the stems about 1.5×, taper them wider at the root, and curve them outward. Merge or remesh them into the trunk with a fillet, not an intersection.
+  - **Caps:** Give them a rolled rim and recessed chunky gills, matching the main cap's language.
+  - **Shading:** Use 16+ segments on the stems with smooth shading that matches the caps.
+
+## 4. Entrance reads as a boolean cut with box trim, not a tunnel in the trunk
+
+- **What's wrong:**
+  - In the concept, the doorway is a deep, rounded tunnel with concentric receding rings. The flared root buttresses frame it, and a large two-tier sign hangs above it with lanterns.
+  - In the model:
+    - The opening has straight vertical walls and a flat floor.
+    - The arch frame is a separate extruded molding sitting on square pillars.
+    - The sign is small and thin relative to the door.
+- **Where:** Front and 3/4: the door frame, the opening and the sign.
+- **Fix:**
+  - **Frame:** Remove the pillar trim. Sculpt the frame from the trunk itself as 2–3 inset arch rings, each stepping back about 5% of the door width.
+  - **Opening:** Round the arch into a full semicircular head. Taper the tunnel walls inward as they go back.
+  - **Sign:** Scale it up about 1.3×, to about 45% of the trunk width at that height, so it matches the concept.
+
+## 5. Tris are wasted on hidden or tertiary areas while the silhouette edges are starved
+
+- **What's wrong:**
+  - The wireframe shows very dense concentric loops on the gill underside disc and on each spot ring. The base foliage clusters are also dense.
+  - The cap top and rim, which carry the silhouette, use a sparse grid.
+  - Separate pieces interpenetrate (gill plate through trunk, stems through trunk) instead of sharing edge flow.
+  - The foliage shows as thin spiky shards that add noise to the silhouette.
+- **Where:**
+  - 3/4 wire: the horizontal band under the cap, the spot rims, the lower-left foliage.
+  - Back: leaf spikes poking out at both sides.
+- **Fix:**
+  - Cut the underside and gills down to about 24 radial × 4 rings, and cap the spots at 12–16 segments.
+  - Reduce foliage to fewer, broader leaf cards with rounded tips, kept inside the base silhouette.
+  - Reinvest the saved tris in rim loops (2–3 support loops on the rolled lip) and in the trunk-to-root flare.

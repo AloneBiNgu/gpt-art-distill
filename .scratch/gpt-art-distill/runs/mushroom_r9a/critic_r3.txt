@@ -1,0 +1,70 @@
+## 1. Trunk is too narrow, with no flared, buttressed base
+
+- **What is wrong:** The concept's trunk is the main mass. Its base flares to about 70% of the cap width, with thick root buttresses running into the ground. The model's trunk is a slim column, about 35–40% of the cap width at the base. It reads as a stalk under a lid, not a house. From the back, the trunk is evenly fluted like an extruded star. That gives mechanical symmetry, not natural asymmetry. In the side view, the trunk splits into two separate leaning masses with a gap between them.
+- **Where:** Front and back views, trunk. Side view, trunk.
+- **Fix:**
+  - Rebuild the trunk as one continuous mass.
+  - Widen the base to about 0.7× the cap diameter, with a concave flare that starts about 40% up the trunk.
+  - Replace the even flutes with 5–6 root buttresses of different widths and lengths. Make the front pair the largest, framing the door.
+  - Let the base contour wander instead of forming even scallops.
+
+## 2. Main cap reads as a flat lid: no rolled rim, no tilt, no visible gills
+
+- **What is wrong:** The concept cap has three key features:
+  - a thick rim that curls under;
+  - a clear tilt, low on the left with the crown pushed right;
+  - a ring of chunky, wedge-shaped gills that hang down and read strongly from the front.
+
+  The model's cap is a level, symmetric dome with a thin, flat bevelled band at the rim. Its underside shows only a dark gap with a few thin stick-like fins.
+- **Where:**
+  - Front view: cap rim and underside.
+  - Side view: thin sticks between the cap and the trunk.
+  - Back view: dark "teeth" under the rim.
+- **Fix:**
+  - Thicken the rim to about 10–12% of the cap radius and roll it inward and down.
+  - Tilt the cap about 8–10° down on the left and move the crown peak about 15% to the right.
+  - Model 20–24 thick, tapered gill wedges that run from the rim to the trunk top. They should be deep enough to show below the rim line in the front view.
+  - Blend the gills into the trunk top so the gills and trunk join without a gap.
+
+## 3. Entrance is a pipe frame stuck onto the front, not a carved tunnel
+
+- **What is wrong:** The concept door is an arched tunnel carved into the trunk, with 2–3 stepped concentric rings and real depth. Two lanterns hang from the sign. The model has:
+  - an arch made of tube-like poles standing in front of the trunk, which is visible primitive assembly;
+  - a flat wedge slab as the floor;
+  - a shallow recess with a stray dome visible inside;
+  - no lanterns.
+- **Where:** Front view and 3/4 view, door and sign area.
+- **Fix:**
+  - Remove the tube arch.
+  - Cut the arch into the trunk mesh with 2–3 inset rings, each stepped back about 5–8 cm.
+  - Make the tunnel depth at least 0.5× the door width, closed at the end.
+  - Widen the opening to about one third of the trunk's width at door height.
+  - Delete the slab and replace it with a sunk floor lip.
+  - Add the two small lanterns hanging from the bottom corners of the lower sign board.
+
+## 4. Side mushrooms are the wrong shape and are visibly jammed into the trunk
+
+- **What is wrong:**
+  - In the concept, both side mushrooms have domed caps with rolled rims and gills. The right one is larger and sits higher, tucked under the main cap. The left one is smaller and lower.
+  - In the model, the left cap is a thin flat disc, like a lampshade. The right cap is a hard-faceted cone with no gills.
+  - Both stems are plain cylinders that pierce the trunk with no blend. In the 3/4 view, the right stem stops as a tube in front of the trunk. In the wireframe, the stems pass through the trunk.
+- **Where:** Front view, both side caps. 3/4 view, right stem and cap. Wireframe, the stems passing through the trunk.
+- **Fix:**
+  - Rebuild both caps as domes about 0.35–0.4× their diameter in height, using the same rolled rim and gill treatment as the main cap.
+  - Set the right cap's diameter to about 0.4× the main cap and raise it until its top nearly touches the main cap's underside.
+  - Set the left cap to about 0.28× the main cap and place it lower.
+  - Grow each stem out of the trunk with a 2–3 loop flared fillet, so the stem is part of the trunk surface.
+  - Give each stem a slight S-curve instead of a straight cylinder.
+
+## 5. Triangles are spent on base clutter while the silhouette and spots stay coarse; clutter does not match the concept
+
+- **What is wrong:**
+  - **Clutter:** The foliage and base props are a dense triangle soup in the wireframe, the heaviest area of the mesh. They read as spiky, crumpled curls. The concept has rounded leafy bushes, smooth rocks and small red mushrooms.
+  - **Cap:** The main cap uses a coarse UV-sphere grid with about 24 segments around. The facets show in the rim silhouette from every view.
+  - **Spots:** The cap spots are 8-sided, flat-topped discs pasted onto the surface. The concept spots are soft, pillowy ovals that differ clearly in size.
+- **Where:** Wireframe, base foliage versus the cap. Back and side views, rim facets and octagonal spots.
+- **Fix:**
+  - Cut the foliage to about 25–30% of its current tri count. Use simple rounded leaf clusters plus 2–3 smooth rocks, grouped beside the door as in the concept.
+  - Move that budget to the cap: about 40 radial segments, with edge loops concentrated at the rim roll and the crown.
+  - Rebuild the spots at 16+ segments as soft swollen ovals, with a rounded edge that sinks into the cap surface.
+  - Size the spots as in the concept: one large spot on the right of the crown, a medium one on the left, the rest small.

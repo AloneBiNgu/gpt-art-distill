@@ -1,0 +1,114 @@
+{
+ "judge": "omp -p --model opus",
+ "J": 0.6428571428571429,
+ "spread": 0.0,
+ "J_rules": {
+  "proportion": 0.75,
+  "silhouette_volume": 0.75,
+  "asymmetry": 0.75,
+  "transitions": 0.5,
+  "not_primitive": 0.75,
+  "detail_hierarchy": 0.75,
+  "purposeful_edges": 0.5,
+  "clean_topology": 0.25,
+  "gray_appeal": 0.75,
+  "all_views": 0.5,
+  "tris_optimized": 0.5,
+  "concept_fidelity": 0.75
+ },
+ "runs": [
+  {
+   "J": 0.6428571428571429,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.25,
+    "gray_appeal": 0.75,
+    "all_views": 0.5,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 3,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 1,
+    "gray_appeal": 3,
+    "all_views": 2,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  },
+  {
+   "J": 0.6428571428571429,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.25,
+    "gray_appeal": 0.75,
+    "all_views": 0.5,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 3,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 1,
+    "gray_appeal": 3,
+    "all_views": 2,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  },
+  {
+   "J": 0.6428571428571429,
+   "J_rules": {
+    "proportion": 0.75,
+    "silhouette_volume": 0.75,
+    "asymmetry": 0.75,
+    "transitions": 0.5,
+    "not_primitive": 0.75,
+    "detail_hierarchy": 0.75,
+    "purposeful_edges": 0.5,
+    "clean_topology": 0.25,
+    "gray_appeal": 0.75,
+    "all_views": 0.5,
+    "tris_optimized": 0.5,
+    "concept_fidelity": 0.75
+   },
+   "raw": {
+    "proportion": 3,
+    "silhouette_volume": 3,
+    "asymmetry": 3,
+    "transitions": 2,
+    "not_primitive": 3,
+    "detail_hierarchy": 3,
+    "purposeful_edges": 2,
+    "clean_topology": 1,
+    "gray_appeal": 3,
+    "all_views": 2,
+    "tris_optimized": 2,
+    "concept_fidelity": 3
+   }
+  }
+ ]
+}

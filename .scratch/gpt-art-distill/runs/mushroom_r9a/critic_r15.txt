@@ -1,0 +1,58 @@
+**1. Trunk has no root buttresses, flutes or grain, and its top does not blend into the gills**
+- **What:** In the concept the trunk is a thick tapering mass. It has deep vertical flutes that split into 4–5 root buttresses at the ground and flow up into the gills. In the model it is a smooth flared skirt with a thin apron at the bottom. It reads like a cloth draped over a cone. The trunk also meets the gill planes with no transition.
+- **Where:**
+  - Back view: the whole trunk is a smooth "ghost sheet" with a scalloped hem.
+  - Side view, right edge: a hard crease runs into a flat apron.
+  - Front and 3/4 views: the trunk-to-gill junction.
+- **Fix:**
+  - Sculpt 6–8 vertical flutes, about 3–5% of trunk width deep, that curve slightly instead of running straight.
+  - Turn the hem into 4–5 uneven root lobes that roll into the ground. Remove the thin apron.
+  - Flare the top of the trunk outward so each flute becomes a gill rib. Add support loops there so the junction shades as one surface.
+
+**2. Side mushrooms are cylinders pushed into the trunk, with low-segment caps**
+- **What:** In the concept the side stems grow out of the trunk, curving and thickening at the root. In the model they are straight tubes that intersect the trunk with no fillet, so primitive assembly is visible. The side caps show flat facets. Their thick rolled rim and chunky gills are missing.
+- **Where:**
+  - 3/4 view: the right side mushroom stem.
+  - Front view: both side stems.
+  - Side view: the large faceted side-mushroom dome.
+- **Fix:**
+  - Rebuild each stem as a curved, slightly S-shaped tapered tube. Merge it into the trunk mesh with a flared base about 1.5× the stem diameter.
+  - Raise the side caps to about 24 radial segments, or add a smoothing level.
+  - Add a rolled lip under the rim and 12–16 rounded gill ribs.
+  - Lower the left mushroom and push both slightly outward, so there is a clear gap between them and the main cap as in the concept.
+
+**3. Cap spots are identical stamped discs**
+- **What:** In the concept the spots differ clearly in size: a large one top-right, a medium one left and small ones elsewhere. They are soft, rounded pads that hug the dome. In the model the spots are near-identical discs with polygonal outlines and a hard step edge. They read as cylinders stuck onto the cap.
+- **Where:**
+  - Back view: three equal-size spots spaced evenly in a row.
+  - Front and 3/4 views: the big top spot has an octagonal outline and a sharp bevel.
+- **Fix:**
+  - Set the diameters to roughly 1 : 0.6 : 0.35.
+  - Place them off-grid, with the big spot offset toward the top-right as in the concept.
+  - Give each outline 16–20 segments and project it onto the cap curvature.
+  - Replace the step with a rounded 2-loop bevel so each spot swells out of the cap.
+  - On the back, use 2 spots of different sizes instead of 3 matching ones.
+
+**4. Main cap outline is too regular and its underside is too flat**
+- **What:** The concept cap has a wavy, uneven rim with dips on the right and left, and a thick rolled lip. Under it are chunky, rounded gill wedges. The model cap rim is a near-perfect ellipse of even thickness. The top has radial facets that pinch into a pole. The gills are thin flat plates.
+- **Where:**
+  - Back view: a symmetric dome with a radial star pinch at the top.
+  - Side view: a flat, even-thickness rim.
+  - Front view: thin plate-like gills under the cap.
+- **Fix:**
+  - Push the rim out of round into 3–4 uneven lobes, varying the radius by ±5–8%.
+  - Drop the left side about 5% lower, matching the concept tilt.
+  - Roll the lip under by about 1.5× the current rim thickness.
+  - Replace the top pole with a quad patch, or add segments so the dome shades smoothly.
+  - Rebuild the gills as 20–24 rounded wedges that are thick at the rim and taper into the trunk.
+
+**5. Triangles go to hidden and noisy areas, not the silhouette**
+- **What:** The wireframe is dense at the base props and in stacked concentric loops under the cap. Overlapping interior geometry is visible: stems and gill pieces continue inside the trunk and cap. Meanwhile the cap silhouette and side caps are under-segmented. The base foliage reads as white spiky shards in gray, unlike the concept's rounded leaf clumps, rocks and small mushrooms.
+- **Where:**
+  - 3/4 wireframe: lower-left base cluster, cap underside rings, overlaps inside the trunk.
+  - Front view: spiky leaf cards at both base corners.
+- **Fix:**
+  - Delete faces hidden inside the trunk and cap.
+  - Cut the cap underside down to only the loops that shape the gills.
+  - Replace the foliage with 3–4 low-poly rounded leaf clumps, plus 2 rocks and 2–3 small mushrooms per side as in the concept.
+  - Spend the saved triangles on the main cap rim, the side caps and the trunk flutes.

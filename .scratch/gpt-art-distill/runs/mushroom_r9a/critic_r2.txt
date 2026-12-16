@@ -1,0 +1,48 @@
+**1. The cap underside has no gills, and the cap meets the trunk at a hard joint**
+- **What is wrong:** In the concept, about 20 thick radial gills fill the underside. They run from the rolled rim to the stem and continue as broad flutes down the trunk. The model's underside is a flat, featureless slab. The only gill detail is a ring of small spiky blades at the trunk top. The trunk is a plain cone pushed into that slab, so there is no soft transition between the two main masses.
+- **Where:** Front view, the dark band under the cap. 3/4 view, the spiky fins above the sign. Back view, the cone-into-disc joint.
+- **Fix:**
+  - Make the underside a shallow concave bowl.
+  - Add 20–24 radial gill fins. Make them rounded, wider at the rim (about 6–8% of cap radius) and tapering toward the stem.
+  - Delete the spike ring.
+  - Carry the 6–8 central gills down the upper third of the trunk as soft rounded flutes, so the stem flares into the gills instead of butting against a plane.
+
+**2. The side mushrooms are thin bent tubes jammed under the main cap**
+- **What is wrong:** In the concept, the side stems are thick and tapered. They grow out of the trunk with a flared, blended root. Their caps sit clear of the main cap: the left one is lower and smaller, the right one larger and higher. The model's stems are thin tubes of constant width bent like handles. They read as primitives, with a flat cut where they meet the trunk. Both caps tuck up against the main rim, and they have no gills.
+- **Where:** Back view, the two handle-shaped arcs. Side view, the cylinder stem with a flat block at the trunk contact. Front and 3/4 views, the right cap touching the main rim and the left cap clipped under it.
+- **Fix:**
+  - Rebuild each stem at about 35–40% of its cap diameter. Taper it toward the cap and flare it 1.5× where it merges into the trunk, with a smooth blend and no intersection.
+  - Drop the right cap so there is a visible gap below the main rim of about 10% of the main cap height.
+  - Move the left cap lower and further outward.
+  - Give each small cap a rolled rim and 10–12 gills.
+
+**3. The entrance is shallow and boxy instead of a deep tunnel cut into the trunk**
+- **What is wrong:** The concept has a deep tunnel with 2–3 concentric stepped arch rings. Root lobes swell on both sides of the door, and a large layered sign sits above it with two hanging lanterns. In the model, the opening is shallow and its back wall catches flat light. The arch trim is a thin separate band. A rectangular floor slab sticks out like a ramp box. The sign is small and flat, and the lanterns barely read.
+- **Where:** Front view, the door and floor slab. 3/4 view, the slanted panel frame and protruding box step. Wireframe, the door made of separate boxes.
+- **Fix:**
+  - Cut the tunnel at least 1× the door width deep, with 2–3 inset arch rings of about 4–5% door width each.
+  - Replace the box step with a sunken floor flush with the ground.
+  - Sculpt two root buttresses either side of the door, rising to about 40% of trunk height.
+  - Scale the sign to about 50% of trunk width at that height, with a thicker two-board frame.
+  - Hang lantern volumes large enough to read in silhouette, at about 8% of door width.
+
+**4. The cap reads as stacked primitives, with shading seams on the rim**
+- **What is wrong:** The rim shows a horizontal step, as if a separate ring or disc sits under the top shell. A bright band ends in a hard edge, and the side profile has a notch. The concept's cap is one solid faceted mass with a thick lip that rolls under.
+- **Where:**
+  - Back view: light band and hard line across the lower cap.
+  - Side view: step and notch at the right rim.
+  - Wireframe: a second disc and dense ring loops under the cap.
+- **Fix:**
+  - Merge the top shell and underside into one continuous mesh.
+  - Build the rim as a rolled lip about 8–10% of the cap radius thick, curling inward. Hold it with 2–3 support loops.
+  - Keep the intentional low-poly faceting at 16–20 radial segments, with consistent smoothing groups or weighted normals so the facets read as designed planes, not seams.
+  - Remove the redundant tight rings near the rim.
+
+**5. The base foliage is noisy and spends tris that the main forms need**
+- **What is wrong:** In the concept, the base has chunky, rounded leaf clusters, two or three soft rocks, and small spotted mushrooms. These are readable masses. In the model, the plants are clusters of thin, sharp, crumpled shards. In gray clay they read as debris, and they are the densest areas in the wireframe. Meanwhile the trunk flutes and cap get far fewer loops. The trunk is also a nearly smooth cone, without the deep wavy root grooves of the concept.
+- **Where:** Front and side views, the bottom-left and bottom-right plant clusters. Wireframe, the dense noise along the base. Back view, the smooth trunk with faint flutes.
+- **Fix:**
+  - Replace each cluster with 5–8 thick, rounded leaf cards or simple leaf volumes in a domed bush shape.
+  - Add 2 rounded rocks of about 8–10 sides each beside the door.
+  - Place 2–3 mini mushrooms with proper caps.
+  - Move the saved tris into the trunk: 6–8 deep, slightly wavy vertical grooves that flare into root lobes at the base. Space them unevenly so the asymmetry looks natural.

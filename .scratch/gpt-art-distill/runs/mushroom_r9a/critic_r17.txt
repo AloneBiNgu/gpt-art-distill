@@ -1,0 +1,62 @@
+**1. Main cap: wrong surface style and a too-uniform dome (all views, largest mass)**
+- **What is wrong:** The concept cap has large, irregular, hand-cut facets. It leans low toward the front-left and has a thick rim that rolls under.
+  - The model has even horizontal latitude banding, like a UV sphere with smooth shading. It reads as neither faceted nor smooth.
+  - In the side and back views the cap is a symmetric, fairly tall hemisphere. The rim is a straight vertical band, so the lean and the rolled-under lip are lost.
+  - In the 3/4 and front views the gills underneath are separate flat planks with dark gaps. In the concept they are thick, rounded fins that converge into the trunk top.
+- **Fix:**
+  - Rebuild the cap top as about 40–60 irregular planar facets with flat shading or hard edges. Keep the rim curvature on support loops.
+  - Lower the dome height by about 20–25% and drop the front-left rim lower than the right.
+  - Make the rim a rolled lip that turns inward under the cap, about 2–3 loops thick.
+  - Replace the gill planks with tapered, rounded fins that touch each other and flare into a widened trunk collar.
+
+**2. Side mushrooms are primitive plugs (3/4 view right mushroom, front view left mushroom)**
+- **What is wrong:**
+  - The right mushroom's stem is a short, straight cylinder pushed sideways into the trunk, with a visible intersection.
+  - Its cap is a low-segment dome with visible facets, about 12 sides around.
+  - The left stem in the front view is a thin, straight tube.
+  - In the concept both stems are thick and curve upward. They grow out of the trunk with a flared root and have gills under the cap.
+- **Fix:**
+  - Model each stem as a curved, tapered tube, about 2× thicker at the trunk.
+  - Bridge it into the trunk with a merged flare of 2–3 loops instead of an intersection.
+  - Raise the right mushroom so its cap tucks under the main cap rim.
+  - Use 16–20 radial segments on the small caps, with the same facet treatment as the main cap.
+  - Add 8–10 gill fins under each small cap.
+
+**3. Cap spots are pasted-on discs (back and 3/4 views)**
+- **What is wrong:**
+  - The spots are cylinder slices with hard vertical walls.
+  - Their outlines are visibly 8–10-sided.
+  - They do not follow the cap curvature; the big spot in the 3/4 view sits as a flat plate with a dark contact seam.
+  - The concept spots are soft, oval, slightly raised pads that bend with the cap.
+- **Fix:**
+  - Rebuild the spots as conformed (shrinkwrapped) ovals with 16–24 outline segments.
+  - Give each a 2-segment rounded bevel on its edge.
+  - Lower the height to about half of the current thickness.
+  - Make the spot sizes and shapes less uniform: one dominant pad on the top front-right, with smaller ones at varied angles.
+
+**4. Entrance reads as an assembled doorframe (front and 3/4 views)**
+- **What is wrong:**
+  - The arch is a separate raised frame stuck on the trunk.
+  - The opening is a box with flat walls, and a floor slab sticks out in front.
+  - The sign boards are thin and small relative to the opening.
+  - In the concept the trunk's root lobes fold in to form thick, soft lips, with stepped arch rings receding into the dark tunnel. The sign is about as wide as the arch.
+- **Fix:**
+  - Remove the separate frame and pull the trunk's own lobes inward as rounded lips around the opening.
+  - Inset 2–3 receding arch rings, each about 10% smaller.
+  - Sink the floor flush with the ground.
+  - Scale both sign boards to about the arch width and give them real thickness, with chamfered planks and a raised icon.
+  - Hang the lanterns from the lower board's ends, as in the concept.
+
+**5. Topology: overlapping shells and misplaced density (wireframe, plus base foliage in every view)**
+- **What is wrong:**
+  - The wireframe shows a separate horizontal disc inside the cap (the gill plate) and the trunk running up through the cap. These are hidden, intersecting shells.
+  - Dense, uniform latitude rings cover the flat cap top, while the rim silhouette is still faceted.
+  - Radial fan triangulation converges at the base.
+  - The foliage is a cluster of dense spiky shards. In gray clay it reads as crumpled noise, and spikes poke out of the side and 3/4 silhouettes. The concept has rounded leaf clusters, rocks and small mushrooms.
+- **Fix:**
+  - Delete the interior disc and the hidden trunk inside the cap, and cap the open ends.
+  - Move loops from the cap top to the rim roll and to the trunk-to-cap flare.
+  - Replace the base fan with a quad-filled or grid cap.
+  - Rebuild the foliage as 3–5 rounded leaf clumps per corner, each leaf 6–10 tris with a slight cupping.
+  - Add 2–3 low-poly rocks and the two small toadstools per front corner.
+  - Spend the saved tris on the side-mushroom junctions and the door lips.

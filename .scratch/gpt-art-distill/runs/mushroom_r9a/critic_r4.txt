@@ -1,0 +1,45 @@
+**1. Main cap: the form is a flat wedge, not a soft dome**
+- **What's wrong:** The concept cap is a rounded, softly faceted dome. Its thick rim rolls under, and the left side droops lower than the right. The model cap is a straight-sided cone with a flat top. Its rim is a thin vertical band with a hard chamfer, so it reads as a primitive disc.
+- **Where:** Side view shows the straight cone top and the sharp rim band. Front and back views show the hard bevel line all around the cap. In the front view the rim silhouette breaks into polygon corners at both ends.
+- **Fix:**
+  - Rebuild the cap profile as a convex curve, highest just behind center.
+  - Make the rim 2–3× thicker and roll it inward under the cap, so the lip shows as a band from the front.
+  - Drop the left half about 10–15% lower than the right.
+  - Remove the chamfer edge. Add 2–3 support loops near the rim so it shades round, not faceted.
+
+**2. Underside of the cap: the gill layer is missing, so the cap and trunk don't connect**
+- **What's wrong:** In the concept, about 15 chunky radial gills with rounded ends fill the underside. The trunk flares up into them. This is the main secondary read of the asset. The model has thin spiky "branches" coming out of a narrow trunk collar. The rest of the underside is a dark gap, so the cap looks like it sits on the trunk instead of growing out of it.
+- **Where:** Front and 3/4 views, between the cap rim and the top of the trunk. The 3/4 view also shows odd rectangular panels near the rim.
+- **Fix:**
+  - Model 14–18 thick wedge gills running from the trunk to just inside the rim. Each gill should be about 1/12 of the cap radius wide, with a rounded, beveled lower edge.
+  - Remove the spike branches and the rectangular panels.
+  - Flare the top of the trunk outward by about 30% so it merges into the gill roots with a soft fillet.
+
+**3. Trunk: the base is too narrow and the root forms only exist on the front**
+- **What's wrong:** The concept trunk base is about 70% of the cap width. Deep root flutes run down to lobed feet on every side, and the tunnel sits inside a thick rounded arch with recessed concentric rings. The model base is about 60% of the cap width. Flutes appear only around the front door. The back and side views show a smooth cone with simple lobes. The doorway is a rectangular frame with posts and a flat floor slab sticking out.
+- **Where:** Front view (doorway), back view (blank trunk), side view (flat flank), and 3/4 view (floor plate).
+- **Fix:**
+  - Widen the base about 15%.
+  - Carve 6–8 root flutes around the full trunk that run into the base lobes. Vary their width and depth so they are not even.
+  - Replace the door frame with a rounded arch made from 2–3 inset concentric rings.
+  - Sink the floor plane into the base so its edge doesn't show.
+
+**4. Side mushrooms: visible primitive assembly**
+- **What's wrong:** In the concept, the side mushrooms have thick, curved stems that flare out of the trunk with root blending, and domed caps with gills and a rim. In the model, the stems are thin, straight cylinders pushed into the trunk with a hard intersection seam. The caps are low-segment cones with visible facets and no gills.
+- **Where:** In the 3/4 view, the right stem is a capsule stuck into the trunk, and its cap clips the trunk. In the side view, the left mushroom's stem is a plain cylinder and its cap shows angular facets. In the front view, both caps read as faceted cones.
+- **Fix:**
+  - Make each stem about 1.5× thicker and give it an S-curve.
+  - Flare the stem base 2× and blend it into the trunk surface with a fillet. No interpenetration.
+  - Raise cap segments to at least 16, use a dome profile with a rolled rim, and add 8–10 small gills.
+  - Keep the right mushroom clearly larger and higher than the left, as in the concept.
+
+**5. Detail hierarchy and triangle spend: the tertiary detail is noisy and the density doesn't follow the form**
+- **What's wrong:**
+  - **Base dressing:** The concept has leaf bushes, rocks and two small toadstools per side. The model scatters clumps of identical tiny mushroom and flower shapes around the base. They read as gray noise and carry more triangles than the main forms.
+  - **Spots:** The cap spots are flat inset plates with a raised ring edge, so they read as lids or craters. In the concept they are raised, pillowy discs.
+  - **Topology:** The wireframe shows an even grid over the trunk and cap, whatever the curvature. The spots are separate overlapping geometry. Meanwhile, the silhouette edges (cap rim, small caps) are still faceted.
+- **Where:** Base clutter in every view, most clearly in the side and 3/4 views. Spots in the back view. Mesh density in the 3/4 wireframe.
+- **Fix:**
+  - **Base:** Replace the clumps with one leaf bush, one rock and 1–2 toadstools per side, as in the concept.
+  - **Spots:** Model them as convex domes, about 3–4 rings, sitting on the cap surface or merged into it.
+  - **Triangles:** Cut grid density on the flat trunk panels and the cap top by about half. Spend those triangles on the cap rim, the gill edges, the side-mushroom silhouettes and the arch rings.

@@ -1,0 +1,8 @@
+# Build agents' working folders (renders, debug, silhouette masks): ~590 MB, not needed to reproduce results
+.scratch/**/runs/*/scratch/
+.scratch/**/runs/*/dbg/
+.scratch/**/runs/*/sil/
+.scratch/**/runs/*/work/
+*.blend1
+__pycache__/
+.local/

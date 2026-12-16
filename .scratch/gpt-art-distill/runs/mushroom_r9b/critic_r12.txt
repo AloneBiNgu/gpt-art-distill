@@ -1,0 +1,48 @@
+1. **The trunk reads as a lathed cone, not a flared, root-like trunk.**
+   - **Where:** back and side views, the trunk.
+   - **What is wrong:** The profile is a straight cone. It has 14–16 evenly spaced, identical vertical flutes, and they stop at a flat, hard bottom edge. The concept's trunk is narrow under the gills, then flares out in a concave curve into thick, uneven root buttresses. The grooves are irregular and wrap around the trunk.
+   - **Fix:** Re-profile the trunk as a concave curve. Make the waist just under the gills about 40% of the base width, and put most of the flare in the bottom 30% of the height. Replace the regular flutes with 6–8 buttresses of uneven width and depth, rotated a few degrees off-axis. Roll each buttress into the ground with a soft lip, using a 2–3 loop bevel instead of the hard edge.
+
+2. **The side mushrooms are visibly bolted-on primitives.**
+   - **Where:** front and 3/4 views, both side mushrooms.
+   - **What is wrong:** The stems are straight cylinders pushed into the trunk at an angle, with no blend. The caps are near-hemispheres with a flat underside. In the 3/4 view the right cap is a lumpy, oversized blob that crowds the sign and the door. In the concept the stems curve upward out of the trunk with a flared root. The side caps are flatter, with a thick rim and visible gills underneath.
+   - **Fix:**
+     - Bend each stem into an S-curve.
+     - Flare each stem root to about 1.8× the stem diameter where it meets the trunk, and merge it into the trunk mesh with a fillet of 2–3 loops.
+     - Flatten the caps to a height:width ratio of about 0.45 and add a rolled rim.
+     - Add a gill fan of 10–12 radial blades under each cap.
+     - Scale the right cap down about 15% and move it outward so it clears the sign.
+
+3. **The main cap does not match the concept's shape or spots.**
+   - **Where:** front and 3/4 views, the main cap.
+   - **What is wrong:** The cap is a fairly symmetric, level dome with a thin rim. The concept cap is tilted: the left side droops lower, the crown sits right of center, and the rim is thick and rolled, so the gill fan shows from the front. The spots are flat octagons; the 8 sides show clearly in the front and 3/4 views. In the concept the spots are smooth, raised ovals, and the top-right one is about 25% of the cap's width. On the back, two small spots sit with no relation to the front layout.
+   - **Fix:**
+     - Tilt the cap about 8° down on the left.
+     - Move the crown about 10% to the right.
+     - Thicken the rim to about 1.5× its current size, with a rounded under-lip.
+     - Rebuild the spots with 24 or more segments and a 2-loop bevel, raised 3–4% of the cap radius.
+     - Enlarge the main spot to about 25% of the cap width.
+     - Redistribute 1–2 large spots and 2–3 medium spots around the whole cap so the back view keeps the same spot hierarchy.
+
+4. **Small base clutter drowns the primary read.**
+   - **Where:** all views, around the base.
+   - **What is wrong:** Dozens of small spheres, tiny mushrooms, pebbles and spiky leaf strips are scattered all around the base, including the back and side, where the concept has nothing. This tertiary noise breaks the base silhouette and competes with the door, which is the focal point. The door itself is a set of thin, stacked arch tubes standing off the surface around a shallow opening. The concept has a deep tunnel with thick, stepped arches carved into the trunk.
+   - **Fix:**
+     - Cut the dressing down to two clusters flanking the door, as in the concept. Each cluster gets 4–6 broad leaf masses, one rock and 1–2 small mushrooms.
+     - Remove the pebbles from the back and sides.
+     - Carve the door recess about 0.5× the trunk radius deep.
+     - Replace the tube arches with 2–3 stepped arch bands, each about 8% of the door width, that sit flush with the trunk and are beveled into it.
+
+5. **Triangles are spent in the wrong places, and the topology is assembly-based.**
+   - **Where:** 3/4 wireframe, plus the back view.
+   - **What is wrong:**
+     - The densest areas are the base foliage blobs and a thicket of thin, overlapping gill blades that intersect the trunk top, plus a full flat disc plane hidden inside the cap.
+     - The cap rim, the biggest silhouette edge, shows flat facets on the right side in the back view.
+     - The cap uses an even grid that does not follow the dome's curvature.
+     - The back view shows a dark crease where the cap meets the trunk, so the cap reads as a lid sitting on top.
+   - **Fix:**
+     - Delete the hidden inner disc.
+     - Rebuild the gills as one continuous radial fan of 24–32 blades that merge into the trunk collar.
+     - Raise the cap rim to about 48 radial segments with loops concentrated at the rim roll, and keep the crown sparse.
+     - Cut each foliage leaf to 4–8 tris.
+     - Bridge the trunk top into the gill collar so there is no gap from any view.

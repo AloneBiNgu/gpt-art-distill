@@ -1,0 +1,6 @@
+{
+  "blend": ".scratch/gpt-art-distill/claude_baseline/mushroom/mushroom.blend",
+  "prefix": "mushroom",
+  "concept": ".scratch/gpt-art-distill/concepts/mushroom.png",
+  "min_parts": 10
+}

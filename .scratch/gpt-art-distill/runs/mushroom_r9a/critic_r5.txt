@@ -1,0 +1,52 @@
+**1. Main cap is a peaked cone instead of a broad, thick, asymmetric dome**
+- **What is wrong:** The concept cap is a wide, low dome with a heavy rolled rim (a thick red band shows below the spots). It droops lower on the left and reaches further out on the right. The model's cap rises to a pointed apex like an umbrella or witch hat. Its rim is a thin, sharp edge, and it reads close to symmetric. The rim also has lumpy, unplanned dents rather than the concept's broad, deliberate facets. The spots are small, flat stepped discs; the concept has one very large top spot and one medium spot on the left.
+- **Where:** Front, side and back views; the cap silhouette and rim.
+- **Fix:**
+  - Rebuild the profile as a dome. Drop the apex about 15–20% and flatten the crown.
+  - Push the high point slightly right of centre, lower the left rim about 10% of cap height, and extend the right rim about 5–8% further out.
+  - Give the rim real thickness, about 6–8% of cap diameter. Roll it under using 2–3 supporting loops.
+  - Use about 24–32 radial segments with intentional large planar facets, and remove the random bumps.
+  - Scale the top spot to about 35–40% of cap width. Make the spots soft, domed lenses instead of stepped coins.
+
+**2. Trunk and entrance lack the concept's flared, root-lobed mass and deep tunnel**
+- **What is wrong:** The concept trunk is a massive bell. It has a wide neck and swells into rounded root buttresses. These buttresses frame a large tunnel, about 30% of the base width and about 45% of the trunk height, with concentric stepped rings going inward. The model trunk is a narrow-necked trapezoid with straight, flat, sharp flutes, and its base ends in a hard flat skirt. The door is small and low. Its arch is a separate half-tube band laid on the trunk surface, with a floor slab sticking out in front. The sign boards are thin and undersized.
+- **Where:**
+  - Front and 3/4 views: the arch band, floor slab and sign.
+  - Side and back views: the straight fluted cone and the hard skirt edge.
+- **Fix:**
+  - Widen the trunk neck about 30–40% so it meets the cap at roughly a third of cap width.
+  - Sculpt 4–6 rounded root lobes at the base and blend them into the ground with a soft concave curve. Remove the hard lip.
+  - Cut the tunnel into the trunk volume instead of attaching it. Make it about 30% of base width and 45% of trunk height, with 3 inset rings each stepping inward, and depth at least half the trunk radius.
+  - Sink the floor flush with the ground.
+  - Scale both sign boards up about 1.5×, with real plank thickness, and add the two hanging lanterns.
+
+**3. Gills are missing; the cap underside is flat**
+- **What is wrong:** In the concept, chunky radial gill fins run from the trunk collar out to the rim and form a major secondary read. The model has only a thin sawtooth fringe hugging the top of the trunk, and the rest of the underside is flat. The side and back views show no underside depth at all.
+- **Where:** Front and 3/4 views, under the main cap.
+- **Fix:**
+  - Make the underside concave, recessed about 8–10% of cap height.
+  - Model about 24–30 wedge-shaped gill fins, thick at the trunk and tapering and spreading toward the rim. Stop them just inside the rolled rim.
+  - Keep each fin low-poly, about 4–6 quads long, with bevelled edges so they catch light in gray clay.
+  - Repeat the same treatment with about 12–16 fins under each side mushroom.
+
+**4. Side mushrooms read as primitive cylinders stuck into the trunk**
+- **What is wrong:** In the concept, the stems are thick and tapered. They grow out of the trunk with a root flare, and the right mushroom is noticeably larger and sits higher, just under the main gills. In the model, the stems are thin, uniform, bent tubes that pierce the trunk with no blend. The caps are copies of the cone shape without gills. The right mushroom in the 3/4 view sits forward and low, and covers the door area.
+- **Where:**
+  - 3/4 view: right stem intersecting the trunk.
+  - Side view: the large cap's stem is a plain cylinder.
+  - Front view: both stems.
+- **Fix:**
+  - Thicken the stems about 1.5–2× and taper them from base to cap.
+  - Merge each stem into the trunk with a flared fillet of 2–3 edge loops instead of an intersection.
+  - Move the right mushroom up and back so its cap tucks under the main cap edge.
+  - Scale the right mushroom about 20% larger than the left.
+  - Reshape both caps as domes with rolled rims, matching item 1.
+
+**5. Base dressing is the wrong content and wastes triangles**
+- **What is wrong:** The concept has two or three leafy bushes per side, a few rocks, and two or three small red mushrooms beside the door. The model instead rings the whole base, back included, with clusters of tiny mushrooms. These read as noisy bumps, compete with the primary forms, and break the primary/secondary/tertiary hierarchy. The wireframe shows the densest, most chaotic triangles in these clusters and the sign. Meanwhile the cap, the largest form, uses a coarse uniform grid with long thin quads.
+- **Where:** Front, side and back views, around the base. The 3/4 wireframe shows the dense base and sparse cap.
+- **Fix:**
+  - Delete the mushroom clusters, especially on the back.
+  - On each side of the door, place 1–2 chunky low-poly leaf clumps of about 6–10 leaves each, 1–2 rounded rocks, and 1–2 small mushrooms at about 10–15% of the main cap's height.
+  - Spend the freed triangles on the cap rim, the gills and the root lobes.
+  - Rebuild the cap so its loops follow the radial and concentric curvature instead of a flat projected grid.

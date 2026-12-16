@@ -1,0 +1,50 @@
+1. **Main cap is a symmetric, smooth helmet instead of the concept's broad, tilted, faceted canopy**
+   - **What:** In the concept the cap overhangs the base by about 1.4× its width. It rises toward the right, and its thick rim rolls under so the underside shows. The model cap overhangs the base by only about 1.2×. It reads as an even dome with a flat, blunt lip. The back view is almost a symmetric egg. The side view shows horizontal streak banding across the dome.
+   - **Where:** Front, back, side and 3/4 views; the cap's outer shell and rim.
+   - **Fix:**
+     - Scale the cap out about 15% in X/Z so it overhangs the trunk base by 1.4×.
+     - Tilt it 6–8° up on the right side and drop the left shoulder slightly, so the top reads as a lopsided plateau rather than a dome.
+     - Rebuild the rim as a rolled lip turning under by about 10% of the radius.
+     - Rebuild the shell with 20–24 radial segments and hard edges on the main facet breaks, matching the concept's planar look. This also removes the banding from the long thin latitude rings.
+
+2. **Gill structure is missing; the cap–trunk junction has no transition**
+   - **What:** In the concept, large radial gill blades fan from the trunk neck out to the rim. They are the main secondary read under the cap. The model has a thin wavy, scalloped frill hanging under a flat plate. The trunk just disappears into it.
+   - **Where:** Front and 3/4 views, the underside of the main cap. The wireframe shows a flat, densely ringed disc at rim height.
+   - **Fix:**
+     - Replace the flat plate and frill with a concave underside bowl that rises into the trunk neck.
+     - Add 16–20 wedge-shaped gill blades: thick and rounded at the rim, tapering to a point where they meet the trunk.
+     - Flare the top 15% of the trunk outward so it blends into the gill roots.
+   - Apply the same treatment, with 8–10 gills, to both side mushrooms.
+
+3. **Side mushroom stems are straight cylinders butted into the trunk (visible primitive assembly)**
+   - **What:** In the concept the side stems are thick and curve upward, flaring smoothly out of the trunk. In the model they are short, straight, uniform cylinders that intersect the trunk with a hard seam. The right-hand side cap is also a tall helmet dome with a flat bottom; the concept's version is wide with a rolled rim.
+   - **Where:** The 3/4 view (right side mushroom stem, where the cylinder end is clearly visible) and the front view (both side stems). In the side view the near side mushroom reads as a floating dome on a stub.
+   - **Fix:**
+     - Rebuild each stem as an 8–10-sided curved tube that is about 30% thicker at the base.
+     - Bend it upward along an arc and flare its root to about 1.6× the stem diameter.
+     - Bridge it into the trunk topology with 2–3 support loops instead of intersecting it.
+     - Flatten the side caps to a height-to-width ratio of about 0.45 and give them the same rolled lip as the main cap.
+
+4. **Trunk reads as a thin draped sheet with no root mass, and the entrance is a flat cut**
+   - **What:** In the concept the trunk is a heavy bell with 6–8 deep vertical flutes. These split into rounded root buttresses at the ground, and two of them frame a deep round arched tunnel with concentric recessed rings. The model's trunk is a smooth cone ending in a thin, wavy, knife-edged hem (back view). The doorway has straight vertical jambs and shallow depth, like a slab cut (3/4 view).
+   - **Where:** Back view (hem), side view (cone flare), front and 3/4 views (doorway).
+   - **Fix:**
+     - Add 6–8 vertical ridges pushed out 8–12% of the trunk radius, with grooves between them.
+     - End each ridge in a rounded root toe resting on the ground, and give the base a thick rounded edge instead of the cloth hem.
+     - Rebuild the door as a semicircular-topped arch 1.5× its current depth, with 3 stepped concentric rings inset into the tunnel.
+     - Swell the two ridges flanking the door into root bulges.
+     - Enlarge the sign board to about one third of the base width, as in the concept.
+
+5. **Topology and tri budget do not follow the form; spots and base props are pasted-on separate pieces**
+   - **What:**
+     - The cap uses UV-sphere-style latitude/longitude rings that converge to a pole at the top.
+     - The flat underside disc carries many dense concentric rings that add no shape.
+     - The spots are flat, stepped discs sitting on the surface rather than soft pillowy bulges.
+     - The base foliage is dense, crumpled geometry that reads as noise in clay. From the back view the leaves poke out of the trunk silhouette like thorns.
+   - **Where:** 3/4 wireframe (cap pole, rim disc, overlapping interior meshes, dense clusters at the base), back view (spikes at mid-trunk), front view (base clutter).
+   - **Fix:**
+     - Retopologize the cap as a radial quad fan: no pole pinch, loops following the rim curvature, and density concentrated at the rolled lip and facet breaks.
+     - Delete the hidden flat disc and any interior intersecting faces.
+     - Sculpt the spots as raised domes merged into the cap surface with a soft bevel (2 support loops), not separate discs.
+     - Replace the base foliage with 3–4 readable clusters: low-poly leaf cards of 4–6 leaves each, plus the 2 small toadstools and rocks from the concept.
+     - Remove the leaves that break the back silhouette, and spend the saved tris on the gills and trunk flutes.

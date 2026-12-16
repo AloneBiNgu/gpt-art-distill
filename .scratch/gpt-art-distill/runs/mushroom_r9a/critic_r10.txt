@@ -1,0 +1,50 @@
+**1. Main cap is a thick lid, and the gill mass is missing**
+- **What:** The concept shows a wide, thin cap with a rolled, drooping rim and a deep concave underside. Long radial gill fins run down and fuse into the top of the trunk. The model's cap is a thick dome with a vertical rim band and an almost flat underside. The gills show only as a thin row of small lobes. The cap is also too narrow: cap-to-base width is about 1.2 versus about 1.4 in the concept. The cap is a near-symmetric dome, where the concept is tilted, with a lower left edge and a higher right side.
+- **Where:** Front, side and 3/4 views; the cap rim and underside.
+- **Fix:**
+  - Widen the cap by about 15–20%.
+  - Thin the rim to about half its current height and roll its edge under.
+  - Drop the left side and lift the right.
+  - Hollow out the underside.
+  - Add 20–24 tapered gill fins that run from the rim inward and blend into the top of the trunk.
+  - Use broad planar facets with flat shading on the cap, matching the concept's faceted cap, instead of a smooth dense dome.
+
+**2. Trunk reads as a plain cone with no root flare or fluting**
+- **What:** The concept trunk swells into root buttresses at the base and has vertical fluting grooves running up into the gills. The model is a smooth cone. In the side view, low segmentation shows as visible facets. The base edge is ragged and triangular, with stray flaps. From the back it reads as a bare primitive.
+- **Where:** Side and back views; the whole trunk and its base edge.
+- **Fix:**
+  - Raise the radial segments to about 24–32.
+  - Pull out 5–6 root buttresses at uneven spacing and sizes.
+  - Sculpt shallow vertical grooves that run between the buttresses up to the gills.
+  - Replace the jagged base edge with a soft, rounded footing that sinks into the ground plane.
+
+**3. Side mushrooms look assembled from primitives**
+- **What:** The stems are straight cylinders stuck into the trunk. In the 3/4 view, the right stem's root is a sphere-like blob that intersects the trunk with a hard seam. The small caps have flat, dark undersides with no gills. In the concept, both stems curve upward and outward out of the trunk, thickening where they join it.
+- **Where:** Front and 3/4 views; both side mushrooms, mainly the right one.
+- **Fix:**
+  - Rebuild each stem as one curved, tapered tube that flares into the trunk with a smooth fillet. Remove the blob.
+  - Set the left one lower and smaller, and the right one higher and larger, as in the concept.
+  - Give each cap a rolled rim, a concave underside, and 10–12 gill fins.
+
+**4. Entrance and sign lose depth and readability**
+- **What:** The tunnel is shallow, and its flat back wall catches light. In the concept it is a deep, dark recess framed by concentric arch rings carved into the trunk. The model's arch frame reads as separate planks stuck onto the trunk. The sign is about 30% smaller than in the concept. The mushroom icon and hourglass are nearly invisible in clay, and the lanterns do not read.
+- **Where:** Front and 3/4 views; the doorway and the sign.
+- **Fix:**
+  - Deepen the tunnel 2–3x so the back falls into shadow.
+  - Model 2–3 bevelled concentric rings stepping inward as part of the trunk.
+  - Scale the sign up about 1.5x.
+  - Raise the icon and hourglass relief to about 1–2 cm, enough to cast shadow.
+  - Model the two lanterns as real hanging volumes on short brackets.
+
+**5. Tris are spent in the wrong places, and tertiary detail is noisy**
+- **What:**
+  - The wireframe shows a dense, uniform grid of rings on the cap, a simple shape, while the trunk silhouette stays faceted.
+  - The area under the cap and the base clutter are knots of overlapping dense geometry.
+  - The large cap spot has a jagged, notched flange that reads like a gear.
+  - The base is ringed with scattered spiky leaf planes and tiny mushrooms. The concept groups this detail into two clear clumps at the front corners: rocks, leaf clusters and 2–3 small mushrooms.
+- **Where:** 3/4 wireframe (cap and under-cap); front and 3/4 views (top spot and base perimeter).
+- **Fix:**
+  - Cut the cap loops to what the silhouette and facets need, and move that budget into the trunk buttresses and gills.
+  - Rebuild the spots as soft bevelled raised discs, each with one clean support loop, and vary their sizes as in the concept.
+  - Delete the scattered blades.
+  - Build two corner clusters, each with one rock, 5–7 broad leaves and 1–2 small mushrooms, with nothing on the side and back edges.

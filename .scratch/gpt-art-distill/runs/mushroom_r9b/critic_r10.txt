@@ -1,0 +1,51 @@
+**1. The trunk mass is wrong. The cap sits on a squat cone with no neck.**
+- **Where:** Front and side views, trunk.
+- **What is wrong:** In the concept the trunk is tall. It narrows to a waist just under the gills, then flares out into a wide, root-fluted bell. The trunk is about 55% of the total height, and the gills fan down onto the trunk. In the model the base is a low dome or cone, about 40% of the height. The cap sits almost directly on it, so the stem never reads. In the side view the base is a straight-walled, evenly fluted cone with a flat cut at the bottom. The door and sign also fill most of the front face, where the concept has them inset in a tall trunk.
+- **Fix:**
+  - Raise the main cap about 15% of the total height.
+  - Add a neck under the gills that narrows to about 45% of the base width.
+  - Re-sculpt the lower trunk as a concave flare: 6–8 uneven root buttresses of different widths, deeper on the front corners, with the grooves running up into the gills.
+  - Scale the door arch down about 15% so trunk surface shows around it.
+
+**2. The main cap is a symmetric, evenly faceted dome. The concept cap tilts, droops and has a thick rolled rim.**
+- **Where:** All views, main cap; worst in front and side.
+- **What is wrong:** The concept cap tilts down toward the viewer's left. The right rim droops lower and the outline is wavy and uneven. The model's cap is a level, rotationally even dome. In the side view the right rim shows a flat, planar patch, and the rim is a single bevel. The concept has a heavy rim that rolls under and visibly overhangs the gills.
+- **Fix:**
+  - Tilt the cap 6–8° down to the viewer's left.
+  - Push 3–4 broad, uneven waves into the rim and drop the right side further.
+  - Add a rolled lip about 8–10% of the cap radius deep that curls under the gills.
+  - Raise the radial count around the rim to about 32 and re-smooth the flat patch on the right side.
+
+**3. Parts are assembled from primitives at the cap–trunk joint and on the side mushrooms.**
+- **Where:**
+  - Back view: the cap underside meets the cone along a hard dark seam with no gills.
+  - Side and 3/4 views: the side mushroom caps look stuck onto the trunk on short stub stems.
+- **What is wrong:** In the concept the side mushrooms grow out of the trunk on long, curved, thick stems with gills under their caps. The main gills also wrap all the way around, back included.
+- **Fix:**
+  - Carry the radial gill fins 360° under the main cap and let them merge into the top of the trunk.
+  - Model the side stems as curved tapered tubes, 8–10 sides, that grow out of the trunk wall with a soft fillet blend. Make the right stem longer and higher than the left.
+  - Add 10–12 gill fins under each side cap.
+
+**4. The cap spots are flat, octagonal plates and do not match the concept's large, soft discs.**
+- **Where:** Front, back and 3/4 views, top of the main cap and the side caps.
+- **What is wrong:**
+  - The spots show 6–8 straight sides and a hard step edge.
+  - The concept's big top spot is a large, slightly raised oval that covers about a third of the cap's front face. The model's top spot is smaller and set too far back.
+  - The concept has only 2 spots visible on the main cap; the back view has 2 more small spots of similar size.
+- **Fix:**
+  - Rebuild each spot at 20–24 segments with a rounded, beveled edge that blends into the cap curve.
+  - Scale the top spot up about 40% and move it forward toward the viewer-right of the crown.
+  - Vary the spot sizes so the hierarchy reads clearly: one large, one medium, the rest small.
+
+**5. Tris are spent where they don't show, and the base clutter has the wrong shapes.**
+- **Where:** 3/4 wireframe and base of all views.
+- **What is wrong:**
+  - The wireframe shows a dense vertical cylinder hidden inside the cap and trunk, which is wasted geometry.
+  - The small mushrooms, rocks and grass at the base are denser than the main cap, which is a coarse lat-long grid with a pole on top.
+  - In the side and back views the rocks are sharp, angular crystal shards, and there are grass spikes. The concept has rounded stones and leafy bushes framing the door.
+- **Fix:**
+  - Delete the hidden internal stem cylinder and any faces fully enclosed by the cap or trunk.
+  - Move that budget into the cap: more rim loops, plus loops following the tilt and waves.
+  - Replace the shards with 3–4 rounded, low-poly stones.
+  - Replace the grass spikes with 2 leaf-clump bushes, one each side of the door, built from 6–10 cupped leaf cards.
+  - Cut the tiny mushroom count down to the concept's 3 (2 left, 1 right).

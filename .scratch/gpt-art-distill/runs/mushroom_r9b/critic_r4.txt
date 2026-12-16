@@ -1,0 +1,55 @@
+## 1. Trunk is a straight cone with a star-shaped hem
+
+- **What is wrong:** The trunk is a straight-sided cone that ends in sharp, star-shaped points at the base. It reads as a tent or a skirt.
+  - The concept trunk is concave: a narrow neck under the gills (about 0.3× the cap width) that flares into rounded root lobes at the ground.
+  - The concept also has vertical root ridges and grooves running from the gills down to the base. The model has none.
+- **Where:** Side and back views most clearly. In the back view, the whole lower half is one blank cone. In the front view, the flanks beside the door are flat planes.
+- **Fix:** Rebuild the trunk as a lathe profile with a concave waist. Keep the neck at about 0.33× the cap diameter and the base at about 0.75×.
+  - Add 6–8 soft buttress ridges with grooves between them, running from the gill line down into rounded base lobes. Replace the pointed star tips with rounded lobes.
+  - Add 3–4 horizontal loops in the lower third so the flare actually curves.
+  - Pay for these loops with density taken from the cap (see #4).
+
+## 2. Main cap is a symmetric lens with a thin rim
+
+- **What is wrong:** The cap is a near-symmetric lens with a thin edge.
+  - The concept cap is clearly asymmetric. Its peak sits off-centre toward the right and back, the left side droops lower, and the right side reaches further out.
+  - The concept rim is a thick rolled lip, with a red band visible on the underside before the gills start. The model has no lip; the edge goes straight into the gills.
+- **Where:** Front and 3/4 views (cap outline and rim); side view (the cap reads as a flat disc).
+- **Fix:**
+  - Move the apex about 10% of the cap radius toward the right and back.
+  - Drop the left rim about 8–10% of the cap height and push the right rim out about 5%.
+  - Add a rolled lip: extrude the rim inward and down about 6–8% of the cap radius, with 2 support loops so it holds a rounded edge in gray shading.
+  - Replace the spots. They are currently flat octagonal insets; make them raised, pillowy discs with at least 16 segments and a soft bevel.
+
+## 3. Side mushrooms are tucked under the main cap
+
+- **What is wrong:** Both side mushrooms sit directly under the main cap rim, almost touching it, and they stay inside the overall silhouette. Their stems are hidden, so the caps read as blobs stuck onto the trunk.
+  - In the concept they form a stepped tier. The left mushroom is small and low (about 25% of total height below the main rim) and pokes well out past the trunk. The right one is larger and higher, and reaches nearly to the main cap edge.
+  - Each concept mushroom grows from a long, curved, root-like stem that branches out of the trunk.
+- **Where:** Front view (both caps crowd the gills); side view (the right mushroom is a ball fused to the trunk); back view (cap blobs pressed against the trunk).
+- **Fix:**
+  - Move the left mushroom down about 15% of total height and out until about half its cap is outside the trunk silhouette.
+  - Move the right mushroom out until its edge reaches about 90% of the main cap radius, and scale it about 1.4× the left one.
+  - Give each a curved stem of 10–12 sides, about 1.2× its cap height long, branching from the trunk with a 2-loop fillet into the trunk.
+
+## 4. Gills are thin pleats that clip into the trunk
+
+- **What is wrong:** The gills are a thin, compressed ring of pleats that read as a spiky frill. They meet the trunk by plain interpenetration.
+  - The concept has about 14–16 thick, rounded, wedge-shaped gill blades that flow down into the trunk ridges, giving a soft transition between cap and trunk.
+- **Where:** Front and 3/4 views (the underside band between cap and trunk). In the wireframe, the underside is a dense radial fan that collapses into a single pole at the trunk.
+- **Fix:**
+  - Rebuild the gills as 14–16 chunky blades, each about 3× thicker than now with rounded edges. Recess the gill shelf about 10% of the cap height inside the rolled lip from #2.
+  - Merge each blade root into one trunk ridge instead of letting it intersect.
+  - Cut the radial fan to the blade count and end it on a ring loop around the trunk neck instead of a pole.
+  - Also halve the loop count on the cap's flat top, which carries a uniform dense grid it does not need.
+
+## 5. Entrance reads as a gate of stacked primitives
+
+- **What is wrong:** The entrance looks like a separate gate assembled from primitives: double and triple arches standing on column posts with cap finials, and the lanterns read as post tops.
+  - The concept has one deep round tunnel cut into the trunk, framed by 3–4 concentric stepped rings set inside a flared alcove, with the two lanterns hanging on chains under the lower sign.
+- **Where:** Front and 3/4 views (doorway and lanterns). The base dressing next to the door, made of spiky shard-like leaves, adds to the debris read.
+- **Fix:**
+  - Delete the columns and the extra arches.
+  - Cut one tunnel into the trunk mesh with a 16–20 segment round arch, then inset 3 concentric rings, each stepped back about 8% in size and depth.
+  - Hang the lanterns from short chains under the lower signboard, about 0.15× the tunnel width in from each side.
+  - Replace the shard foliage with 3–5 leaf-cluster clumps per side, using rounded leaf cards.

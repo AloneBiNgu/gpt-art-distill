@@ -1,0 +1,52 @@
+**1. The trunk reads as a straight cone or cloth skirt, not the concept's flared root mass**
+- **What's wrong:** In the concept, the trunk is the main lower mass. It has a narrow neck under the gills, then curves out in a concave line into thick, uneven root lobes. The model's trunk sides are straight lines from cap to ground. Its vertical folds are evenly spaced, the same depth, and run top to bottom like drapery, so it looks like fabric, not wood or flesh.
+- **Where:** Back view (whole trunk) and side view (right edge of the trunk).
+- **Fix:**
+  - Re-profile the trunk as a concave curve. The neck should be about 35–40% of cap width at the gill line. The flare should start in the lower third and reach about 70–75% of cap width at the ground.
+  - Replace the even folds with 5–6 root lobes of different widths and heights, slightly twisted, with grooves at uneven spacing.
+
+**2. The entrance is a separate hut bolted onto the front, not a tunnel carved into the trunk**
+- **What's wrong:** The concept's arch is recessed deep into the trunk, with a thick root buttress on each side rising up to the sign. The model has a boxy porch: a flat platform, thin tube arch frames, and its own small roof planes. It hides the trunk in front view and reads as primitive assembly.
+- **Where:** Front view and 3/4 view (bottom center).
+- **Fix:**
+  - Remove the porch geometry.
+  - Cut the arch into the trunk mesh. Make it about 25% of base width and about 0.3 of base radius deep, with a stepped inner rim of 2–3 concentric loops, as in the concept.
+  - Build the two root lobes on each side up to the bottom of the sign board, so the sign sits on the trunk.
+
+**3. The cap is a symmetric flattened lens; the concept's cap is tilted, domed and has a thick rolled rim**
+- **What's wrong:**
+  - The concept cap drops lower on the left, rises on the right, and has its crown offset to the left. The model's cap is almost level and symmetric, with a flat crown.
+  - The rim pinches to a thin edge (right side in side view) instead of the concept's thick rounded rim that curls under.
+  - The rim silhouette shows low-segment polygon steps on smooth shading (right edge in back and side views). This looks accidental, not like the concept's deliberate faceting.
+- **Where:** Front view (tilt), side view and back view (rim and crown).
+- **Fix:**
+  - Rotate the cap about 8–10° down toward the left in front view.
+  - Raise the crown about 15% and shift it left of center.
+  - Thicken the rim into a roll about 8–10% of cap diameter that tucks under.
+  - Either raise the radial segments to 24–32, or commit to the faceted look with flat shading and planar facets across the whole cap.
+
+**4. Hard intersections where masses should blend: cap-to-trunk and side stems-to-trunk**
+- **What's wrong:**
+  - **Gills:** The concept's gills are thick rounded ribs that radiate from the rim and merge into the trunk neck. The model's underside is a flat disc (visible as a flat plane in the wireframe), with thin plates only near the rim.
+  - **Cap-to-trunk seam:** The trunk meets the cap at a jagged dark seam (back view, under the cap).
+  - **Hidden geometry:** Dense trunk geometry continues inside the cap (the column of vertical lines in the wireframe), which wastes tris.
+  - **Side stems:** These are straight angled cylinders that stab into the trunk. The concept's stems curve, thicken at the base and fuse into the trunk.
+- **Where:** Back view (cap/trunk join), 3/4 wireframe (underside and interior), front and 3/4 views (right side stem).
+- **Fix:**
+  - Model the underside as a shallow concave bowl with 20–24 rounded gill ribs, from the rim to a flared collar on the trunk top.
+  - Delete all trunk faces above the underside.
+  - Bend each side stem into an S-curve, flare its base by about 1.5× its diameter, and blend it into a trunk root lobe instead of intersecting it.
+
+**5. Tertiary clutter overwhelms the primary forms and is built from raw primitives**
+- **What's wrong:**
+  - **Small mushrooms:** The concept has two tight clusters at the front corners: two small mushrooms, a rock and a leaf clump on the left, and one mushroom, a rock and leaves on the right. The model has about 15 pin-like mushrooms all around the base.
+  - **Rocks:** They are plain spheres sitting on the ground (back view, bottom edge).
+  - **Leaves:** They are thin spikes (side view, bottom left).
+  - **Lantern:** One floats detached beside the small mushroom (side view).
+  - The base reads as noise in every view and spends tris on detail that does not read.
+- **Where:** Front, side, back and 3/4 views (ground ring); side view (lantern).
+- **Fix:**
+  - Cut back to the concept's two corner clusters.
+  - Replace the spheres with squashed, chamfered irregular rocks (Y scale about 0.6, 8–12 sides).
+  - Make the leaves thick, bent clusters of 5–7 leaves.
+  - Hang both lanterns from brackets under the sign board's bottom edge, as in the concept.
